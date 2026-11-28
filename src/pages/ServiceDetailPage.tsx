@@ -3,6 +3,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Cpu,
+  ExternalLink,
   Layers,
   Phone,
   ShieldCheck,
@@ -112,10 +113,35 @@ export function ServiceDetailPage({service, breadcrumbs}: ServiceDetailPageProps
                 Speak with our engineering team in Risali, Bhilai ({BRAND.phoneDisplay}) for honest requirement scoping—serving Bhilai, Durg, Raipur, Chhattisgarh, and all of India.
               </p>
               <div className="flex flex-col gap-3">
-                <Button href={ROUTES.GET_A_QUOTE} onNavigate={prefillQuote} variant="primary" size="md" className="w-full">
-                  <span>Request Quote for {service.name}</span>
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Button>
+                {isSolarService ? (
+                  <>
+                    <a
+                      href={BRAND.solarDemoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#D41514] px-4 py-3 text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors"
+                    >
+                      <span>Explore Live Demo</span>
+                      <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    </a>
+                    <Link
+                      href={ROUTES.SOLAR_ERP}
+                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#CDCBCA]/45 bg-[#1B1B1B] px-4 py-3 text-sm font-semibold text-white hover:border-[#D41514] transition-colors"
+                    >
+                      <span>View Complete Solar ERP Platform</span>
+                      <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+                    </Link>
+                    <Button href={ROUTES.CONTACT} variant="outline" size="md" className="w-full">
+                      <span>Request a Free Demo</span>
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Button>
+                  </>
+                ) : (
+                  <Button href={ROUTES.GET_A_QUOTE} onNavigate={prefillQuote} variant="primary" size="md" className="w-full">
+                    <span>Request Quote for {service.name}</span>
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Button>
+                )}
                 <a
                   href={whatsappUrl}
                   target="_blank"

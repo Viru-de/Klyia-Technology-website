@@ -31,6 +31,7 @@ import {NotFoundPage} from './pages/NotFoundPage.tsx';
 import {OurWorkPage} from './pages/OurWorkPage.tsx';
 import {ServiceDetailPage} from './pages/ServiceDetailPage.tsx';
 import {ServicesPage} from './pages/ServicesPage.tsx';
+import {SolarErpPage} from './pages/SolarErpPage.tsx';
 
 interface AppProps {
   initialPath?: string;
@@ -132,6 +133,8 @@ function AppShell() {
         return <ServicesPage breadcrumbs={seo.breadcrumbs} />;
       case ROUTES.ERP_HUB:
         return <ErpHubPage breadcrumbs={seo.breadcrumbs} />;
+      case ROUTES.SOLAR_ERP:
+        return <SolarErpPage breadcrumbs={seo.breadcrumbs} />;
       case ROUTES.INDUSTRIES:
         return <IndustriesPage breadcrumbs={seo.breadcrumbs} />;
       case ROUTES.LOCATIONS:

@@ -55,6 +55,8 @@ export interface TechnologySolutionItem {
   quoteHref?: string;
   quotePrefillService?: string;
   quoteLabel?: string;
+  demoUrl?: string;
+  demoLabel?: string;
   featured?: boolean;
 }
 
@@ -139,7 +141,7 @@ export const HERO_SLIDES: HeroSlideItem[] = [
       'Solar EPC rooftop solar installation coordinated with Solar ERP milestone and BOM tracking software',
     primaryCta: {
       label: 'Explore Solar ERP',
-      href: '/services/solar-erp-software/',
+      href: ROUTES.SOLAR_ERP,
     },
     secondaryCta: {
       label: 'Request a Quote',
@@ -465,11 +467,12 @@ export const TECHNOLOGY_SOLUTIONS: TechnologySolutionItem[] = [
       'Subsidy, net-metering & BOM tracking',
       'Installation milestones & AMC alerts',
     ],
-    href: '/services/solar-erp-software/',
-    ctaLabel: 'Solar ERP Software',
-    quoteHref: ROUTES.GET_A_QUOTE,
-    quotePrefillService: 'Solar ERP',
-    quoteLabel: 'Scope Solar ERP',
+    href: ROUTES.SOLAR_ERP,
+    ctaLabel: 'Explore Solar ERP',
+    quoteHref: ROUTES.CONTACT,
+    quoteLabel: 'Request a Free Demo',
+    demoUrl: 'https://solar.klyiatechnology.com/login',
+    demoLabel: 'Explore Live Demo',
     featured: true,
   },
   {
@@ -685,7 +688,7 @@ export const SOLAR_CORE_VISUAL_SERVICES: SolarVisualServiceItem[] = [
     image: '/src/assets/images/solar_erp_dashboard_1795089432209.jpg',
     webpImage: '/src/assets/images/solar_erp_dashboard_1795089432209.webp',
     alt: 'Solar ERP project management dashboard showing kW capacity milestones, BOM stock, and DISCOM status',
-    href: '/services/solar-erp-software/',
+    href: ROUTES.SOLAR_ERP,
     ctaLabel: 'Explore Solar ERP Software',
   },
   {

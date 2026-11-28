@@ -118,7 +118,7 @@ export function discoverSitemapEntries(options?: {
     if (routePath === ROUTES.HOME) {
       priority = '1.0';
       changefreq = 'weekly';
-    } else if (routePath === ROUTES.ERP_HUB) {
+    } else if (routePath === ROUTES.ERP_HUB || routePath === ROUTES.SOLAR_ERP) {
       priority = '0.95';
       changefreq = 'weekly';
     } else if (routePath === ROUTES.SERVICES || routePath === ROUTES.INDUSTRIES) {
@@ -138,7 +138,7 @@ export function discoverSitemapEntries(options?: {
 
     candidates.push({
       rawPath: routePath,
-      category: routePath === ROUTES.ERP_HUB ? 'erp' : 'core',
+      category: routePath === ROUTES.ERP_HUB || routePath === ROUTES.SOLAR_ERP ? 'erp' : 'core',
       priority,
       changefreq,
     });

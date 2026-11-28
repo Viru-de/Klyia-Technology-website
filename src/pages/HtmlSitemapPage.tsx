@@ -23,6 +23,7 @@ const CORE_LINKS = [
   {label: 'Home', href: ROUTES.HOME},
   {label: 'About Us', href: ROUTES.ABOUT},
   {label: 'ERP Software Solutions', href: ROUTES.ERP_HUB},
+  {label: 'Solar ERP Software (Flagship)', href: ROUTES.SOLAR_ERP},
   {label: 'Services Hub', href: ROUTES.SERVICES},
   {label: 'Industries Hub', href: ROUTES.INDUSTRIES},
   {label: 'Locations Hub', href: ROUTES.LOCATIONS},

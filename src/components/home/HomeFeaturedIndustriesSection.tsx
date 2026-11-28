@@ -1,5 +1,6 @@
 import React from 'react';
-import {ArrowRight, CheckCircle2} from 'lucide-react';
+import {ArrowRight, CheckCircle2, ExternalLink} from 'lucide-react';
+import {BRAND} from '../../config/brand.ts';
 import {SOLAR_CORE_VISUAL_SERVICES} from '../../config/homeData.ts';
 import {ROUTES} from '../../config/routes.ts';
 import {saveQuotePrefill} from '../../lib/quotePrefill.ts';
@@ -35,10 +36,11 @@ const PRIORITY_SPOTLIGHTS = [
     image: '/src/assets/images/industry_solar_energy_1795005439181.jpg',
     webpImage: '/src/assets/images/industry_solar_energy_1795005439181.webp',
     alt: 'Commercial and rooftop Solar EPC engineering software and Solar ERP portals',
-    href: '/industries/solar-renewable-energy/',
-    ctaLabel: 'Explore Solar EPC Playbook',
-    secondaryLabel: 'Inspect Solar ERP Features',
-    secondaryHref: '/services/solar-erp-software/',
+    href: ROUTES.SOLAR_ERP,
+    ctaLabel: 'Explore Solar ERP',
+    secondaryLabel: 'Solar EPC Industry Playbook',
+    secondaryHref: '/industries/solar-renewable-energy/',
+    isSolarSpotlight: true,
     bullets: [
       'Residential Rooftop & Commercial C&I project trackers',
       'Panel/Inverter serial & warranty BOM inventory control',
@@ -104,10 +106,23 @@ export function HomeFeaturedIndustriesSection() {
                 </div>
 
                 <div className="pt-4 border-t border-[#303030] flex flex-wrap items-center justify-between gap-3">
-                  <Button href={item.href} variant="primary" size="md">
-                    <span>{item.ctaLabel}</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Button>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <Button href={item.href} variant="primary" size="md" nowrap>
+                      <span>{item.ctaLabel}</span>
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Button>
+                    {'isSolarSpotlight' in item && item.isSolarSpotlight ? (
+                      <a
+                        href={BRAND.solarDemoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border border-[#CDCBCA]/45 px-4 py-2 text-sm font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors whitespace-nowrap"
+                      >
+                        <span>Explore Live Demo</span>
+                        <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      </a>
+                    ) : null}
+                  </div>
                   <Link
                     href={item.secondaryHref}
                     className="text-xs font-semibold text-[#CDCBCA] hover:text-[#D41514] transition-colors"
@@ -122,7 +137,7 @@ export function HomeFeaturedIndustriesSection() {
 
         {/* Dedicated Core Services for Solar & Renewable Energy Visual Grid */}
         <div className="pt-8 border-t border-[#303030] space-y-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
             <div className="max-w-3xl space-y-2">
               <p className="text-xs font-semibold uppercase tracking-wider text-[#D41514]">
                 Solar EPC Software &amp; Digital Infrastructure
@@ -134,16 +149,27 @@ export function HomeFeaturedIndustriesSection() {
                 Dedicated engineering covering solar panel installation pipelines, commercial &amp; industrial Solar EPC execution, Solar ERP project dashboards, and post-commissioning monitoring and maintenance tracking.
               </p>
             </div>
-            <Button
-              href={ROUTES.GET_A_QUOTE}
-              onNavigate={() => saveQuotePrefill({service: 'Solar ERP', industry: 'Solar & Renewable Energy'})}
-              variant="outline"
-              size="md"
-              className="self-start md:self-auto"
-            >
-              <span>Request Solar EPC Quote</span>
-              <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
-            </Button>
+            <div className="flex flex-wrap items-center gap-3 self-start lg:self-auto">
+              <a
+                href={BRAND.solarDemoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#D41514] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap"
+              >
+                <span>Explore Live Demo</span>
+                <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </a>
+              <Button
+                href={ROUTES.CONTACT}
+                onNavigate={() => saveQuotePrefill({service: 'Solar ERP', industry: 'Solar & Renewable Energy'})}
+                variant="outline"
+                size="md"
+                nowrap
+              >
+                <span>Discuss Your Solar ERP</span>
+                <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+              </Button>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">

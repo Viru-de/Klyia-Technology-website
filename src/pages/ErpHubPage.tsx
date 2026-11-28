@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   ChevronRight,
   Cpu,
+  ExternalLink,
   Layers3,
   MessageSquareText,
 } from 'lucide-react';
@@ -18,6 +19,7 @@ import {InnerPageBanner} from '../components/layout/InnerPageBanner.tsx';
 import {VisibleFaqBlock} from '../components/shared/VisibleFaqBlock.tsx';
 import {MediaFrame} from '../components/ui/MediaFrame.tsx';
 import {BANNER_IMAGES, toWebpAssetPath} from '../config/banners.ts';
+import {BRAND} from '../config/brand.ts';
 import {ROUTES} from '../config/routes.ts';
 import type {BreadcrumbEntry} from '../config/seo.ts';
 import {
@@ -190,20 +192,33 @@ export function ErpHubPage({breadcrumbs}: ErpHubPageProps) {
                   </div>
                 </div>
 
-                <div className="border-t border-slate-100 bg-slate-50/80 px-6 py-4 flex items-center justify-between gap-3">
-                  <Link
-                    href={product.canonicalPath}
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-700 hover:text-blue-900 transition-colors"
-                  >
-                    <span>Explore {product.shortTitle}</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
+                <div className="border-t border-slate-100 bg-slate-50/80 px-6 py-4 flex flex-wrap items-center justify-between gap-2.5">
+                  <div className="flex flex-wrap items-center gap-3">
+                    <Link
+                      href={product.slug === 'solar-erp-epc-software' ? ROUTES.SOLAR_ERP : product.canonicalPath}
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-700 hover:text-blue-900 transition-colors"
+                    >
+                      <span>Explore {product.shortTitle}</span>
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+                    {product.slug === 'solar-erp-epc-software' ? (
+                      <a
+                        href={BRAND.solarDemoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 rounded-md bg-[#D41514] px-2.5 py-1 text-xs font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap"
+                      >
+                        <span>Explore Live Demo</span>
+                        <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                      </a>
+                    ) : null}
+                  </div>
                   <button
                     type="button"
                     onClick={() => scrollToConsultationWithSolution(product.name)}
                     className="text-xs font-semibold text-slate-600 hover:text-[#D41514] whitespace-nowrap cursor-pointer"
                   >
-                    Request Demo
+                    Request a Free Demo
                   </button>
                 </div>
               </article>
@@ -373,17 +388,28 @@ export function ErpHubPage({breadcrumbs}: ErpHubPageProps) {
                 <div className="border-t border-slate-200 bg-white px-6 py-4 flex flex-wrap items-center gap-3">
                   <Link
                     href={item.detailHref}
-                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg bg-blue-700 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-blue-800 transition-colors"
+                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg bg-blue-700 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-blue-800 transition-colors whitespace-nowrap"
                   >
                     <span>View Product Details</span>
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </Link>
+                  {item.id === 'klyia-solar-erp' ? (
+                    <a
+                      href={BRAND.solarDemoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg bg-[#D41514] px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap"
+                    >
+                      <span>Explore Live Demo</span>
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  ) : null}
                   <button
                     type="button"
                     onClick={() => scrollToConsultationWithSolution(item.enquirySolutionValue)}
-                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg bg-[#D41514] px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors cursor-pointer"
+                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-800 hover:border-[#D41514] hover:text-[#D41514] transition-colors cursor-pointer whitespace-nowrap"
                   >
-                    <span>Request Similar ERP</span>
+                    <span>{item.id === 'klyia-solar-erp' ? 'Discuss Your Solar ERP' : 'Request Similar ERP'}</span>
                   </button>
                 </div>
               </article>

@@ -1767,7 +1767,7 @@ export const ERP_SHOWCASE_ITEMS: ErpShowcaseItem[] = [
     summary:
       'Unified Solar EPC software architecture covering rooftop and C&I enquiries, site surveys, module/inverter serial allocation, installation stages, and AMC scheduling.',
     workflowFocus: 'Enquiry → Survey → BOM Serials → DISCOM/Installation → AMC',
-    detailHref: '/erp/solar-erp-epc-software/',
+    detailHref: '/solar-erp-software/',
     enquirySolutionValue: 'Solar ERP & EPC Management',
     highlights: [
       'Project-wise kW proposal & survey tracking',

@@ -4,6 +4,7 @@ import {
   ALL_LOCATIONS,
   ALL_SERVICES,
   ERP_LANDING_FAQS,
+  SOLAR_ERP_PAGE_FAQS,
   getBlogArticleBySlug,
   getErpProductBySlug,
   getIndustryBySlug,
@@ -135,6 +136,32 @@ const ROUTE_SEO_MAP: Record<string, PageSeoMetadata> = {
       name: 'Klyia Custom ERP & Business Automation Suite',
       description:
         'Modular cloud and on-premise web ERP software covering CRM, Inventory, Purchase, Sales, Finance & GST, HRM, POS Billing, and Workflow Automation.',
+      applicationCategory: 'BusinessApplication',
+    },
+  },
+  [ROUTES.SOLAR_ERP]: {
+    title: 'Solar ERP Software in India | Solar EPC Project Management – Klyia Technology',
+    description:
+      'Simplify solar EPC operations with Klyia Solar ERP. Manage projects, customers, teams, inventory, installations, payments and business operations through one integrated solar management platform.',
+    canonicalPath: ROUTES.SOLAR_ERP,
+    ogType: 'website',
+    heroImage: BANNER_IMAGES.solarErpDashboard,
+    breadcrumbs: [
+      {name: 'Home', path: ROUTES.HOME},
+      {name: 'ERP Software Solutions', path: ROUTES.ERP_HUB},
+      {name: 'Solar ERP Software', path: ROUTES.SOLAR_ERP},
+    ],
+    faqs: SOLAR_ERP_PAGE_FAQS,
+    serviceSchema: {
+      name: 'Solar ERP Software & Custom Solar EPC Automation',
+      description:
+        'Integrated Solar ERP software and custom workflow automation built by Klyia Technology for residential rooftop and C&I Solar EPC businesses across India.',
+      category: 'Solar EPC Enterprise Resource Planning Software',
+    },
+    softwareSchema: {
+      name: 'Klyia Solar ERP',
+      description:
+        'Web-based Solar ERP software designed to manage solar leads, customers, installations, project milestones, teams, inventory, vendor procurement, and payments.',
       applicationCategory: 'BusinessApplication',
     },
   },

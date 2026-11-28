@@ -58,6 +58,34 @@ h1, h2, h3, h4, h5, h6 {
   text-wrap: balance;
 }
 
+/* Scoped contrast & surface rules strictly for /solar-erp-software/ */
+.solar-erp-page {
+  background-color: #080808;
+  color: #d0d0d0;
+}
+
+.solar-erp-page .solar-section-dark {
+  color: #d0d0d0;
+}
+
+.solar-erp-page .solar-section-dark h1,
+.solar-erp-page .solar-section-dark h2,
+.solar-erp-page .solar-section-dark h3,
+.solar-erp-page .solar-section-dark h4 {
+  color: #cdcbca;
+}
+
+.solar-erp-page .solar-section-light {
+  color: #333333;
+}
+
+.solar-erp-page .solar-section-light h1,
+.solar-erp-page .solar-section-light h2,
+.solar-erp-page .solar-section-light h3,
+.solar-erp-page .solar-section-light h4 {
+  color: #080808;
+}
+
 :focus-visible {
   outline: 2px solid var(--klyia-accent);
   outline-offset: 2px;

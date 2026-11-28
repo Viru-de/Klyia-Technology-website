@@ -50,8 +50,9 @@ export const ERP_MEGA_MENU_GROUPS: MegaMenuServiceColumn[] = [
     href: ROUTES.ERP_HUB,
     items: [
       {label: 'Custom ERP Development', href: '/services/erp-software-development/'},
+      {label: 'Solar ERP Software (Flagship)', href: ROUTES.SOLAR_ERP},
+      {label: 'Solar EPC Operations ERP', href: '/erp/solar-erp-epc-software/'},
       {label: 'Manufacturing ERP', href: '/erp/manufacturing-industrial-erp/'},
-      {label: 'Solar ERP & EPC Software', href: '/erp/solar-erp-epc-software/'},
       {label: 'Inventory Management Software', href: '/services/inventory-management-software/'},
       {label: 'Wholesale & Distribution ERP', href: '/erp/inventory-wholesale-distribution-erp/'},
       {label: 'Fruit Mandi & Trading ERP', href: '/erp/fruit-mandi-trading-erp/'},
@@ -105,7 +106,7 @@ export const SERVICES_MEGA_MENU: MegaMenuServiceColumn[] = [
       {label: 'Custom Software Development', href: '/services/custom-software-development/'},
       {label: 'ERP Software Development', href: '/services/erp-software-development/'},
       {label: 'Manufacturing ERP', href: '/services/manufacturing-erp/'},
-      {label: 'Solar ERP Software', href: '/services/solar-erp-software/'},
+      {label: 'Solar ERP Software', href: ROUTES.SOLAR_ERP},
       {label: 'CRM Software Development', href: '/services/crm-software-development/'},
       {label: 'Inventory & Billing Software', href: '/services/inventory-management-software/'},
     ],
@@ -237,6 +238,7 @@ export const FOOTER_COLUMNS = {
   ] satisfies FooterLinkItem[],
   services: [
     {label: 'ERP Solutions Hub', href: ROUTES.ERP_HUB},
+    {label: 'Solar ERP Software', href: ROUTES.SOLAR_ERP},
     {label: 'Website Development', href: '/services/website-development-services/'},
     {label: 'Custom Software', href: '/services/custom-software-development/'},
     {label: 'ERP Software', href: '/services/erp-software-development/'},

@@ -16,6 +16,7 @@ export const BRAND = {
   phoneHref: 'tel:+918296887643',
   whatsappHref: 'https://wa.me/918296887643',
   whatsappPrefilledHref: buildWhatsAppHref(WHATSAPP_DEFAULT_MESSAGE),
+  solarDemoUrl: 'https://solar.klyiatechnology.com/login',
   officeCoordinates: {
     lat: 21.1590104,
     lng: 81.3353664,

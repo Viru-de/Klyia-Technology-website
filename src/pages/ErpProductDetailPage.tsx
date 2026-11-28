@@ -4,6 +4,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Database,
+  ExternalLink,
   Layers,
   Workflow,
 } from 'lucide-react';
@@ -13,6 +14,7 @@ import {InnerPageBanner} from '../components/layout/InnerPageBanner.tsx';
 import {VisibleFaqBlock} from '../components/shared/VisibleFaqBlock.tsx';
 import {MediaFrame} from '../components/ui/MediaFrame.tsx';
 import {toWebpAssetPath} from '../config/banners.ts';
+import {BRAND} from '../config/brand.ts';
 import {ROUTES} from '../config/routes.ts';
 import type {BreadcrumbEntry} from '../config/seo.ts';
 import {
@@ -81,6 +83,32 @@ export function ErpProductDetailPage({product, breadcrumbs}: ErpProductDetailPag
               <div className="rounded-xl border border-[#D41514]/40 bg-[#141414] p-4 text-sm text-[#CDCBCA] leading-relaxed">
                 <strong className="text-white">Why Custom Build:</strong> {product.workflowFitNote}
               </div>
+              {product.slug === 'solar-erp-epc-software' ? (
+                <div className="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href={BRAND.solarDemoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#D41514] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap"
+                  >
+                    <span>Explore Live Demo</span>
+                    <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  </a>
+                  <Link
+                    href={ROUTES.SOLAR_ERP}
+                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#CDCBCA]/45 bg-[#111111] px-5 py-2.5 text-sm font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors whitespace-nowrap"
+                  >
+                    <span>Solar ERP Platform Overview</span>
+                    <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+                  </Link>
+                  <Link
+                    href={ROUTES.CONTACT}
+                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#303030] px-4 py-2.5 text-sm font-semibold text-[#CDCBCA] hover:border-[#CDCBCA] hover:text-white transition-colors whitespace-nowrap"
+                  >
+                    <span>Discuss Your Solar ERP</span>
+                  </Link>
+                </div>
+              ) : null}
             </div>
 
             <div className="lg:col-span-5">

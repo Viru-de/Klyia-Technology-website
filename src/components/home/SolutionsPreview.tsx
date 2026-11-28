@@ -1,5 +1,5 @@
 import React from 'react';
-import {ArrowRight, Check} from 'lucide-react';
+import {ArrowRight, Check, ExternalLink} from 'lucide-react';
 import {TECHNOLOGY_SOLUTIONS} from '../../config/homeData.ts';
 import {ROUTES} from '../../config/routes.ts';
 import {saveQuotePrefill} from '../../lib/quotePrefill.ts';
@@ -51,20 +51,33 @@ export function SolutionsPreview() {
                 </ul>
               </div>
 
-              <div className="mt-7 pt-5 border-t border-[#303030] flex items-center justify-between gap-4">
-                <Link
-                  href={solution.href}
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#CDCBCA] hover:text-[#D41514] transition-colors"
-                >
-                  <span>{solution.ctaLabel}</span>
-                  <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
-                </Link>
+              <div className="mt-7 pt-5 border-t border-[#303030] flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-3">
+                  {solution.demoUrl ? (
+                    <a
+                      href={solution.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg bg-[#D41514] px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap"
+                    >
+                      <span>{solution.demoLabel || 'Explore Live Demo'}</span>
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  ) : null}
+                  <Link
+                    href={solution.href}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#CDCBCA] hover:text-[#D41514] transition-colors whitespace-nowrap"
+                  >
+                    <span>{solution.ctaLabel}</span>
+                    <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+                  </Link>
+                </div>
                 <Link
                   href={solution.quoteHref || ROUTES.GET_A_QUOTE}
                   onNavigate={() =>
                     saveQuotePrefill({service: solution.quotePrefillService || solution.title})
                   }
-                  className="text-xs font-semibold text-[#969696] hover:text-white transition-colors"
+                  className="text-xs font-semibold text-[#969696] hover:text-white transition-colors whitespace-nowrap"
                 >
                   {solution.quoteLabel || `Request ${solution.title} Quote`}
                 </Link>

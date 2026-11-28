@@ -4,11 +4,14 @@ import {
   Boxes,
   Building2,
   ClipboardCheck,
+  ExternalLink,
   Factory,
   FileSpreadsheet,
   SunMedium,
   Warehouse,
 } from 'lucide-react';
+import {BRAND} from '../../config/brand.ts';
+import {ROUTES} from '../../config/routes.ts';
 import {Link} from '../../lib/router.tsx';
 
 type ConsoleTabId = 'manufacturing' | 'solar' | 'mandi' | 'finance';
@@ -49,8 +52,8 @@ const CONSOLE_TABS: ConsoleTabSpec[] = [
     id: 'solar',
     label: 'Solar EPC Projects',
     moduleTitle: 'Site Survey → BOM Serials → DISCOM & AMC Pipeline',
-    erpHref: '/erp/solar-erp-epc-software/',
-    erpLabel: 'Explore Solar ERP & EPC',
+    erpHref: ROUTES.SOLAR_ERP,
+    erpLabel: 'Explore Solar ERP Software',
     icon: SunMedium,
     summaryCells: [
       {label: 'Survey & Sizing Queue', value: '19 Sites', note: 'Rooftop & C&I Proposals'},
@@ -175,13 +178,26 @@ export function ErpDashboardShowcase() {
             </div>
           </div>
 
-          <Link
-            href={activeTab.erpHref}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-700 hover:text-blue-900 whitespace-nowrap shrink-0"
-          >
-            <span>{activeTab.erpLabel}</span>
-            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-3">
+            {activeTab.id === 'solar' ? (
+              <a
+                href={BRAND.solarDemoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-[#D41514] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap shrink-0"
+              >
+                <span>Explore Live Demo</span>
+                <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              </a>
+            ) : null}
+            <Link
+              href={activeTab.erpHref}
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-700 hover:text-blue-900 whitespace-nowrap shrink-0"
+            >
+              <span>{activeTab.erpLabel}</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
 
         {/* Summary Cards */}
