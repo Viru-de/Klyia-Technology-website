@@ -335,6 +335,31 @@ async function createAppServer() {
     res.status(200).json({status: 'ok', service: 'klyia-technology'});
   });
 
+  app.get('/googlef8e53714566f95f1.html', async (_req: Request, res: Response, next: NextFunction) => {
+    const fileName = 'googlef8e53714566f95f1.html';
+    const candidatePath = isProduction
+      ? path.resolve(projectRoot, 'dist/client', fileName)
+      : path.resolve(projectRoot, 'public', fileName);
+    const fallbackPath = path.resolve(projectRoot, 'public', fileName);
+
+    try {
+      let targetPath = candidatePath;
+      try {
+        await fs.access(targetPath);
+      } catch {
+        targetPath = fallbackPath;
+      }
+      const content = await fs.readFile(targetPath);
+      res
+        .status(200)
+        .setHeader('Content-Type', 'text/html; charset=utf-8')
+        .setHeader('Cache-Control', 'public, max-age=3600')
+        .send(content);
+    } catch (error) {
+      next(error);
+    }
+  });
+
   app.get('/robots.txt', (req: Request, res: Response) => {
     const baseUrl = normalizeCanonicalSitemapBaseUrl(getRequestOrigin(req));
     res
