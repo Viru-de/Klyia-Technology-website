@@ -331,17 +331,17 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
       role="dialog"
       aria-modal="false"
       aria-label="Klyia Technology Enquiry Chat"
-      className="fixed bottom-4 right-4 left-4 sm:left-auto z-[80] flex flex-col w-auto sm:w-[400px] max-h-[calc(100vh-2rem)] rounded-2xl border border-[#303030] bg-[#080808] shadow-[0_24px_60px_rgba(0,0,0,0.88)] overflow-hidden"
+      className="fixed bottom-4 right-4 left-4 sm:left-auto z-[80] flex flex-col w-auto sm:w-[400px] max-h-[calc(100vh-2rem)] rounded-2xl border border-[#134E4B] bg-[#FFFFFF] shadow-[0_24px_60px_rgba(1,37,35,0.45)] overflow-hidden"
     >
       {/* Header */}
-      <div className="flex items-center justify-between gap-3 bg-[#141414] px-4 py-3.5 border-b border-[#303030]">
+      <div className="flex items-center justify-between gap-3 bg-[#013230] px-4 py-3.5 border-b border-[#134E4B]">
         <div className="flex items-center gap-2.5 min-w-0">
-          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#D41514] text-white">
+          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#FF6A1F] text-[#013230]">
             <MessageSquare className="w-4 h-4" aria-hidden="true" />
           </span>
           <div className="min-w-0">
-            <p className="text-sm font-bold text-white truncate">Klyia Technology Support</p>
-            <p className="text-[11px] text-[#969696] truncate">
+            <p className="text-sm font-bold text-[#FFFFFF] truncate">Klyia Technology Support</p>
+            <p className="text-[11px] text-[#FFFFFF]/80 truncate">
               {step === 'chat'
                 ? 'Enquiry Chat · Awaiting team reply'
                 : 'Direct Business Enquiry Desk'}
@@ -355,7 +355,7 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
               onClick={handleResetChat}
               title="Start new enquiry"
               aria-label="Start a new enquiry"
-              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[#303030] bg-[#111111] text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors cursor-pointer"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[#1D5E5A] bg-[#012523] text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-[#FF6A1F] transition-colors cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
             </button>
@@ -364,7 +364,7 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
             type="button"
             onClick={onClose}
             aria-label="Close chat window"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[#303030] bg-[#111111] text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors cursor-pointer"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[#1D5E5A] bg-[#012523] text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-[#FF6A1F] transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" aria-hidden="true" />
           </button>
@@ -373,12 +373,12 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
 
       {step === 'form' ? (
         /* Step 1: Simplified Visitor Details Gate (Full Name + Phone Number ONLY) */
-        <div className="flex-1 overflow-y-auto p-4 space-y-3.5">
-          <div className="rounded-xl border border-[#303030] bg-[#141414] p-3.5 space-y-1">
-            <p className="text-xs font-bold text-white">
+        <div className="flex-1 overflow-y-auto p-4 space-y-3.5 bg-[#FFFFFF]">
+          <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-3.5 space-y-1">
+            <p className="text-xs font-bold text-[#013230]">
               Welcome to Klyia Technology!
             </p>
-            <p className="text-xs leading-relaxed text-[#CDCBCA]">
+            <p className="text-xs leading-relaxed text-[#2D5452]">
               Enter your name and phone number to start an enquiry chat with our team.
             </p>
           </div>
@@ -386,9 +386,9 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
           {formError ? (
             <div
               role="alert"
-              className="flex items-start gap-2 rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-3 py-2 text-xs font-medium text-white"
+              className="flex items-start gap-2 rounded-lg border border-[#C9480A]/50 bg-[#FF6A1F]/12 px-3 py-2 text-xs font-medium text-[#013230]"
             >
-              <AlertCircle className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+              <AlertCircle className="w-4 h-4 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
               <span>{formError}</span>
             </div>
           ) : null}
@@ -407,7 +407,7 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
             </div>
 
             <div>
-              <label htmlFor="chat-name" className="block text-xs font-semibold text-[#CDCBCA] mb-1.5">
+              <label htmlFor="chat-name" className="block text-xs font-semibold text-[#013230] mb-1.5">
                 Full Name *
               </label>
               <input
@@ -422,12 +422,12 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
                   if (formError) setFormError(null);
                 }}
                 placeholder="Enter your full name"
-                className="w-full h-10 rounded-lg border border-[#303030] bg-[#111111] px-3 text-xs text-white placeholder:text-[#969696]/70 focus:border-[#D41514] focus:outline-none"
+                className="w-full h-10 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 text-xs text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
               />
             </div>
 
             <div>
-              <label htmlFor="chat-phone" className="block text-xs font-semibold text-[#CDCBCA] mb-1.5">
+              <label htmlFor="chat-phone" className="block text-xs font-semibold text-[#013230] mb-1.5">
                 Phone Number *
               </label>
               <input
@@ -443,14 +443,14 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
                   if (formError) setFormError(null);
                 }}
                 placeholder="Enter your mobile number"
-                className="w-full h-10 rounded-lg border border-[#303030] bg-[#111111] px-3 text-xs text-white placeholder:text-[#969696]/70 focus:border-[#D41514] focus:outline-none"
+                className="w-full h-10 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 text-xs text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
               />
             </div>
 
             <button
               type="submit"
               disabled={startingChat}
-              className="flex w-full h-10 items-center justify-center gap-2 rounded-lg bg-[#D41514] px-4 text-xs font-semibold text-white hover:bg-[#E31E1D] disabled:opacity-60 transition-colors cursor-pointer"
+              className="flex w-full h-10 items-center justify-center gap-2 rounded-lg bg-[#FF6A1F] px-4 text-xs font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white disabled:opacity-60 transition-colors cursor-pointer"
             >
               <span>{startingChat ? 'Starting Chat...' : 'Start Enquiry Chat'}</span>
               <Send className="w-3.5 h-3.5" aria-hidden="true" />
@@ -460,28 +460,28 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
       ) : (
         /* Step 2: Conversation View (Strictly gated behind Step 1) */
         <>
-          <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-[#080808] max-h-[340px]">
+          <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-[#FFFFFF] max-h-[340px]">
             {/* Personalized Welcome & Honest Status Notice */}
-            <div className="rounded-xl border border-[#303030] bg-[#141414] p-3.5 space-y-2">
-              <p className="text-xs font-bold text-white">
+            <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-3.5 space-y-2">
+              <p className="text-xs font-bold text-[#013230]">
                 Hello {activeSession?.name}, thank you for reaching out to Klyia Technology.
               </p>
-              <p className="text-[11px] text-[#CDCBCA] leading-relaxed">
+              <p className="text-[11px] text-[#2D5452] leading-relaxed">
                 {activeSession?.service ? (
                   <>
-                    <strong className="text-white">Service:</strong> {activeSession.service}
+                    <strong className="text-[#013230]">Service:</strong> {activeSession.service}
                     <br />
                   </>
                 ) : null}
-                <strong className="text-white">Ref ID:</strong>{' '}
-                <span className="font-[family-name:var(--font-mono)]">{activeSession?.referenceId}</span>
+                <strong className="text-[#013230]">Ref ID:</strong>{' '}
+                <span className="font-[family-name:var(--font-mono)] text-[#013230]">{activeSession?.referenceId}</span>
               </p>
-              <div className="flex items-start gap-2 rounded-lg border border-[#303030] bg-[#080808] px-2.5 py-2 text-[11px] text-[#CDCBCA]">
-                <Clock className="w-3.5 h-3.5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+              <div className="flex items-start gap-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-2.5 py-2 text-[11px] text-[#013230]">
+                <Clock className="w-3.5 h-3.5 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{activeSession?.emailNotice}</span>
               </div>
               {messages.length === 0 ? (
-                <p className="text-[11px] text-[#969696]">
+                <p className="text-[11px] text-[#446B68]">
                   Ask a question or share your requirements below to start chatting.
                 </p>
               ) : null}
@@ -493,25 +493,25 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
                 key={msg.id}
                 className="flex flex-col items-end space-y-1"
               >
-                <div className="max-w-[88%] rounded-xl rounded-br-xs border border-[#D41514]/40 bg-[#1B1B1B] px-3.5 py-2.5 text-xs leading-relaxed text-white">
+                <div className="max-w-[88%] rounded-xl rounded-br-xs border border-[#013230] bg-[#013230] px-3.5 py-2.5 text-xs leading-relaxed text-[#FFFFFF]">
                   {msg.message}
                 </div>
-                <div className="flex items-center gap-1.5 text-[10px] text-[#969696]">
+                <div className="flex items-center gap-1.5 text-[10px] text-[#446B68]">
                   {msg.emailStatus === 'sending' ? (
                     <span>Sending enquiry...</span>
                   ) : msg.emailStatus === 'sent' ? (
-                    <span className="inline-flex items-center gap-1 text-[#CDCBCA]">
+                    <span className="inline-flex items-center gap-1 text-[#013230]">
                       <CheckCircle2 className="w-3 h-3 text-[#25D366]" aria-hidden="true" />
                       <span>Received &amp; delivered</span>
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1.5 text-[#CDCBCA]">
-                      <ShieldCheck className="w-3 h-3 text-[#D41514]" aria-hidden="true" />
+                    <span className="inline-flex items-center gap-1.5 text-[#013230]">
+                      <ShieldCheck className="w-3 h-3 text-[#C9480A]" aria-hidden="true" />
                       <span>Saved — notification delayed</span>
                       <button
                         type="button"
                         onClick={() => void handleSendMessage(undefined, msg.message)}
-                        className="underline text-white hover:text-[#D41514] cursor-pointer"
+                        className="underline text-[#013230] hover:text-[#C9480A] cursor-pointer"
                       >
                         Retry
                       </button>
@@ -524,7 +524,7 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
             {chatError ? (
               <div
                 role="alert"
-                className="rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-3 py-2 text-[11px] text-white"
+                className="rounded-lg border border-[#C9480A]/50 bg-[#FF6A1F]/12 px-3 py-2 text-[11px] text-[#013230]"
               >
                 {chatError}
               </div>
@@ -535,7 +535,7 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
 
           <form
             onSubmit={(e) => void handleSendMessage(e)}
-            className="border-t border-[#303030] bg-[#141414] p-3 flex items-center gap-2"
+            className="border-t border-[#013230]/15 bg-[#FFFFFF] p-3 flex items-center gap-2"
           >
             <label htmlFor="chat-reply-input" className="sr-only">
               Write a message to Klyia Technology
@@ -546,13 +546,13 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
               value={draftMessage}
               onChange={(e) => setDraftMessage(e.target.value)}
               placeholder="Add more details or send a message..."
-              className="flex-1 rounded-lg border border-[#303030] bg-[#080808] px-3 py-2 text-xs text-white placeholder:text-[#969696]/70 focus:border-[#D41514] focus:outline-none"
+              className="flex-1 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 py-2 text-xs text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
             />
             <button
               type="submit"
               disabled={sendingMsg || draftMessage.trim().length < 2}
               aria-label="Send message"
-              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#D41514] text-white hover:bg-[#E31E1D] disabled:opacity-50 transition-colors cursor-pointer"
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#FF6A1F] text-[#013230] hover:bg-[#E8590C] hover:text-white disabled:opacity-50 transition-colors cursor-pointer"
             >
               <Send className="w-4 h-4" aria-hidden="true" />
             </button>
@@ -561,21 +561,21 @@ export function WebsiteChatbox({isOpen, onClose}: WebsiteChatboxProps) {
       )}
 
       {/* Persistent Direct Human Escalation Footer (WhatsApp + Call Now) */}
-      <div className="border-t border-[#303030] bg-[#111111] px-3.5 py-2.5 grid grid-cols-2 gap-2">
+      <div className="border-t border-[#134E4B] bg-[#012523] px-3.5 py-2.5 grid grid-cols-2 gap-2">
         <a
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border border-[#303030] bg-[#141414] px-2.5 text-[11px] font-semibold text-[#CDCBCA] hover:border-[#25D366] hover:text-white transition-colors whitespace-nowrap"
+          className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border border-[#1D5E5A] bg-[#013230] px-2.5 text-[11px] font-semibold text-[#FFFFFF] hover:border-[#25D366] hover:bg-[#024542] transition-colors whitespace-nowrap"
         >
           <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366]" />
           <span>WhatsApp Chat</span>
         </a>
         <a
           href={BRAND.phoneHref}
-          className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border border-[#303030] bg-[#141414] px-2.5 text-[11px] font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors whitespace-nowrap"
+          className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border border-[#1D5E5A] bg-[#013230] px-2.5 text-[11px] font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:bg-[#024542] transition-colors whitespace-nowrap"
         >
-          <Phone className="w-3.5 h-3.5 text-[#D41514]" aria-hidden="true" />
+          <Phone className="w-3.5 h-3.5 text-[#FF6A1F]" aria-hidden="true" />
           <span>Call Now</span>
         </a>
       </div>

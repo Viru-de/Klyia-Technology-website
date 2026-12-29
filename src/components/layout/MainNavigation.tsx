@@ -69,14 +69,14 @@ export function MainNavigation({
                 }}
                 className={`relative inline-flex items-center gap-1 py-2 text-[13px] xl:text-sm font-medium whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer ${
                   isActive || isMenuOpen
-                    ? 'text-white font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#D41514] after:shadow-[0_0_8px_rgba(212,21,20,0.6)]'
-                    : 'text-[#CDCBCA] hover:text-white hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:right-0 hover:after:h-[2px] hover:after:bg-[#D41514]/70'
+                    ? 'text-[#FFFFFF] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#FF6A1F]'
+                    : 'text-[#FFFFFF] hover:text-[#FF6A1F] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:right-0 hover:after:h-[2px] hover:after:bg-[#FF6A1F]/80'
                 }`}
               >
                 <span>{item.label}</span>
                 <ChevronDown
                   className={`w-3.5 h-3.5 xl:w-4 xl:h-4 transition-transform duration-150 ${
-                    isMenuOpen ? 'rotate-180 text-[#D41514]' : 'text-[#969696]'
+                    isMenuOpen ? 'rotate-180 text-[#FF6A1F]' : 'text-[#FFFFFF]/80'
                   }`}
                   aria-hidden="true"
                 />
@@ -93,8 +93,8 @@ export function MainNavigation({
             aria-current={isActive ? 'page' : undefined}
             className={`relative py-2 text-[13px] xl:text-sm whitespace-nowrap shrink-0 transition-colors duration-150 ${
               isActive
-                ? 'font-semibold text-white after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#D41514] after:shadow-[0_0_8px_rgba(212,21,20,0.6)]'
-                : 'font-medium text-[#CDCBCA] hover:text-white after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#D41514]/70 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-150 after:origin-left'
+                ? 'font-semibold text-[#FFFFFF] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#FF6A1F]'
+                : 'font-medium text-[#FFFFFF] hover:text-[#FF6A1F] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#FF6A1F] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-150 after:origin-left'
             }`}
           >
             {item.label}

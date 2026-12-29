@@ -24,15 +24,15 @@ export function NotFoundPage({breadcrumbs}: NotFoundPageProps) {
         ctaHref={STATIC_PAGE_BANNERS.notFound.ctaHref}
       />
 
-      <section className="bg-[#080808] py-16 sm:py-20">
+      <section className="bg-[#FFFFFF] py-16 sm:py-20">
         <Container className="text-center max-w-xl space-y-5">
-          <p className="font-[family-name:var(--font-mono)] text-sm font-semibold text-[#D41514]">
+          <p className="font-[family-name:var(--font-mono)] text-sm font-semibold text-[#C9480A]">
             HTTP 404
           </p>
-          <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#CDCBCA]">
+          <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
             We couldn&apos;t locate that route
           </h2>
-          <p className="text-base text-[#969696]">
+          <p className="text-base text-[#2D5452]">
             Return to the homepage or browse our services and industries to find what you need.
           </p>
           <div className="pt-2 flex flex-wrap justify-center gap-3.5">

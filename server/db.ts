@@ -233,6 +233,20 @@ export function getDatabase(): DatabaseSync {
 
   ensureColumnMigrations(db);
 
+  // Non-destructive seed floor: lets deployments resume from a known count
+  // without ever lowering or resetting an already higher persisted total.
+  const rawSeedMin = process.env.VISITOR_COUNTER_SEED_MIN?.trim();
+  if (rawSeedMin && /^\d+$/.test(rawSeedMin)) {
+    const seedMin = Number.parseInt(rawSeedMin, 10);
+    if (Number.isSafeInteger(seedMin) && seedMin > 0) {
+      db.prepare(
+        `UPDATE visitor_stats
+         SET total_visitors = ?, updated_at = ?
+         WHERE id = 1 AND total_visitors < ?`,
+      ).run(seedMin, new Date().toISOString(), seedMin);
+    }
+  }
+
   dbInstance = db;
   return dbInstance;
 }
@@ -295,6 +309,58 @@ export function getTotalVisitors(): number {
     .prepare('SELECT total_visitors FROM visitor_stats WHERE id = 1')
     .get() as {total_visitors?: number} | undefined;
   return typeof row?.total_visitors === 'number' ? row.total_visitors : 0;
+}
+
+export function getVisitorStatsSnapshot(): {
+  totalVisitors: number;
+  uniqueSessionCount: number;
+  updatedAt: string | null;
+} {
+  const db = getDatabase();
+  const statsRow = db
+    .prepare('SELECT total_visitors, updated_at FROM visitor_stats WHERE id = 1')
+    .get() as {total_visitors?: number; updated_at?: string} | undefined;
+  const sessionRow = db
+    .prepare('SELECT COUNT(*) AS cnt FROM visitor_sessions')
+    .get() as {cnt?: number} | undefined;
+  return {
+    totalVisitors: typeof statsRow?.total_visitors === 'number' ? statsRow.total_visitors : 0,
+    uniqueSessionCount: typeof sessionRow?.cnt === 'number' ? sessionRow.cnt : 0,
+    updatedAt: statsRow?.updated_at ?? null,
+  };
+}
+
+export function setTotalVisitorsAdmin(newCount: number): number {
+  const db = getDatabase();
+  const safeCount = Math.max(0, Math.floor(newCount));
+  db.exec('BEGIN IMMEDIATE');
+  try {
+    db.prepare(
+      'UPDATE visitor_stats SET total_visitors = ?, updated_at = ? WHERE id = 1',
+    ).run(safeCount, new Date().toISOString());
+    db.exec('COMMIT');
+    return safeCount;
+  } catch (error) {
+    db.exec('ROLLBACK');
+    throw error;
+  }
+}
+
+export function resetVisitorsAdmin(): number {
+  const db = getDatabase();
+  const nowIso = new Date().toISOString();
+  db.exec('BEGIN IMMEDIATE');
+  try {
+    db.prepare('DELETE FROM visitor_sessions').run();
+    db.prepare(
+      'UPDATE visitor_stats SET total_visitors = 0, updated_at = ? WHERE id = 1',
+    ).run(nowIso);
+    db.exec('COMMIT');
+    return 0;
+  } catch (error) {
+    db.exec('ROLLBACK');
+    throw error;
+  }
 }
 
 export function recordUniqueVisitor(visitorHash: string): {

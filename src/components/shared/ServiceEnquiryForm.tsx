@@ -157,29 +157,29 @@ export function ServiceEnquiryForm({
   };
 
   return (
-    <div className="rounded-2xl border border-[#303030] bg-[#111111] p-6 sm:p-8 space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-5 border-b border-[#303030]">
+    <div className="rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-8 space-y-6 shadow-sm">
+      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-5 border-b border-[#013230]/15">
         <div className="space-y-1.5">
-          <h2 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-white">
+          <h2 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-[#013230]">
             {heading}
           </h2>
-          <p className="text-sm text-[#969696] leading-relaxed">{subtitle}</p>
+          <p className="text-sm text-[#2D5452] leading-relaxed">{subtitle}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2 shrink-0">
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#303030] bg-[#141414] px-3.5 text-xs font-semibold text-[#CDCBCA] hover:border-[#25D366] hover:text-white transition-colors"
+            className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 text-xs font-semibold text-[#013230] hover:border-[#25D366] hover:bg-[#013230]/5 transition-colors"
           >
             <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />
             <span>WhatsApp</span>
           </a>
           <a
             href={BRAND.phoneHref}
-            className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#303030] bg-[#141414] px-3.5 text-xs font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors"
+            className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 text-xs font-semibold text-[#013230] hover:border-[#FF6A1F] hover:bg-[#013230]/5 transition-colors"
           >
-            <Phone className="w-3.5 h-3.5 text-[#D41514]" aria-hidden="true" />
+            <Phone className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
             <span>Call Now</span>
           </a>
         </div>
@@ -188,20 +188,20 @@ export function ServiceEnquiryForm({
       {submissionResult ? (
         <div
           role="status"
-          className="rounded-xl border border-[#D41514]/45 bg-[#1B1B1B] p-6 space-y-3"
+          className="rounded-xl border border-[#FF6A1F]/45 bg-[#FFFFFF] p-6 space-y-3"
         >
-          <div className="flex items-center gap-2.5 text-white font-bold">
-            <CheckCircle2 className="w-5 h-5 text-[#D41514]" aria-hidden="true" />
+          <div className="flex items-center gap-2.5 text-[#013230] font-bold">
+            <CheckCircle2 className="w-5 h-5 text-[#C9480A]" aria-hidden="true" />
             <span>
               {submissionResult.emailDelivered
                 ? 'Enquiry Received Successfully'
                 : 'Enquiry Saved — Notification Delayed'}
             </span>
           </div>
-          <p className="text-sm text-[#CDCBCA] leading-relaxed">
+          <p className="text-sm text-[#2D5452] leading-relaxed">
             {submissionResult.statusMessage}{' '}
             Reference ID:{' '}
-            <span className="font-[family-name:var(--font-mono)] font-semibold text-white">
+            <span className="font-[family-name:var(--font-mono)] font-semibold text-[#013230]">
               {submissionResult.referenceId}
             </span>
             .
@@ -220,9 +220,9 @@ export function ServiceEnquiryForm({
           {errorMsg ? (
             <div
               role="alert"
-              className="flex items-start gap-2.5 rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-4 py-3 text-sm font-medium text-white"
+              className="flex items-start gap-2.5 rounded-lg border border-[#C9480A]/50 bg-[#FF6A1F]/12 px-4 py-3 text-sm font-medium text-[#013230]"
             >
-              <AlertCircle className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+              <AlertCircle className="w-4 h-4 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
               <span>{errorMsg}</span>
             </div>
           ) : null}
@@ -244,7 +244,7 @@ export function ServiceEnquiryForm({
             <div>
               <label
                 htmlFor={`enq-name-${type}`}
-                className="block text-sm font-semibold text-[#CDCBCA] mb-1.5"
+                className="block text-sm font-semibold text-[#013230] mb-1.5"
               >
                 Full Name *
               </label>
@@ -255,13 +255,13 @@ export function ServiceEnquiryForm({
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Your full name"
-                className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/65 focus:border-[#FF6A1F] focus:outline-none"
               />
             </div>
             <div>
               <label
                 htmlFor={`enq-company-${type}`}
-                className="block text-sm font-semibold text-[#CDCBCA] mb-1.5"
+                className="block text-sm font-semibold text-[#013230] mb-1.5"
               >
                 Company / Business Name *
               </label>
@@ -272,7 +272,7 @@ export function ServiceEnquiryForm({
                 value={company}
                 onChange={(e) => setCompany(e.target.value)}
                 placeholder="Company or solar EPC firm"
-                className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/65 focus:border-[#FF6A1F] focus:outline-none"
               />
             </div>
           </div>
@@ -281,7 +281,7 @@ export function ServiceEnquiryForm({
             <div>
               <label
                 htmlFor={`enq-phone-${type}`}
-                className="block text-sm font-semibold text-[#CDCBCA] mb-1.5"
+                className="block text-sm font-semibold text-[#013230] mb-1.5"
               >
                 Mobile Number *
               </label>
@@ -292,13 +292,13 @@ export function ServiceEnquiryForm({
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+91 98XXXXXXXX"
-                className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/65 focus:border-[#FF6A1F] focus:outline-none"
               />
             </div>
             <div>
               <label
                 htmlFor={`enq-email-${type}`}
-                className="block text-sm font-semibold text-[#CDCBCA] mb-1.5"
+                className="block text-sm font-semibold text-[#013230] mb-1.5"
               >
                 Email Address *
               </label>
@@ -309,13 +309,13 @@ export function ServiceEnquiryForm({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="name@company.com"
-                className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/65 focus:border-[#FF6A1F] focus:outline-none"
               />
             </div>
             <div>
               <label
                 htmlFor={`enq-service-${type}`}
-                className="block text-sm font-semibold text-[#CDCBCA] mb-1.5"
+                className="block text-sm font-semibold text-[#013230] mb-1.5"
               >
                 Selected Service *
               </label>
@@ -323,10 +323,10 @@ export function ServiceEnquiryForm({
                 id={`enq-service-${type}`}
                 value={service}
                 onChange={(e) => setService(e.target.value)}
-                className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3 py-2.5 text-sm text-[#CDCBCA] focus:border-[#D41514] focus:outline-none"
+                className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 py-2.5 text-sm text-[#013230] focus:border-[#FF6A1F] focus:outline-none"
               >
                 {serviceOptions.map((opt) => (
-                  <option key={opt} value={opt} className="bg-[#111111] text-[#CDCBCA]">
+                  <option key={opt} value={opt} className="bg-[#FFFFFF] text-[#013230]">
                     {opt}
                   </option>
                 ))}
@@ -337,7 +337,7 @@ export function ServiceEnquiryForm({
           <div>
             <label
               htmlFor={`enq-message-${type}`}
-              className="block text-sm font-semibold text-[#CDCBCA] mb-1.5"
+              className="block text-sm font-semibold text-[#013230] mb-1.5"
             >
               Project or Requirement Details *
             </label>
@@ -348,23 +348,23 @@ export function ServiceEnquiryForm({
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               placeholder="Share your workflow, project capacity, city, or digital goals."
-              className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+              className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/65 focus:border-[#FF6A1F] focus:outline-none"
             />
           </div>
 
-          <div className="space-y-2 rounded-lg border border-[#303030] bg-[#080808] p-3.5">
-            <label className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-[#CDCBCA]">
+          <div className="space-y-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] p-3.5">
+            <label className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-[#2D5452]">
               <input
                 type="checkbox"
                 checked={consent}
                 onChange={(e) => setConsent(e.target.checked)}
-                className="mt-0.5 h-4 w-4 rounded border-[#303030] bg-[#141414] accent-[#D41514] shrink-0"
+                className="mt-0.5 h-4 w-4 rounded border-[#013230]/15 bg-[#FFFFFF] accent-[#FF6A1F] shrink-0"
               />
               <span>
                 I consent to share these details with Klyia Technology strictly so your team can respond to my enquiry.{' '}
                 <Link
                   href={ROUTES.PRIVACY_POLICY}
-                  className="underline underline-offset-2 text-white hover:text-[#D41514]"
+                  className="underline underline-offset-2 text-[#013230] hover:text-[#C9480A]"
                 >
                   Privacy Policy
                 </Link>

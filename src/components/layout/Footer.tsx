@@ -14,7 +14,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#080808] text-[#969696] border-t border-[#303030]">
+    <footer className="bg-[#013230] text-[#FFFFFF]/80 border-t border-[#134E4B]">
       <Container className="pt-14 pb-24 sm:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Intro & Office Contact */}
@@ -26,22 +26,22 @@ export function Footer() {
             >
               <Logo size="md" theme="dark" />
             </Link>
-            <p className="text-sm leading-relaxed text-[#969696] max-w-sm">
+            <p className="text-sm leading-relaxed text-[#FFFFFF]/80 max-w-sm">
               {BRAND.footerSummary}
             </p>
-            <p className="text-xs font-semibold tracking-wide text-[#D41514]">
+            <p className="text-xs font-bold tracking-wide text-[#FF6A1F]">
               {BRAND.tagline}
             </p>
 
-            <ul className="pt-2 space-y-2.5 text-sm text-[#969696]">
+            <ul className="pt-2 space-y-2.5 text-sm text-[#FFFFFF]/80">
               <li className="flex flex-wrap items-center gap-x-5 gap-y-2">
                 <a
                   href={BRAND.phoneHref}
                   aria-label="Call Now on +91 8296887643"
-                  className="inline-flex items-center gap-2 hover:text-[#D41514] transition-colors"
+                  className="inline-flex items-center gap-2 hover:text-[#FF6A1F] transition-colors"
                 >
-                  <Phone className="w-4 h-4 text-[#D41514] shrink-0" aria-hidden="true" />
-                  <span className="tabular-nums text-[#CDCBCA] hover:text-[#D41514]">
+                  <Phone className="w-4 h-4 text-[#FF6A1F] shrink-0" aria-hidden="true" />
+                  <span className="tabular-nums text-[#FFFFFF] hover:text-[#FF6A1F]">
                     Call Now: {BRAND.phoneDisplay}
                   </span>
                 </a>
@@ -49,7 +49,7 @@ export function Footer() {
                   href={BRAND.whatsappPrefilledHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 hover:text-[#25D366] transition-colors"
+                  className="inline-flex items-center gap-2 hover:text-[#FF6A1F] transition-colors text-[#FFFFFF]"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-[#25D366] shrink-0" />
                   <span>WhatsApp Chat</span>
@@ -58,22 +58,22 @@ export function Footer() {
               <li>
                 <a
                   href={`mailto:${BRAND.email}`}
-                  className="inline-flex items-center gap-2 hover:text-[#D41514] transition-colors break-all"
+                  className="inline-flex items-center gap-2 text-[#FFFFFF] hover:text-[#FF6A1F] transition-colors break-all"
                 >
-                  <Mail className="w-4 h-4 text-[#D41514] shrink-0" aria-hidden="true" />
+                  <Mail className="w-4 h-4 text-[#FF6A1F] shrink-0" aria-hidden="true" />
                   <span>{BRAND.email}</span>
                 </a>
               </li>
               <li className="inline-flex items-start gap-2 pt-0.5">
-                <MapPin className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
-                <address className="not-italic text-xs leading-relaxed text-[#969696]">
+                <MapPin className="w-4 h-4 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
+                <address className="not-italic text-xs leading-relaxed text-[#FFFFFF]/80">
                   {BRAND.address.full}
                 </address>
               </li>
             </ul>
 
             <div className="pt-1 space-y-2.5">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#CDCBCA]">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]">
                 Follow Us
               </p>
               <SocialLinks variant="footer" />
@@ -82,7 +82,7 @@ export function Footer() {
 
           {/* Services Column */}
           <nav aria-label="Main Services" className="lg:col-span-2">
-            <p className="text-sm font-semibold text-[#CDCBCA] tracking-wide mb-4">
+            <p className="text-sm font-bold text-[#FFFFFF] tracking-wide mb-4">
               Main Services
             </p>
             <ul className="space-y-2.5 text-xs sm:text-sm">
@@ -90,7 +90,7 @@ export function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-[#969696] hover:text-[#D41514] transition-colors duration-150"
+                    className="text-[#FFFFFF]/80 hover:text-[#FF6A1F] transition-colors duration-150"
                   >
                     {item.label}
                   </Link>
@@ -101,7 +101,7 @@ export function Footer() {
 
           {/* Industries Column */}
           <nav aria-label="Industries" className="lg:col-span-2">
-            <p className="text-sm font-semibold text-[#CDCBCA] tracking-wide mb-4">
+            <p className="text-sm font-bold text-[#FFFFFF] tracking-wide mb-4">
               Industries
             </p>
             <ul className="space-y-2.5 text-xs sm:text-sm">
@@ -109,7 +109,7 @@ export function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-[#969696] hover:text-[#D41514] transition-colors duration-150"
+                    className="text-[#FFFFFF]/80 hover:text-[#FF6A1F] transition-colors duration-150"
                   >
                     {item.label}
                   </Link>
@@ -120,7 +120,7 @@ export function Footer() {
 
           {/* Locations Served Column */}
           <nav aria-label="Locations Served" className="lg:col-span-2">
-            <p className="text-sm font-semibold text-[#CDCBCA] tracking-wide mb-4">
+            <p className="text-sm font-bold text-[#FFFFFF] tracking-wide mb-4">
               Locations Served
             </p>
             <ul className="space-y-2.5 text-xs sm:text-sm">
@@ -128,7 +128,7 @@ export function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-[#969696] hover:text-[#D41514] transition-colors duration-150"
+                    className="text-[#FFFFFF]/80 hover:text-[#FF6A1F] transition-colors duration-150"
                   >
                     {item.label}
                   </Link>
@@ -139,7 +139,7 @@ export function Footer() {
 
           {/* Quick Company Links */}
           <nav aria-label="Quick Links" className="lg:col-span-2">
-            <p className="text-sm font-semibold text-[#CDCBCA] tracking-wide mb-4">
+            <p className="text-sm font-bold text-[#FFFFFF] tracking-wide mb-4">
               Quick Links
             </p>
             <ul className="space-y-2.5 text-xs sm:text-sm">
@@ -147,7 +147,7 @@ export function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-[#969696] hover:text-[#D41514] transition-colors duration-150"
+                    className="text-[#FFFFFF]/80 hover:text-[#FF6A1F] transition-colors duration-150"
                   >
                     {item.label}
                   </Link>
@@ -163,24 +163,24 @@ export function Footer() {
         </div>
 
         {/* Bottom Legal & Sitemap Row */}
-        <div className="mt-8 pt-7 border-t border-[#303030] flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-[#969696]">
+        <div className="mt-8 pt-7 border-t border-[#134E4B] flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-[#FFFFFF]/80">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p>© {currentYear} {BRAND.name}. All Rights Reserved.</p>
-            <span className="text-[#303030]" aria-hidden="true">·</span>
-            <Link href={ROUTES.PRIVACY_POLICY} className="hover:text-[#D41514] transition-colors">
+            <span className="text-[#1D5E5A]" aria-hidden="true">·</span>
+            <Link href={ROUTES.PRIVACY_POLICY} className="hover:text-[#FF6A1F] transition-colors">
               Privacy Policy
             </Link>
-            <span className="text-[#303030]" aria-hidden="true">·</span>
-            <Link href={ROUTES.TERMS} className="hover:text-[#D41514] transition-colors">
+            <span className="text-[#1D5E5A]" aria-hidden="true">·</span>
+            <Link href={ROUTES.TERMS} className="hover:text-[#FF6A1F] transition-colors">
               Terms and Conditions
             </Link>
-            <span className="text-[#303030]" aria-hidden="true">·</span>
-            <Link href={ROUTES.SITEMAP} className="hover:text-[#D41514] transition-colors">
+            <span className="text-[#1D5E5A]" aria-hidden="true">·</span>
+            <Link href={ROUTES.SITEMAP} className="hover:text-[#FF6A1F] transition-colors">
               Sitemap
             </Link>
           </div>
-          <p className="text-[#969696]">
-            Designed &amp; Developed by <span className="font-semibold text-[#CDCBCA]">{BRAND.name}</span> · Risali, Bhilai.
+          <p className="text-[#FFFFFF]/80">
+            Designed &amp; Developed by <span className="font-semibold text-[#FFFFFF]">{BRAND.name}</span> · Risali, Bhilai.
           </p>
         </div>
       </Container>

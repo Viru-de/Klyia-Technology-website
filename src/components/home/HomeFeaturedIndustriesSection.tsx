@@ -51,17 +51,17 @@ const PRIORITY_SPOTLIGHTS = [
 
 export function HomeFeaturedIndustriesSection() {
   return (
-    <section className="bg-[#141414] py-16 sm:py-20 border-b border-[#303030]">
+    <section className="bg-[#FFFFFF] py-16 sm:py-20 border-b border-[#013230]/15">
       <Container className="space-y-12">
         <div className="max-w-3xl space-y-3">
-          <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#D41514]">
-            <span className="h-px w-5 bg-[#D41514]" aria-hidden="true" />
+          <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#C9480A]">
+            <span className="h-px w-5 bg-[#FF6A1F]" aria-hidden="true" />
             <span>Specialized Sector Focus</span>
           </p>
-          <h2 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold text-white leading-[1.18]">
+          <h2 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold text-[#013230] leading-[1.18]">
             Deep Engineering for Steel &amp; Solar EPC Enterprises
           </h2>
-          <p className="text-base leading-relaxed text-[#969696]">
+          <p className="text-base leading-relaxed text-[#2D5452]">
             Beyond general IT websites, our Bhilai team designs deeply tailored digital workflows for Chhattisgarh’s industrial backbone and fast-growing Solar EPC sector.
           </p>
         </div>
@@ -70,9 +70,9 @@ export function HomeFeaturedIndustriesSection() {
           {PRIORITY_SPOTLIGHTS.map((item) => (
             <article
               key={item.title}
-              className="flex flex-col overflow-hidden rounded-2xl border border-[#303030] bg-[#111111]"
+              className="flex flex-col overflow-hidden rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] shadow-sm"
             >
-              <div className="aspect-[16/9] w-full bg-[#080808]">
+              <div className="aspect-[16/9] w-full bg-[#013230]">
                 <MediaFrame
                   src={item.image}
                   webpSrc={item.webpImage}
@@ -86,26 +86,26 @@ export function HomeFeaturedIndustriesSection() {
 
               <div className="flex flex-1 flex-col justify-between p-6 sm:p-8 space-y-5">
                 <div className="space-y-3">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#D41514]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#C9480A]">
                     {item.badge}
                   </span>
-                  <h3 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+                  <h3 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
                     {item.title}
                   </h3>
-                  <p className="text-sm sm:text-base leading-relaxed text-[#969696]">
+                  <p className="text-sm sm:text-base leading-relaxed text-[#2D5452]">
                     {item.summary}
                   </p>
-                  <ul className="space-y-2 pt-2 text-sm text-[#CDCBCA]">
+                  <ul className="space-y-2 pt-2 text-sm text-[#013230]">
                     {item.bullets.map((bullet) => (
                       <li key={bullet} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                        <CheckCircle2 className="w-4 h-4 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
                         <span>{bullet}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="pt-4 border-t border-[#303030] flex flex-wrap items-center justify-between gap-3">
+                <div className="pt-4 border-t border-[#013230]/15 flex flex-wrap items-center justify-between gap-3">
                   <div className="flex flex-wrap items-center gap-3">
                     <Button href={item.href} variant="primary" size="md" nowrap>
                       <span>{item.ctaLabel}</span>
@@ -116,7 +116,7 @@ export function HomeFeaturedIndustriesSection() {
                         href={BRAND.solarDemoUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border border-[#CDCBCA]/45 px-4 py-2 text-sm font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors whitespace-nowrap"
+                        className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg border border-[#013230] px-4 py-2 text-sm font-semibold text-[#013230] hover:bg-[#013230] hover:text-[#FFFFFF] transition-colors whitespace-nowrap"
                       >
                         <span>Explore Live Demo</span>
                         <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -125,7 +125,7 @@ export function HomeFeaturedIndustriesSection() {
                   </div>
                   <Link
                     href={item.secondaryHref}
-                    className="text-xs font-semibold text-[#CDCBCA] hover:text-[#D41514] transition-colors"
+                    className="text-xs font-semibold text-[#013230] hover:text-[#C9480A] transition-colors"
                   >
                     {item.secondaryLabel}
                   </Link>
@@ -136,16 +136,16 @@ export function HomeFeaturedIndustriesSection() {
         </div>
 
         {/* Dedicated Core Services for Solar & Renewable Energy Visual Grid */}
-        <div className="pt-8 border-t border-[#303030] space-y-6">
+        <div className="pt-8 border-t border-[#013230]/15 space-y-6">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
             <div className="max-w-3xl space-y-2">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#D41514]">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#C9480A]">
                 Solar EPC Software &amp; Digital Infrastructure
               </p>
-              <h3 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-white">
+              <h3 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#013230]">
                 Core Services for Solar &amp; Renewable Energy
               </h3>
-              <p className="text-sm sm:text-base leading-relaxed text-[#969696]">
+              <p className="text-sm sm:text-base leading-relaxed text-[#2D5452]">
                 Dedicated engineering covering solar panel installation pipelines, commercial &amp; industrial Solar EPC execution, Solar ERP project dashboards, and post-commissioning monitoring and maintenance tracking.
               </p>
             </div>
@@ -154,7 +154,7 @@ export function HomeFeaturedIndustriesSection() {
                 href={BRAND.solarDemoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#D41514] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#FF6A1F] px-5 py-2.5 text-sm font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white transition-colors whitespace-nowrap"
               >
                 <span>Explore Live Demo</span>
                 <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -167,7 +167,7 @@ export function HomeFeaturedIndustriesSection() {
                 nowrap
               >
                 <span>Discuss Your Solar ERP</span>
-                <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+                <ArrowRight className="w-4 h-4 text-[#C9480A]" aria-hidden="true" />
               </Button>
             </div>
           </div>
@@ -176,10 +176,10 @@ export function HomeFeaturedIndustriesSection() {
             {SOLAR_CORE_VISUAL_SERVICES.map((solarItem) => (
               <article
                 key={solarItem.id}
-                className="relative group flex flex-col justify-between overflow-hidden rounded-xl border border-[#303030] bg-[#111111] transition-all duration-200 hover:border-[#D41514]/65 hover:shadow-[0_14px_34px_-16px_rgba(212,21,20,0.26)]"
+                className="relative group flex flex-col justify-between overflow-hidden rounded-xl border border-[#013230]/15 bg-[#FFFFFF] transition-all duration-200 hover:border-[#FF6A1F] hover:shadow-[0_14px_34px_-16px_rgba(1,50,48,0.2)]"
               >
                 <div>
-                  <div className="aspect-[16/10] w-full overflow-hidden bg-[#080808]">
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-[#013230]">
                     <MediaFrame
                       src={solarItem.image}
                       webpSrc={solarItem.webpImage}
@@ -191,29 +191,29 @@ export function HomeFeaturedIndustriesSection() {
                     />
                   </div>
                   <div className="p-5 space-y-2.5">
-                    <h4 className="text-[16px] font-bold leading-snug text-white group-hover:text-[#D41514] transition-colors">
+                    <h4 className="text-[16px] font-bold leading-snug text-[#013230] group-hover:text-[#C9480A] transition-colors">
                       {solarItem.title}
                     </h4>
-                    <p className="text-xs sm:text-sm leading-relaxed text-[#969696]">
+                    <p className="text-xs sm:text-sm leading-relaxed text-[#2D5452]">
                       {solarItem.summary}
                     </p>
-                    <ul className="space-y-1.5 pt-1 text-xs text-[#CDCBCA]">
+                    <ul className="space-y-1.5 pt-1 text-xs text-[#013230]">
                       {solarItem.highlights.map((pt) => (
                         <li key={pt} className="flex items-start gap-2">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
                           <span>{pt}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
                 </div>
-                <div className="px-5 pb-5 pt-3 border-t border-[#303030]/70">
+                <div className="px-5 pb-5 pt-3 border-t border-[#013230]/15">
                   <Link
                     href={solarItem.href}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#CDCBCA] group-hover:text-white after:absolute after:inset-0"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#013230] group-hover:text-[#C9480A] after:absolute after:inset-0"
                   >
                     <span>{solarItem.ctaLabel}</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#D41514]" aria-hidden="true" />
+                    <ArrowRight className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
                   </Link>
                 </div>
               </article>

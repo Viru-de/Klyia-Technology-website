@@ -186,15 +186,15 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
         backgroundAlt={STATIC_PAGE_BANNERS.quote.alt}
       />
 
-      <section className="bg-[#080808] py-16 sm:py-20">
+      <section className="bg-[#FFFFFF] py-16 sm:py-20">
         <Container>
-          <div className="mx-auto max-w-3xl rounded-2xl border border-[#303030] bg-[#111111] p-6 sm:p-10">
-            <div className="pb-6 border-b border-[#303030] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-10 shadow-[0_12px_36px_rgba(1,50,48,0.06)]">
+            <div className="pb-6 border-b border-[#013230]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#CDCBCA]">
+                <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
                   Project Scoping Form
                 </h2>
-                <p className="text-sm text-[#969696] mt-1">
+                <p className="text-sm text-[#446B68] mt-1">
                   Structured intake for software, ERP, Solar EPC, website, SEO/GEO/AEO, and automation inquiries.
                 </p>
               </div>
@@ -203,16 +203,16 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                   href={BRAND.whatsappPrefilledHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#303030] bg-[#141414] px-3 text-xs font-semibold text-[#CDCBCA] hover:border-[#25D366] hover:text-white whitespace-nowrap transition-colors"
+                  className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 text-xs font-semibold text-[#013230] hover:border-[#25D366] hover:bg-[#013230]/[0.04] whitespace-nowrap transition-colors"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />
                   <span>Quick Chat on WhatsApp</span>
                 </a>
                 <a
                   href={BRAND.phoneHref}
-                  className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#303030] bg-[#141414] px-3 text-xs font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white whitespace-nowrap transition-colors"
+                  className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 text-xs font-semibold text-[#013230] hover:border-[#FF6A1F] hover:text-[#C9480A] whitespace-nowrap transition-colors"
                 >
-                  <Phone className="w-3.5 h-3.5 text-[#D41514]" aria-hidden="true" />
+                  <Phone className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
                   <span>Call Now</span>
                 </a>
               </div>
@@ -221,17 +221,17 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
             {submissionResult ? (
               <div
                 role="status"
-                className="mt-8 rounded-xl border border-[#D41514]/45 bg-[#1B1B1B] p-6 space-y-3"
+                className="mt-8 rounded-xl border border-[#FF6A1F]/60 bg-[#013230] p-6 space-y-3"
               >
-                <div className="flex items-center gap-2.5 text-white font-bold">
-                  <CheckCircle2 className="w-5 h-5 text-[#D41514]" aria-hidden="true" />
+                <div className="flex items-center gap-2.5 text-[#FFFFFF] font-bold">
+                  <CheckCircle2 className="w-5 h-5 text-[#FF6A1F]" aria-hidden="true" />
                   <span>
                     {submissionResult.emailDelivered
                       ? 'Enquiry Received Successfully'
                       : 'Enquiry Saved — Notification Delayed'}
                   </span>
                 </div>
-                <p className="text-sm text-[#CDCBCA] leading-relaxed">
+                <p className="text-sm text-[#FFFFFF]/80 leading-relaxed">
                   {submissionResult.statusMessage} Reference ID:{' '}
                   <span className="font-[family-name:var(--font-mono)] font-semibold text-white">
                     {submissionResult.referenceId}
@@ -240,7 +240,7 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                 </p>
                 <Button
                   type="button"
-                  variant="outline"
+                  variant="outline-white"
                   size="sm"
                   onClick={() => setSubmissionResult(null)}
                 >
@@ -252,7 +252,7 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                 {errorMsg ? (
                   <div
                     role="alert"
-                    className="rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-4 py-3 text-sm font-medium text-white"
+                    className="rounded-lg border border-[#FF6A1F] bg-[#FF6A1F]/15 px-4 py-3 text-sm font-medium text-[#013230]"
                   >
                     {errorMsg}
                   </div>
@@ -272,7 +272,7 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="quote-name" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-name" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Your Name *
                     </label>
                     <input
@@ -282,11 +282,11 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Full name"
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="quote-company" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-company" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Company / Organization *
                     </label>
                     <input
@@ -296,14 +296,14 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
                       placeholder="Business name"
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="quote-email" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-email" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Email Address *
                     </label>
                     <input
@@ -313,11 +313,11 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@company.com"
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                     />
                   </div>
                   <div>
-                    <label htmlFor="quote-phone" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-phone" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Phone / WhatsApp Number *
                     </label>
                     <input
@@ -327,51 +327,51 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+91 98XXXXXXXX"
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   <div>
-                    <label htmlFor="quote-service" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-service" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Primary Service
                     </label>
                     <select
                       id="quote-service"
                       value={service}
                       onChange={(e) => setService(e.target.value)}
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3 py-2.5 text-sm text-[#CDCBCA] focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 py-2.5 text-sm text-[#013230] focus:border-[#FF6A1F] focus:outline-none"
                     >
                       {allSelectableServices.map((item) => (
-                        <option key={item} value={item} className="bg-[#111111] text-[#CDCBCA]">
+                        <option key={item} value={item} className="bg-[#FFFFFF] text-[#013230]">
                           {item}
                         </option>
                       ))}
                     </select>
                   </div>
                   <div>
-                    <label htmlFor="quote-industry" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-industry" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Industry Sector
                     </label>
                     <select
                       id="quote-industry"
                       value={industry}
                       onChange={(e) => setIndustry(e.target.value)}
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3 py-2.5 text-sm text-[#CDCBCA] focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3 py-2.5 text-sm text-[#013230] focus:border-[#FF6A1F] focus:outline-none"
                     >
                       {INDUSTRIES_MEGA_MENU.map((item) => (
-                        <option key={item.title} value={item.title} className="bg-[#111111] text-[#CDCBCA]">
+                        <option key={item.title} value={item.title} className="bg-[#FFFFFF] text-[#013230]">
                           {item.title}
                         </option>
                       ))}
-                      <option value="Other Industry" className="bg-[#111111] text-[#CDCBCA]">
+                      <option value="Other Industry" className="bg-[#FFFFFF] text-[#013230]">
                         Other Industry
                       </option>
                     </select>
                   </div>
                   <div>
-                    <label htmlFor="quote-location" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="quote-location" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       City / Region
                     </label>
                     <input
@@ -379,13 +379,13 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                       type="text"
                       value={location}
                       onChange={(e) => setLocation(e.target.value)}
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] focus:border-[#FF6A1F] focus:outline-none"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label htmlFor="quote-details" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                  <label htmlFor="quote-details" className="block text-sm font-semibold text-[#013230] mb-1.5">
                     Project Requirements &amp; Goals *
                   </label>
                   <textarea
@@ -395,23 +395,23 @@ export function GetAQuotePage({breadcrumbs}: GetAQuotePageProps) {
                     value={details}
                     onChange={(e) => setDetails(e.target.value)}
                     placeholder="Outline the workflows, modules, pages, integrations, or timelines you are planning."
-                    className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                    className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                   />
                 </div>
 
-                <div className="rounded-lg border border-[#303030] bg-[#080808] p-3.5">
-                  <label className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-[#CDCBCA]">
+                <div className="rounded-lg border border-[#013230]/15 bg-[#FFFFFF] p-3.5">
+                  <label className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-[#2D5452]">
                     <input
                       type="checkbox"
                       checked={consent}
                       onChange={(e) => setConsent(e.target.checked)}
-                      className="mt-0.5 h-4 w-4 rounded border-[#303030] bg-[#141414] accent-[#D41514] shrink-0"
+                      className="mt-0.5 h-4 w-4 rounded border-[#013230]/15 bg-[#FFFFFF] accent-[#FF6A1F] shrink-0"
                     />
                     <span>
                       I consent to share my contact details with Klyia Technology strictly to prepare a proposal and respond to this request.{' '}
                       <Link
                         href={ROUTES.PRIVACY_POLICY}
-                        className="underline underline-offset-2 text-white hover:text-[#D41514]"
+                        className="underline underline-offset-2 font-semibold text-[#013230] hover:text-[#C9480A]"
                       >
                         Privacy Policy
                       </Link>

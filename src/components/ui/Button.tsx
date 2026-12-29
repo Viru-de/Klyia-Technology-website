@@ -27,15 +27,15 @@ export type ButtonProps = ButtonAsButton | ButtonAsLink;
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    'bg-[#D41514] text-white border border-[#D41514] hover:bg-[#E31E1D] hover:border-[#E31E1D] shadow-[0_8px_24px_-8px_rgba(212,21,20,0.5)]',
+    'bg-[#FF6A1F] text-[#013230] font-bold border border-[#FF6A1F] hover:bg-[#E8590C] hover:border-[#E8590C] hover:text-[#FFFFFF] shadow-[0_8px_24px_-8px_rgba(255,106,31,0.48)]',
   secondary:
-    'bg-[#1B1B1B] text-[#CDCBCA] border border-[#303030] hover:bg-[#242424] hover:border-[#CDCBCA]/40 hover:text-white',
+    'bg-[#013230] text-[#FFFFFF] border border-[#013230] hover:bg-[#FF6A1F] hover:border-[#FF6A1F] hover:text-[#013230]',
   outline:
-    'bg-transparent text-[#CDCBCA] border border-[#CDCBCA]/45 hover:border-[#D41514] hover:text-white hover:bg-[#141414]',
+    'bg-transparent text-[#013230] border border-[#013230]/35 hover:border-[#FF6A1F] hover:text-[#013230] hover:bg-[#FF6A1F]/12',
   white:
-    'bg-[#FFFFFF] text-[#080808] border border-[#FFFFFF] hover:bg-[#CDCBCA] hover:border-[#CDCBCA] shadow-sm',
+    'bg-[#FFFFFF] text-[#013230] border border-[#FFFFFF] hover:bg-[#FF6A1F] hover:border-[#FF6A1F] hover:text-[#013230] shadow-sm',
   'outline-white':
-    'bg-transparent text-[#CDCBCA] border border-[#303030] hover:border-[#CDCBCA] hover:text-white hover:bg-[#1B1B1B]',
+    'bg-transparent text-[#FFFFFF] border border-[#FFFFFF]/45 hover:border-[#FF6A1F] hover:text-[#FFFFFF] hover:bg-[#FF6A1F]/18',
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {
@@ -50,7 +50,7 @@ export function Button(props: ButtonProps) {
     'inline-flex max-w-full items-center justify-center gap-2 rounded-lg font-semibold leading-[1.35] text-center',
     nowrap ? 'whitespace-nowrap' : 'whitespace-normal',
     '[&_svg]:shrink-0 transition-all duration-150 ease-out cursor-pointer',
-    'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D41514]',
+    'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6A1F]',
     'disabled:opacity-60 disabled:cursor-not-allowed',
     VARIANT_CLASSES[variant],
     SIZE_CLASSES[size],

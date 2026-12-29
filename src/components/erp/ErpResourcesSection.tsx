@@ -12,21 +12,21 @@ export function ErpResourcesSection() {
     <section
       id="erp-learning-resources"
       aria-labelledby="erp-resources-heading"
-      className="bg-slate-50 py-14 sm:py-16 border-b border-slate-200"
+      className="bg-[#FFFFFF] py-14 sm:py-16 border-b border-[#013230]/15"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="max-w-3xl space-y-3">
-          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-700">
-            <span className="h-px w-5 bg-blue-700" aria-hidden="true" />
+          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#C9480A]">
+            <span className="h-px w-5 bg-[#FF6A1F]" aria-hidden="true" />
             <span>ERP Learning &amp; Decision Guides</span>
           </p>
           <h2
             id="erp-resources-heading"
-            className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-slate-900"
+            className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#013230]"
           >
             ERP Learning &amp; Business Automation Resources
           </h2>
-          <p className="text-sm sm:text-base leading-relaxed text-slate-600">
+          <p className="text-sm sm:text-base leading-relaxed text-[#2D5452]">
             Practical, vendor-neutral engineering guides explaining custom ERP concepts, deployment choices, implementation stages, and sector workflows.
           </p>
         </div>
@@ -43,14 +43,14 @@ export function ErpResourcesSection() {
                   onClick={() => setSelectedSlug(guide.slug)}
                   className={`flex items-start justify-between gap-3 rounded-xl border px-4 py-3 text-left transition-colors cursor-pointer ${
                     isSelected
-                      ? 'border-blue-700 bg-blue-700 text-white shadow-sm'
-                      : 'border-slate-200 bg-white text-slate-800 hover:border-blue-400 hover:bg-blue-50/40'
+                      ? 'border-[#013230] bg-[#013230] text-[#FFFFFF] shadow-sm'
+                      : 'border-[#013230]/15 bg-[#FFFFFF] text-[#013230] hover:border-[#FF6A1F]'
                   }`}
                 >
                   <div className="space-y-0.5">
                     <span
                       className={`text-[11px] font-semibold uppercase tracking-wider ${
-                        isSelected ? 'text-blue-100' : 'text-blue-700'
+                        isSelected ? 'text-[#FF6A1F]' : 'text-[#C9480A]'
                       }`}
                     >
                       0{index + 1} · {guide.category}
@@ -59,7 +59,7 @@ export function ErpResourcesSection() {
                   </div>
                   <BookOpen
                     className={`w-4 h-4 shrink-0 mt-1 ${
-                      isSelected ? 'text-white' : 'text-slate-400'
+                      isSelected ? 'text-[#FF6A1F]' : 'text-[#446B68]'
                     }`}
                     aria-hidden="true"
                   />
@@ -69,34 +69,34 @@ export function ErpResourcesSection() {
           </div>
 
           {/* Active Guide Reader Panel */}
-          <article className="lg:col-span-7 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm space-y-6">
-            <div className="space-y-2 border-b border-slate-200 pb-4">
-              <p className="text-xs font-bold uppercase tracking-wider text-blue-700">
+          <article className="lg:col-span-7 rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-8 shadow-sm space-y-6">
+            <div className="space-y-2 border-b border-[#013230]/15 pb-4">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#C9480A]">
                 {activeGuide.category}
               </p>
-              <h3 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-slate-900">
+              <h3 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-[#013230]">
                 {activeGuide.title}
               </h3>
-              <p className="text-sm font-medium text-slate-600">{activeGuide.summary}</p>
+              <p className="text-sm font-medium text-[#2D5452]">{activeGuide.summary}</p>
             </div>
 
             <div className="space-y-4">
               {activeGuide.fullContent.map((para) => (
-                <p key={para} className="text-sm sm:text-base leading-relaxed text-slate-700">
+                <p key={para} className="text-sm sm:text-base leading-relaxed text-[#2D5452]">
                   {para}
                 </p>
               ))}
             </div>
 
-            <div className="rounded-xl border border-blue-100 bg-blue-50/60 p-5 space-y-3">
-              <p className="text-xs font-bold uppercase tracking-wider text-blue-800">
+            <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-5 space-y-3">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#013230]">
                 Key Engineering Takeaways
               </p>
               <ul className="space-y-2">
                 {activeGuide.keyTakeaways.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-sm text-slate-800">
+                  <li key={item} className="flex items-start gap-2.5 text-sm text-[#013230]">
                     <CheckCircle2
-                      className="w-4 h-4 text-blue-700 shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#C9480A] shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <span>{item}</span>
@@ -105,10 +105,10 @@ export function ErpResourcesSection() {
               </ul>
             </div>
 
-            <div className="flex flex-wrap items-center gap-4 pt-2 border-t border-slate-200">
+            <div className="flex flex-wrap items-center gap-4 pt-2 border-t border-[#013230]/15">
               <Link
                 href={`/erp/${activeGuide.relatedErpSlug}/`}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-blue-700 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-blue-800 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#FF6A1F] px-4 py-2.5 text-xs sm:text-sm font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white transition-colors"
               >
                 <span>Explore Matching ERP Solution</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -117,10 +117,10 @@ export function ErpResourcesSection() {
               {activeGuide.relatedBlogSlug && (
                 <Link
                   href={`/blog/${activeGuide.relatedBlogSlug}/`}
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-700 hover:text-blue-900"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#013230] hover:text-[#C9480A]"
                 >
                   <span>Read In-Depth Article in Knowledge Centre</span>
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  <ArrowRight className="w-4 h-4 text-[#C9480A]" aria-hidden="true" />
                 </Link>
               )}
             </div>

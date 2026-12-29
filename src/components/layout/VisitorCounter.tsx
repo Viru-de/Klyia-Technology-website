@@ -117,34 +117,34 @@ export function VisitorCounter() {
 
   return (
     <div
-      className="rounded-xl border border-[#303030] bg-[#111111] px-5 py-5 sm:px-7 sm:py-6"
+      className="rounded-xl border border-[#134E4B] bg-[#012523] px-5 py-5 sm:px-7 sm:py-6"
       aria-label="Live Website Visitor Counter"
     >
       <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
         <div className="space-y-1">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#D41514]">
+          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#FF6A1F]">
             Visitors
           </p>
-          <p className="font-[family-name:var(--font-display)] text-lg sm:text-xl font-bold text-[#CDCBCA]">
+          <p className="font-[family-name:var(--font-display)] text-lg sm:text-xl font-bold text-[#FFFFFF]">
             Growing Together, One Visit at a Time.
           </p>
-          <p className="text-xs sm:text-sm text-[#969696]">
+          <p className="text-xs sm:text-sm text-[#FFFFFF]/80">
             Thank you for visiting Klyia Technology.
           </p>
         </div>
 
         <div className="flex flex-col sm:items-end gap-1.5 shrink-0">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#969696]">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]/80">
             Website Visitors · Total Visitors
           </span>
 
-          <div className="inline-flex items-center gap-3 rounded-lg border border-[#303030] bg-[#080808] px-4 py-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]">
+          <div className="inline-flex items-center gap-3 rounded-lg border border-[#1D5E5A] bg-[#011D1B] px-4 py-2.5 shadow-[inset_0_1px_0_rgba(243,235,221,0.06)]">
             <span
-              className="h-2 w-2 rounded-xs bg-[#D41514] shadow-[0_0_8px_rgba(212,21,20,0.7)]"
+              className="h-2.5 w-2.5 rounded-xs bg-[#FF6A1F] shadow-[0_0_8px_rgba(255,106,31,0.75)]"
               aria-hidden="true"
             />
             <span
-              className="font-[family-name:var(--font-mono)] text-xl sm:text-2xl font-semibold tracking-[0.14em] text-[#CDCBCA] tabular-nums"
+              className="font-[family-name:var(--font-mono)] text-xl sm:text-2xl font-semibold tracking-[0.14em] text-[#FFFFFF] tabular-nums"
               aria-hidden="true"
             >
               {hasError ? 'Unavailable' : formattedDigits}

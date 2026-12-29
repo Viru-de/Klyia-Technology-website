@@ -46,11 +46,11 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
         backgroundAlt={STATIC_PAGE_BANNERS.sitemap.alt}
       />
 
-      <section className="bg-[#080808] py-14 sm:py-16 border-b border-[#303030]">
+      <section className="bg-[#FFFFFF] py-14 sm:py-16 border-b border-[#013230]/15">
         <Container className="space-y-12">
           {/* Core Pages */}
           <div className="space-y-4">
-            <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+            <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
               Core Company Pages
             </h2>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
@@ -58,7 +58,7 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="block rounded-lg border border-[#303030] bg-[#111111] px-4 py-3 text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors"
+                    className="block rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-4 py-3 text-[#013230] hover:border-[#FF6A1F] hover:text-[#C9480A] transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -68,15 +68,15 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
           </div>
 
           {/* Dedicated ERP Solutions */}
-          <div className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-4">
-            <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-white">
+          <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-4">
+            <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#013230]">
               Industry-Specific ERP Solutions ({ERP_PRODUCTS.length + 1})
             </h2>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-sm">
               <li>
                 <Link
                   href={ROUTES.ERP_HUB}
-                  className="font-semibold text-[#D41514] hover:underline underline-offset-4 transition-colors"
+                  className="font-semibold text-[#C9480A] hover:underline underline-offset-4 transition-colors"
                 >
                   ERP Software Development Overview
                 </Link>
@@ -85,7 +85,7 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
                 <li key={erp.slug}>
                   <Link
                     href={erp.canonicalPath}
-                    className="text-[#CDCBCA] hover:text-white hover:underline underline-offset-4 transition-colors"
+                    className="text-[#013230] hover:text-[#C9480A] hover:underline underline-offset-4 transition-colors"
                   >
                     {erp.name}
                   </Link>
@@ -96,7 +96,7 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
 
           {/* All 6 Service Categories */}
           <div className="space-y-6">
-            <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+            <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
               Specialized Services
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -105,15 +105,15 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
                 return (
                   <div
                     key={category.id}
-                    className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-3"
+                    className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-3"
                   >
-                    <p className="text-base font-bold text-[#D41514]">{category.title}</p>
+                    <p className="text-base font-bold text-[#C9480A]">{category.title}</p>
                     <ul className="space-y-1.5 text-sm">
                       {items.map((srv) => (
                         <li key={srv.slug}>
                           <Link
                             href={srv.canonicalPath}
-                            className="text-[#CDCBCA] hover:text-white hover:underline underline-offset-4 transition-colors"
+                            className="text-[#013230] hover:text-[#C9480A] hover:underline underline-offset-4 transition-colors"
                           >
                             {srv.name}
                           </Link>
@@ -128,8 +128,8 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
 
           {/* Industries & Locations */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-4">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-white">
+            <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-4">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#013230]">
                 Industries We Serve ({ALL_INDUSTRIES.length})
               </h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
@@ -137,7 +137,7 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
                   <li key={ind.slug}>
                     <Link
                       href={ind.canonicalPath}
-                      className="text-[#CDCBCA] hover:text-white hover:underline underline-offset-4 transition-colors"
+                      className="text-[#013230] hover:text-[#C9480A] hover:underline underline-offset-4 transition-colors"
                     >
                       {ind.name}
                     </Link>
@@ -146,8 +146,8 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-4">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-white">
+            <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-4">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#013230]">
                 Locations Served ({ALL_LOCATIONS.length})
               </h2>
               <ul className="grid grid-cols-1 gap-2 text-sm">
@@ -155,7 +155,7 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
                   <li key={loc.slug}>
                     <Link
                       href={loc.canonicalPath}
-                      className="text-[#CDCBCA] hover:text-white hover:underline underline-offset-4 transition-colors"
+                      className="text-[#013230] hover:text-[#C9480A] hover:underline underline-offset-4 transition-colors"
                     >
                       {loc.serviceFocus} in {loc.city}
                     </Link>
@@ -166,8 +166,8 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
           </div>
 
           {/* Blog Articles */}
-          <div className="rounded-xl border border-[#303030] bg-[#141414] p-6 space-y-4">
-            <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-white">
+          <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-4">
+            <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#013230]">
               Knowledge Centre &amp; Educational Guides ({ALL_BLOG_ARTICLES.length})
             </h2>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
@@ -175,7 +175,7 @@ export function HtmlSitemapPage({breadcrumbs}: HtmlSitemapPageProps) {
                 <li key={post.slug}>
                   <Link
                     href={post.canonicalPath}
-                    className="text-[#CDCBCA] hover:text-white hover:underline underline-offset-4 transition-colors"
+                    className="text-[#013230] hover:text-[#C9480A] hover:underline underline-offset-4 transition-colors"
                   >
                     {post.title}
                   </Link>

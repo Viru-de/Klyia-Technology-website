@@ -147,14 +147,14 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
     return (
       <div
         role="status"
-        className="rounded-2xl border border-[#D41514]/50 bg-[#181818] p-6 sm:p-8 space-y-4 shadow-[0_18px_50px_rgba(0,0,0,0.45)]"
+        className="rounded-2xl border border-[#FF6A1F]/60 bg-[#012523] p-6 sm:p-8 space-y-4 shadow-[0_18px_50px_rgba(1,29,27,0.45)]"
       >
         <div className="flex items-start gap-3">
-          <CheckCircle2 className="w-6 h-6 shrink-0 mt-0.5 text-[#D41514]" aria-hidden="true" />
+          <CheckCircle2 className="w-6 h-6 shrink-0 mt-0.5 text-[#FF6A1F]" aria-hidden="true" />
           <div className="space-y-1.5">
-            <h3 className="text-lg font-bold text-[#CDCBCA]">Solar ERP Consultation Request Saved</h3>
-            <p className="text-sm leading-relaxed text-[#D0D0D0]">{successData.statusMessage}</p>
-            <p className="text-xs font-mono font-semibold pt-1 text-white">
+            <h3 className="text-lg font-bold text-[#FFFFFF]">Solar ERP Consultation Request Saved</h3>
+            <p className="text-sm leading-relaxed text-[#FFFFFF]/80">{successData.statusMessage}</p>
+            <p className="text-xs font-mono font-semibold pt-1 text-[#FF6A1F]">
               Reference ID: {successData.referenceId}
             </p>
           </div>
@@ -162,7 +162,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
         <button
           type="button"
           onClick={() => setSuccessData(null)}
-          className="rounded-lg border border-[#333333] bg-[#080808] px-4 py-2 text-xs font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors cursor-pointer"
+          className="rounded-lg border border-[#1D5E5A] bg-[#013230] px-4 py-2 text-xs font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-[#FF6A1F] transition-colors cursor-pointer"
         >
           Submit Another Solar ERP Requirement
         </button>
@@ -170,24 +170,24 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
     );
   }
 
-  const labelClass = 'block text-xs font-semibold text-[#CDCBCA]';
+  const labelClass = 'block text-xs font-semibold text-[#FFFFFF]';
   const inputClass =
-    'w-full rounded-lg border border-[#333333] bg-[#080808] px-3.5 py-2.5 text-sm text-[#D0D0D0] placeholder:text-[#8E8E8E] focus:border-[#D41514] focus:bg-[#111111] focus:outline-none transition-colors';
+    'w-full rounded-lg border border-[#1D5E5A] bg-[#013230] px-3.5 py-2.5 text-sm text-[#FFFFFF] placeholder:text-[#9BB5B2] focus:border-[#FF6A1F] focus:bg-[#011D1B] focus:outline-none transition-colors';
 
   return (
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-2xl border border-[#303030] bg-[#181818] p-6 sm:p-8 shadow-[0_18px_50px_rgba(0,0,0,0.45)] space-y-6"
+      className="rounded-2xl border border-[#1D5E5A] bg-[#012523] p-6 sm:p-8 shadow-[0_18px_50px_rgba(1,29,27,0.45)] space-y-6"
     >
-      <div className="space-y-2 border-b border-[#303030] pb-4">
-        <p className="text-xs font-bold uppercase tracking-wider text-[#D41514]">
+      <div className="space-y-2 border-b border-[#1D5E5A] pb-4">
+        <p className="text-xs font-bold uppercase tracking-wider text-[#FF6A1F]">
           Direct Engineering Consultation
         </p>
-        <h3 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-[#CDCBCA]">
+        <h3 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-[#FFFFFF]">
           Discuss Your Solar ERP Demo or Custom Requirements
         </h3>
-        <p className="text-sm leading-relaxed text-[#D0D0D0]">
+        <p className="text-sm leading-relaxed text-[#FFFFFF]/80">
           Share your active team size, monthly project count, and whether you need core Solar ERP configuration, custom workflows, or existing ERP enhancements.
         </p>
       </div>
@@ -195,9 +195,9 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
       {errorMsg && (
         <div
           role="alert"
-          className="flex items-start gap-2.5 rounded-lg border border-[#D41514]/70 bg-[#2A1010] px-4 py-3 text-sm text-white"
+          className="flex items-start gap-2.5 rounded-lg border border-[#FF6A1F] bg-[#3B1E10] px-4 py-3 text-sm text-[#FFFFFF]"
         >
-          <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#D41514]" aria-hidden="true" />
+          <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#FF6A1F]" aria-hidden="true" />
           <span>{errorMsg}</span>
         </div>
       )}
@@ -217,7 +217,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-name`} className={labelClass}>
-            Full Name <span className="text-[#D41514]">*</span>
+            Full Name <span className="text-[#FF6A1F]">*</span>
           </label>
           <input
             id={`${formId}-name`}
@@ -232,7 +232,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
 
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-company`} className={labelClass}>
-            Company Name <span className="text-[#D41514]">*</span>
+            Company Name <span className="text-[#FF6A1F]">*</span>
           </label>
           <input
             id={`${formId}-company`}
@@ -247,7 +247,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
 
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-phone`} className={labelClass}>
-            Phone Number <span className="text-[#D41514]">*</span>
+            Phone Number <span className="text-[#FF6A1F]">*</span>
           </label>
           <input
             id={`${formId}-phone`}
@@ -262,7 +262,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
 
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-email`} className={labelClass}>
-            Business Email <span className="text-[#D41514]">*</span>
+            Business Email <span className="text-[#FF6A1F]">*</span>
           </label>
           <input
             id={`${formId}-email`}
@@ -288,7 +288,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
             className={inputClass}
           >
             {ERP_CONSULTATION_INDUSTRY_OPTIONS.map((opt) => (
-              <option key={opt} value={opt} className="bg-[#181818] text-[#D0D0D0]">
+              <option key={opt} value={opt} className="bg-[#012523] text-[#FFFFFF]">
                 {opt}
               </option>
             ))}
@@ -306,7 +306,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
             className={inputClass}
           >
             {ERP_CONSULTATION_SOLUTION_OPTIONS.map((opt) => (
-              <option key={opt} value={opt} className="bg-[#181818] text-[#D0D0D0]">
+              <option key={opt} value={opt} className="bg-[#012523] text-[#FFFFFF]">
                 {opt}
               </option>
             ))}
@@ -324,7 +324,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
             className={inputClass}
           >
             {USER_RANGE_OPTIONS.map((opt) => (
-              <option key={opt} value={opt} className="bg-[#181818] text-[#D0D0D0]">
+              <option key={opt} value={opt} className="bg-[#012523] text-[#FFFFFF]">
                 {opt}
               </option>
             ))}
@@ -343,10 +343,10 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
                 type="button"
                 onClick={() => setDeployment(option)}
                 aria-pressed={active}
-                className={`rounded-lg border px-3 py-2 text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors cursor-pointer ${
+                className={`rounded-lg border px-3 py-2 text-xs sm:text-sm font-bold whitespace-nowrap transition-colors cursor-pointer ${
                   active
-                    ? 'border-[#D41514] bg-[#D41514] text-white'
-                    : 'border-[#333333] bg-[#111111] text-[#D0D0D0] hover:border-[#D41514] hover:bg-[#222222] hover:text-white'
+                    ? 'border-[#FF6A1F] bg-[#FF6A1F] text-[#013230]'
+                    : 'border-[#1D5E5A] bg-[#013230] text-[#FFFFFF]/80 hover:border-[#FF6A1F] hover:bg-[#024542] hover:text-[#FFFFFF]'
                 }`}
               >
                 {option}
@@ -366,15 +366,15 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
                 key={mod.id}
                 className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-medium cursor-pointer transition-colors ${
                   checked
-                    ? 'border-[#D41514] bg-[#2A1010] text-white'
-                    : 'border-[#333333] bg-[#111111] text-[#D0D0D0] hover:border-[#D41514]/70 hover:bg-[#1E1E1E]'
+                    ? 'border-[#FF6A1F] bg-[#024542] text-[#FFFFFF]'
+                    : 'border-[#1D5E5A] bg-[#013230] text-[#FFFFFF]/80 hover:border-[#FF6A1F]/70 hover:bg-[#024542]'
                 }`}
               >
                 <input
                   type="checkbox"
                   checked={checked}
                   onChange={() => toggleModule(mod.name)}
-                  className="h-3.5 w-3.5 rounded shrink-0 accent-[#D41514]"
+                  className="h-3.5 w-3.5 rounded shrink-0 accent-[#FF6A1F]"
                 />
                 <span className="leading-snug">{mod.name}</span>
               </label>
@@ -385,7 +385,7 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
 
       <div className="space-y-1.5">
         <label htmlFor={`${formId}-description`} className={labelClass}>
-          Project &amp; Workflow Description <span className="text-[#D41514]">*</span>
+          Project &amp; Workflow Description <span className="text-[#FF6A1F]">*</span>
         </label>
         <textarea
           id={`${formId}-description`}
@@ -398,12 +398,12 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
         />
       </div>
 
-      <label className="flex items-start gap-2.5 text-xs cursor-pointer text-[#D0D0D0]">
+      <label className="flex items-start gap-2.5 text-xs cursor-pointer text-[#FFFFFF]/80">
         <input
           type="checkbox"
           checked={consent}
           onChange={(e) => setConsent(e.target.checked)}
-          className="mt-0.5 h-4 w-4 rounded shrink-0 accent-[#D41514]"
+          className="mt-0.5 h-4 w-4 rounded shrink-0 accent-[#FF6A1F]"
         />
         <span className="leading-relaxed">
           I agree that Klyia Technology may store and review these details solely to prepare a relevant Solar ERP consultation and reply by phone, WhatsApp, or email.
@@ -414,12 +414,12 @@ export function SolarErpConsultationForm({sourcePage}: SolarErpConsultationFormP
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#D41514] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#E31E1D] disabled:opacity-60 transition-colors cursor-pointer"
+          className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#FF6A1F] px-6 py-3 text-sm font-bold text-[#013230] shadow-sm hover:bg-[#E8590C] hover:text-white disabled:opacity-60 transition-colors cursor-pointer"
         >
           <Send className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>{submitting ? 'Submitting Solar ERP Request...' : 'Request Free ERP Consultation'}</span>
         </button>
-        <span className="text-xs text-[#D0D0D0]">
+        <span className="text-xs text-[#FFFFFF]/80">
           Saved in system ledger &amp; dispatched directly to klyiatechnology@gmail.com
         </span>
       </div>

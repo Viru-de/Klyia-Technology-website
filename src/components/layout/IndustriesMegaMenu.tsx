@@ -23,25 +23,25 @@ export function IndustriesMegaMenu({isOpen, onClose}: IndustriesMegaMenuProps) {
       id="industries-mega-menu"
       role="region"
       aria-label="Industries Menu"
-      className="absolute left-0 right-0 top-full z-[80] max-h-[calc(100vh-4.5rem)] overflow-y-auto border-b border-[#303030] bg-[#0D0D0D] shadow-[0_24px_60px_-16px_rgba(0,0,0,0.92)]"
+      className="absolute left-0 right-0 top-full z-[80] max-h-[calc(100vh-4.5rem)] overflow-y-auto border-b border-[#134E4B] bg-[#012523] shadow-[0_24px_60px_-16px_rgba(1,37,35,0.65)]"
     >
       <Container className="py-8">
-        <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#303030]">
+        <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#134E4B]">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#D41514]">
+            <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#FF6A1F]">
               Domain-Focused Solutions
             </p>
-            <p className="text-sm text-[#CDCBCA] mt-0.5">
+            <p className="text-sm text-[#FFFFFF] mt-0.5">
               Software, ERP, and search growth frameworks built for real operational sectors.
             </p>
           </div>
           <Link
             href={ROUTES.INDUSTRIES}
             onNavigate={onClose}
-            className="text-sm font-semibold text-[#CDCBCA] hover:text-white bg-[#141414] hover:bg-[#1B1B1B] border border-[#303030] rounded-lg px-3.5 py-2 inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors"
+            className="text-sm font-semibold text-[#FFFFFF] hover:text-[#FF6A1F] bg-[#013230] hover:bg-[#024542] border border-[#1D5E5A] hover:border-[#FF6A1F] rounded-lg px-3.5 py-2 inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors"
           >
             <span>Explore All Industries</span>
-            <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+            <ArrowRight className="w-4 h-4 text-[#FF6A1F]" aria-hidden="true" />
           </Link>
         </div>
 
@@ -57,26 +57,26 @@ export function IndustriesMegaMenu({isOpen, onClose}: IndustriesMegaMenuProps) {
                 aria-current={isItemActive ? 'page' : undefined}
                 className={`group rounded-lg border p-3.5 transition-all duration-150 ${
                   isItemActive
-                    ? 'border-[#D41514] bg-[#2A1010] text-white'
-                    : 'border-[#303030] bg-[#141414] hover:border-[#D41514]/70 hover:bg-[#222222]'
+                    ? 'border-[#FF6A1F] bg-[#034C48] text-[#FFFFFF]'
+                    : 'border-[#134E4B] bg-[#013230] hover:border-[#FF6A1F] hover:bg-[#024542]'
                 }`}
               >
                 <div className="flex items-center justify-between gap-2">
                   <span
                     className={`text-sm font-semibold transition-colors ${
-                      isItemActive ? 'text-white' : 'text-[#CDCBCA] group-hover:text-white'
+                      isItemActive ? 'text-[#FFFFFF]' : 'text-[#FFFFFF] group-hover:text-[#FF6A1F]'
                     }`}
                   >
                     {industry.title}
                   </span>
                   <ArrowRight
-                    className={`w-3.5 h-3.5 text-[#D41514] transition-opacity shrink-0 ${
+                    className={`w-3.5 h-3.5 text-[#FF6A1F] transition-opacity shrink-0 ${
                       isItemActive ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'
                     }`}
                     aria-hidden="true"
                   />
                 </div>
-                <p className="mt-1.5 text-xs leading-relaxed text-[#969696]">
+                <p className="mt-1.5 text-xs leading-relaxed text-[#FFFFFF]/80">
                   {industry.description}
                 </p>
               </Link>

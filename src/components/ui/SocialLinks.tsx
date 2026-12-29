@@ -62,9 +62,9 @@ export function SocialLinks({variant = 'footer', className = ''}: SocialLinksPro
             target="_blank"
             rel="noopener noreferrer"
             aria-label={profile.ariaLabel}
-            className="inline-flex items-center gap-2 rounded-lg border border-[#303030] bg-[#141414] px-3.5 py-2 text-xs sm:text-sm font-medium text-[#CDCBCA] hover:border-[#D41514] hover:bg-[#D41514]/15 hover:text-white transition-colors"
+            className="inline-flex items-center gap-2 rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2 text-xs sm:text-sm font-semibold text-[#013230] hover:border-[#FF6A1F] hover:bg-[#FF6A1F]/12 hover:text-[#013230] transition-colors"
           >
-            <span className="text-[#D41514]">
+            <span className="text-[#FF6A1F]">
               <SocialPlatformIcon id={profile.id} />
             </span>
             <span>{profile.label}</span>
@@ -84,7 +84,7 @@ export function SocialLinks({variant = 'footer', className = ''}: SocialLinksPro
           rel="noopener noreferrer"
           aria-label={profile.ariaLabel}
           title={profile.label}
-          className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#303030] bg-[#141414] text-[#CDCBCA] hover:border-[#D41514] hover:bg-[#D41514]/15 hover:text-white transition-colors"
+          className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#134E4B] bg-[#012523] text-[#FFFFFF] hover:border-[#FF6A1F] hover:bg-[#FF6A1F] hover:text-[#013230] transition-colors"
         >
           <SocialPlatformIcon id={profile.id} />
           <span className="sr-only">{profile.ariaLabel}</span>

@@ -14,10 +14,10 @@ export function KlyiaSymbol({
   theme?: 'dark' | 'light';
   className?: string;
 }) {
-  const containerFill = theme === 'dark' ? '#141414' : '#080808';
-  const strokeColor = '#303030';
-  const glyphFill = theme === 'dark' ? '#CDCBCA' : '#FFFFFF';
-  const nodeFill = '#D41514';
+  const containerFill = theme === 'dark' ? '#012523' : '#013230';
+  const strokeColor = theme === 'dark' ? '#134E4B' : '#013230';
+  const glyphFill = '#FFFFFF';
+  const nodeFill = '#FF6A1F';
 
   return (
     <svg
@@ -36,7 +36,7 @@ export function KlyiaSymbol({
         d="M22.2 23.6L34.2 10.5H40.2L27.5 24L40.5 37.5H34L22.2 24.9V23.6Z"
         fill={glyphFill}
       />
-      {/* Laser Crimson connectivity nexus node */}
+      {/* Orange connectivity nexus node */}
       <rect x="20" y="21.25" width="5.5" height="5.5" rx="1.25" fill={nodeFill} />
     </svg>
   );
@@ -59,8 +59,8 @@ export function Logo({
     );
   }
 
-  const primaryTextColor = theme === 'dark' ? 'text-[#CDCBCA]' : 'text-[#080808]';
-  const secondaryTextColor = theme === 'dark' ? 'text-[#969696]' : 'text-[#D41514]';
+  const primaryTextColor = theme === 'dark' ? 'text-[#FFFFFF]' : 'text-[#013230]';
+  const secondaryTextColor = theme === 'dark' ? 'text-[#FF6A1F]' : 'text-[#C9480A]';
   const titleSizeClass =
     size === 'sm' ? 'text-[17px]' : size === 'lg' ? 'text-[22px]' : 'text-[19px]';
   const subSizeClass =

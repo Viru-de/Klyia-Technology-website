@@ -29,12 +29,12 @@ export function MediaFrame({
   if (hasError) {
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#111111] to-[#1B1B1B] text-[#D41514] p-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#013230] to-[#012523] text-[#FF6A1F] p-6 text-center ${className}`}
         role="img"
         aria-label={alt}
       >
         <Building2 className="w-8 h-8 mb-2 opacity-85" aria-hidden="true" />
-        <span className="text-sm font-semibold text-[#CDCBCA]">
+        <span className="text-sm font-semibold text-[#FFFFFF]">
           {fallbackLabel || alt}
         </span>
       </div>

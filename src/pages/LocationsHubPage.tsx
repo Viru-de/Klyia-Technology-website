@@ -34,28 +34,28 @@ export function LocationsHubPage({breadcrumbs}: LocationsHubPageProps) {
         ctaHref={STATIC_PAGE_BANNERS.locations.ctaHref}
       />
 
-      <section className="bg-[#080808] py-14 sm:py-16 border-b border-[#303030]">
+      <section className="bg-[#FFFFFF] py-14 sm:py-16 border-b border-[#013230]/15">
         <Container className="space-y-12">
-          <div className="rounded-xl border border-[#303030] bg-[#141414] p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="rounded-xl border border-[#1D5E5A] bg-[#013230] p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 text-[#FFFFFF]">
             <div className="flex items-start gap-3">
-              <MapPin className="w-5 h-5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+              <MapPin className="w-5 h-5 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
               <div className="space-y-1">
-                <h2 className="text-base font-bold text-white">
+                <h2 className="text-base font-bold text-[#FFFFFF]">
                   {BRAND.name} — Verified Physical Office
                 </h2>
-                <p className="text-sm text-[#CDCBCA]">{BRAND.address.full}</p>
+                <p className="text-sm text-[#FFFFFF]/80">{BRAND.address.full}</p>
                 <a
                   href={BRAND.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#D41514] hover:text-white transition-colors pt-0.5"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#FF6A1F] hover:text-white transition-colors pt-0.5"
                 >
                   <span>Get Directions on Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                 </a>
               </div>
             </div>
-            <span className="text-xs font-medium text-[#969696]">
+            <span className="text-xs font-medium text-[#FFFFFF]/80">
               On-site Bhilai, Durg &amp; Raipur | Pan-India Remote Delivery
             </span>
           </div>
@@ -68,36 +68,36 @@ export function LocationsHubPage({breadcrumbs}: LocationsHubPageProps) {
               return (
                 <div key={group.city} className="space-y-4">
                   <div>
-                    <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+                    <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
                       {group.city}
                     </h2>
-                    <p className="text-sm text-[#969696]">{group.subtitle}</p>
+                    <p className="text-sm text-[#2D5452]">{group.subtitle}</p>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                     {items.map((loc) => (
                       <article
                         key={loc.slug}
-                        className="relative group rounded-xl border border-[#303030] bg-[#111111] p-5 hover:border-[#D41514] transition-colors flex flex-col justify-between gap-4"
+                        className="relative group rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-5 hover:border-[#FF6A1F] transition-colors flex flex-col justify-between gap-4"
                       >
                         <div className="space-y-2">
-                          <span className="text-xs font-semibold uppercase tracking-wider text-[#D41514]">
+                          <span className="text-xs font-semibold uppercase tracking-wider text-[#C9480A]">
                             {loc.regionLabel}
                           </span>
-                          <p className="text-lg font-bold text-white group-hover:text-[#D41514] transition-colors">
+                          <p className="text-lg font-bold text-[#013230] group-hover:text-[#C9480A] transition-colors">
                             <Link href={loc.canonicalPath} className="after:absolute after:inset-0">
                               {loc.serviceFocus} in {loc.city}
                             </Link>
                           </p>
-                          <p className="text-sm text-[#969696] leading-relaxed">{loc.heroSubtitle}</p>
+                          <p className="text-sm text-[#2D5452] leading-relaxed">{loc.heroSubtitle}</p>
                         </div>
 
                         <span
                           aria-hidden="true"
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#CDCBCA]"
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#013230]"
                         >
                           <span>View {loc.city} Guide</span>
-                          <ArrowRight className="w-3.5 h-3.5 text-[#D41514]" />
+                          <ArrowRight className="w-3.5 h-3.5 text-[#C9480A]" />
                         </span>
                       </article>
                     ))}

@@ -6,7 +6,7 @@ import {SectionHeading} from '../ui/SectionHeading.tsx';
 
 export function WhyChooseUs() {
   return (
-    <section className="bg-[#080808] py-16 sm:py-20 lg:py-24 border-b border-[#303030]">
+    <section className="bg-[#FFFFFF] py-16 sm:py-20 lg:py-24 border-b border-[#013230]/15">
       <Container>
         <div className="mb-12">
           <SectionHeading
@@ -20,20 +20,20 @@ export function WhyChooseUs() {
           {WHY_CHOOSE_ITEMS.map((item, index) => (
             <div
               key={item.id}
-              className="group rounded-xl border border-[#303030] bg-[#111111] p-6 sm:p-7 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#D41514]/55 hover:shadow-[0_14px_34px_-16px_rgba(212,21,20,0.26)]"
+              className="group rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-7 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#FF6A1F] hover:shadow-[0_14px_34px_-16px_rgba(1,50,48,0.18)]"
             >
               <div className="flex items-center justify-between mb-4">
-                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#1B1B1B] border border-[#303030] text-[#D41514] group-hover:bg-[#D41514] group-hover:text-white group-hover:border-[#D41514] transition-colors">
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#013230] border border-[#013230] text-[#FF6A1F] group-hover:bg-[#FF6A1F] group-hover:text-[#013230] group-hover:border-[#FF6A1F] transition-colors">
                   <ShieldCheck className="w-5 h-5" aria-hidden="true" />
                 </span>
-                <span className="font-[family-name:var(--font-mono)] text-xs font-semibold text-[#969696] tabular-nums">
+                <span className="font-[family-name:var(--font-mono)] text-xs font-semibold text-[#446B68] tabular-nums">
                   0{index + 1}
                 </span>
               </div>
-              <p className="text-lg font-bold text-[#CDCBCA] group-hover:text-white transition-colors">
+              <p className="text-lg font-bold text-[#013230] group-hover:text-[#C9480A] transition-colors">
                 {item.title}
               </p>
-              <p className="mt-2.5 text-sm leading-[1.65] text-[#969696]">
+              <p className="mt-2.5 text-sm leading-[1.65] text-[#2D5452]">
                 {item.description}
               </p>
             </div>

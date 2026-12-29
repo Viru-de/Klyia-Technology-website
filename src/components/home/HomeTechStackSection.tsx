@@ -37,17 +37,17 @@ const STACK_LAYERS = [
 
 export function HomeTechStackSection() {
   return (
-    <section className="bg-[#080808] py-16 sm:py-20 border-b border-[#303030]">
+    <section className="bg-[#FFFFFF] py-16 sm:py-20 border-b border-[#013230]/15">
       <Container className="space-y-10">
         <div className="max-w-3xl space-y-3">
-          <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#D41514]">
-            <span className="h-px w-5 bg-[#D41514]" aria-hidden="true" />
+          <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#C9480A]">
+            <span className="h-px w-5 bg-[#FF6A1F]" aria-hidden="true" />
             <span>Engineering Architecture</span>
           </p>
-          <h2 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold text-white leading-[1.18]">
+          <h2 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold text-[#013230] leading-[1.18]">
             Clean, Maintainable Technology &amp; Integration Stack
           </h2>
-          <p className="text-base leading-relaxed text-[#969696]">
+          <p className="text-base leading-relaxed text-[#2D5452]">
             We build practical, standard-compliant systems your company actually owns—avoiding brittle plugins, exposed secrets, or locked proprietary traps.
           </p>
         </div>
@@ -58,13 +58,13 @@ export function HomeTechStackSection() {
             return (
               <div
                 key={layer.category}
-                className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-2.5"
+                className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-2.5"
               >
                 <div className="flex items-center gap-2.5">
-                  <IconComponent className="w-5 h-5 text-[#D41514] shrink-0" aria-hidden="true" />
-                  <p className="text-base font-bold text-white">{layer.category}</p>
+                  <IconComponent className="w-5 h-5 text-[#C9480A] shrink-0" aria-hidden="true" />
+                  <p className="text-base font-bold text-[#013230]">{layer.category}</p>
                 </div>
-                <p className="text-sm leading-relaxed text-[#969696]">{layer.items}</p>
+                <p className="text-sm leading-relaxed text-[#2D5452]">{layer.items}</p>
               </div>
             );
           })}

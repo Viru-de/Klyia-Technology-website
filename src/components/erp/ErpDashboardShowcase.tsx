@@ -113,20 +113,20 @@ export function ErpDashboardShowcase() {
   const ActiveIcon = activeTab.icon;
 
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white shadow-[0_24px_60px_-20px_rgba(15,23,42,0.16)] overflow-hidden">
+    <div className="rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] shadow-[0_24px_60px_-20px_rgba(1,50,48,0.18)] overflow-hidden">
       {/* Top Window Chrome */}
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-slate-50 px-5 py-3.5">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#134E4B] bg-[#013230] px-5 py-3.5">
         <div className="flex items-center gap-2.5">
           <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
-            <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
-            <span className="h-2.5 w-2.5 rounded-full bg-blue-500" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#1D5E5A]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#FFFFFF]/60" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#FF6A1F]" />
           </div>
-          <span className="text-xs font-semibold uppercase tracking-wider text-slate-600">
+          <span className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]">
             Klyia Unified ERP Workspace — Interactive Workflow Preview
           </span>
         </div>
-        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-blue-700">
+        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#FF6A1F]">
           <Building2 className="w-3.5 h-3.5" aria-hidden="true" />
           <span>Role-Based Multi-Department Architecture</span>
         </span>
@@ -136,7 +136,7 @@ export function ErpDashboardShowcase() {
       <div
         role="tablist"
         aria-label="ERP Workflow Modules Preview"
-        className="flex flex-wrap gap-2 border-b border-slate-200 bg-white px-5 py-3"
+        className="flex flex-wrap gap-2 border-b border-[#013230]/15 bg-[#FFFFFF] px-5 py-3"
       >
         {CONSOLE_TABS.map((tab) => {
           const Icon = tab.icon;
@@ -150,8 +150,8 @@ export function ErpDashboardShowcase() {
               onClick={() => setActiveTabId(tab.id)}
               className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs sm:text-sm font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                 isSelected
-                  ? 'bg-blue-700 text-white shadow-xs'
-                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200 hover:text-slate-900'
+                  ? 'bg-[#013230] text-[#FFFFFF] shadow-xs'
+                  : 'bg-[#FFFFFF] text-[#013230] border border-[#013230]/15 hover:border-[#FF6A1F]'
               }`}
             >
               <Icon className="w-4 h-4 shrink-0" aria-hidden={true} />
@@ -162,17 +162,17 @@ export function ErpDashboardShowcase() {
       </div>
 
       {/* Console Body */}
-      <div className="p-5 sm:p-6 space-y-5 bg-white">
+      <div className="p-5 sm:p-6 space-y-5 bg-[#FFFFFF]">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
-            <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-blue-50 text-blue-700 border border-blue-200">
+            <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#013230] text-[#FF6A1F] border border-[#013230]">
               <ActiveIcon className="w-5 h-5" aria-hidden={true} />
             </span>
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wider text-blue-700">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#C9480A]">
                 Sample Screen Architecture
               </p>
-              <h3 className="text-base sm:text-lg font-bold text-slate-900">
+              <h3 className="text-base sm:text-lg font-bold text-[#013230]">
                 {activeTab.moduleTitle}
               </h3>
             </div>
@@ -184,7 +184,7 @@ export function ErpDashboardShowcase() {
                 href={BRAND.solarDemoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-[#D41514] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#E31E1D] transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-[#FF6A1F] px-3.5 py-1.5 text-xs font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white transition-colors whitespace-nowrap shrink-0"
               >
                 <span>Explore Live Demo</span>
                 <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
@@ -192,10 +192,10 @@ export function ErpDashboardShowcase() {
             ) : null}
             <Link
               href={activeTab.erpHref}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-700 hover:text-blue-900 whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#013230] hover:text-[#C9480A] whitespace-nowrap shrink-0"
             >
               <span>{activeTab.erpLabel}</span>
-              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              <ArrowUpRight className="w-4 h-4 text-[#C9480A]" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -205,19 +205,19 @@ export function ErpDashboardShowcase() {
           {activeTab.summaryCells.map((cell) => (
             <div
               key={cell.label}
-              className="rounded-xl border border-slate-200 bg-slate-50/80 p-3.5 space-y-1"
+              className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-3.5 space-y-1"
             >
-              <p className="text-xs font-medium text-slate-600">{cell.label}</p>
-              <p className="text-lg font-bold text-slate-900 tabular-nums">{cell.value}</p>
-              <p className="text-xs text-slate-500">{cell.note}</p>
+              <p className="text-xs font-medium text-[#2D5452]">{cell.label}</p>
+              <p className="text-lg font-bold text-[#013230] tabular-nums">{cell.value}</p>
+              <p className="text-xs text-[#446B68]">{cell.note}</p>
             </div>
           ))}
         </div>
 
         {/* Clean Tabular Data Sample */}
-        <div className="overflow-x-auto rounded-xl border border-slate-200">
+        <div className="overflow-x-auto rounded-xl border border-[#013230]/15">
           <table className="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead className="bg-slate-50 border-b border-slate-200 text-slate-700">
+            <thead className="bg-[#FFFFFF] border-b border-[#013230]/15 text-[#013230]">
               <tr>
                 {activeTab.columns.map((col) => (
                   <th key={col} className="px-4 py-2.5 font-semibold whitespace-nowrap">
@@ -226,18 +226,18 @@ export function ErpDashboardShowcase() {
                 ))}
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-200 bg-white">
+            <tbody className="divide-y divide-[#013230]/15 bg-[#FFFFFF]">
               {activeTab.rows.map((row) => (
-                <tr key={row[0]} className="hover:bg-blue-50/40 transition-colors">
+                <tr key={row[0]} className="hover:bg-[#FFFFFF]/70 transition-colors">
                   {row.map((val, idx) => (
                     <td
                       key={`${row[0]}-${idx}`}
                       className={`px-4 py-2.5 whitespace-nowrap ${
                         idx === 0
-                          ? 'font-mono text-xs font-semibold text-blue-800'
+                          ? 'font-mono text-xs font-semibold text-[#C9480A]'
                           : idx === row.length - 1
-                            ? 'font-medium text-slate-900'
-                            : 'text-slate-700'
+                            ? 'font-semibold text-[#013230]'
+                            : 'text-[#2D5452]'
                       }`}
                     >
                       {val}
@@ -249,13 +249,13 @@ export function ErpDashboardShowcase() {
           </table>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs text-slate-500">
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs text-[#446B68]">
           <span className="inline-flex items-center gap-1.5">
-            <Boxes className="w-3.5 h-3.5 text-blue-700" aria-hidden="true" />
+            <Boxes className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
             <span>Illustrative workflow screen — labels, approvals &amp; reports customized per client.</span>
           </span>
-          <span className="inline-flex items-center gap-1.5 font-medium text-slate-600">
-            <ClipboardCheck className="w-3.5 h-3.5 text-blue-700" aria-hidden="true" />
+          <span className="inline-flex items-center gap-1.5 font-medium text-[#013230]">
+            <ClipboardCheck className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
             <span>Web + Mobile Responsive</span>
           </span>
         </div>

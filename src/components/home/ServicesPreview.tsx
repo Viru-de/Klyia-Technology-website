@@ -12,7 +12,7 @@ import {SectionHeading} from '../ui/SectionHeading.tsx';
 
 export function ServicesPreview() {
   return (
-    <section className="bg-[#141414] py-16 sm:py-20 lg:py-24 border-b border-[#303030]">
+    <section className="bg-[#FFFFFF] py-16 sm:py-20 lg:py-24 border-b border-[#013230]/15">
       <Container>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <SectionHeading
@@ -30,9 +30,9 @@ export function ServicesPreview() {
           {CORE_SERVICES.map((service) => (
             <article
               key={service.id}
-              className="relative group flex flex-col overflow-hidden rounded-xl border border-[#303030] bg-[#111111] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#D41514]/55 hover:shadow-[0_14px_34px_-16px_rgba(212,21,20,0.28)]"
+              className="relative group flex flex-col overflow-hidden rounded-xl border border-[#013230]/15 bg-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#FF6A1F] hover:shadow-[0_14px_34px_-16px_rgba(1,50,48,0.2)]"
             >
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#080808]">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#013230]">
                 <MediaFrame
                   src={service.image}
                   webpSrc={service.webpImage ?? toWebpAssetPath(service.image)}
@@ -44,33 +44,33 @@ export function ServicesPreview() {
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-transparent to-transparent"
+                  className="absolute inset-0 bg-gradient-to-t from-[#013230]/60 via-transparent to-transparent"
                 />
               </div>
 
               <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                 <div>
                   <div className="flex items-center gap-3">
-                    <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1B1B1B] border border-[#303030] text-[#D41514] group-hover:bg-[#D41514] group-hover:text-white group-hover:border-[#D41514] transition-colors duration-200">
+                    <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#013230] border border-[#013230] text-[#FF6A1F] group-hover:bg-[#FF6A1F] group-hover:text-[#013230] group-hover:border-[#FF6A1F] transition-colors duration-200">
                       <ServiceIcon name={service.icon} className="w-4 h-4" />
                     </div>
-                    <h3 className="text-[17px] font-bold leading-snug text-[#CDCBCA] group-hover:text-white transition-colors">
+                    <h3 className="text-[17px] font-bold leading-snug text-[#013230] group-hover:text-[#C9480A] transition-colors">
                       {service.title}
                     </h3>
                   </div>
 
-                  <p className="mt-3 text-sm leading-[1.65] text-[#969696]">
+                  <p className="mt-3 text-sm leading-[1.65] text-[#2D5452]">
                     {service.description}
                   </p>
                 </div>
 
                 <Link
                   href={service.href}
-                  className="mt-5 pt-3.5 border-t border-[#303030]/70 inline-flex items-center gap-1.5 text-sm font-semibold text-[#CDCBCA] group-hover:text-[#D41514] transition-colors after:absolute after:inset-0"
+                  className="mt-5 pt-3.5 border-t border-[#013230]/15 inline-flex items-center gap-1.5 text-sm font-semibold text-[#013230] group-hover:text-[#C9480A] transition-colors after:absolute after:inset-0"
                 >
                   <span>{service.ctaLabel}</span>
                   <ArrowRight
-                    className="w-4 h-4 text-[#D41514] transition-transform duration-150 group-hover:translate-x-0.5"
+                    className="w-4 h-4 text-[#C9480A] transition-transform duration-150 group-hover:translate-x-0.5"
                     aria-hidden="true"
                   />
                 </Link>

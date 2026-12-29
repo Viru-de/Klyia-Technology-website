@@ -8,7 +8,7 @@ interface RateLimitBucket {
 const rateBuckets = new Map<string, RateLimitBucket>();
 
 const BOT_USER_AGENT_REGEX =
-  /\b(bot|crawler|spider|slurp|bingpreview|facebookexternalhit|linkedinbot|whatsapp|telegrambot|curl|wget|python-requests|go-http-client|headlesschrome|phantomjs|lighthouse|uptime|monitor|pingdom|ahrefs|semrush|mj12bot|yandex|baiduspider|duckduckbot)\b/i;
+  /(googlebot|bingbot|duckduckbot|baiduspider|yandexbot|applebot|twitterbot|facebookexternalhit|linkedinbot|whatsapp|telegrambot|discordbot|slackbot|gptbot|claudebot|perplexitybot|bytespider|petalbot|ahrefsbot|semrushbot|mj12bot|dotbot|rogerbot|screaming frog|bingpreview|slurp|headlesschrome|phantomjs|lighthouse|uptime|pingdom|\b(bot|crawler|spider|curl|wget|python-requests|go-http-client|monitor|ahrefs|semrush|yandex)\b)/i;
 
 export function isBotOrAutomatedRequest(req: Request): boolean {
   const userAgent = req.get('user-agent') || '';

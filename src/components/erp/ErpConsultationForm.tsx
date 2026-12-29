@@ -176,25 +176,25 @@ export function ErpConsultationForm({
         role="status"
         className={
           isDark
-            ? 'rounded-2xl border border-[#D41514]/45 bg-[#1B1B1B] p-6 sm:p-8 space-y-4 shadow-[0_18px_50px_rgba(0,0,0,0.45)]'
-            : 'rounded-2xl border border-emerald-200 bg-emerald-50 p-6 sm:p-8 space-y-4 shadow-sm'
+            ? 'rounded-2xl border border-[#FF6A1F]/45 bg-[#012523] p-6 sm:p-8 space-y-4 shadow-lg'
+            : 'rounded-2xl border border-[#1D5E5A]/35 bg-[#FFFFFF] p-6 sm:p-8 space-y-4 shadow-sm'
         }
       >
         <div className="flex items-start gap-3">
           <CheckCircle2
-            className={`w-6 h-6 shrink-0 mt-0.5 ${isDark ? 'text-[#D41514]' : 'text-emerald-700'}`}
+            className={`w-6 h-6 shrink-0 mt-0.5 ${isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}`}
             aria-hidden="true"
           />
           <div className="space-y-1.5">
-            <h3 className={`text-lg font-bold ${isDark ? 'text-[#CDCBCA]' : 'text-slate-900'}`}>
+            <h3 className={`text-lg font-bold ${isDark ? 'text-[#FFFFFF]' : 'text-[#013230]'}`}>
               ERP Consultation Request Saved
             </h3>
-            <p className={`text-sm leading-relaxed ${isDark ? 'text-[#CDCBCA]' : 'text-slate-700'}`}>
+            <p className={`text-sm leading-relaxed ${isDark ? 'text-[#FFFFFF]/80' : 'text-[#2D5452]'}`}>
               {successData.statusMessage}
             </p>
             <p
               className={`text-xs font-mono font-semibold pt-1 ${
-                isDark ? 'text-white' : 'text-emerald-800'
+                isDark ? 'text-[#FFFFFF]' : 'text-[#013230]'
               }`}
             >
               Reference ID: {successData.referenceId}
@@ -206,8 +206,8 @@ export function ErpConsultationForm({
           onClick={() => setSuccessData(null)}
           className={
             isDark
-              ? 'rounded-lg border border-[#303030] bg-[#141414] px-4 py-2 text-xs font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors cursor-pointer'
-              : 'rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 transition-colors cursor-pointer'
+              ? 'rounded-lg border border-[#1D5E5A] bg-[#013230] px-4 py-2 text-xs font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-[#FF6A1F] transition-colors cursor-pointer'
+              : 'rounded-lg border border-[#013230] bg-[#FFFFFF] px-4 py-2 text-xs font-semibold text-[#013230] hover:bg-[#013230] hover:text-[#FFFFFF] transition-colors cursor-pointer'
           }
         >
           Submit Another ERP Requirement
@@ -217,12 +217,12 @@ export function ErpConsultationForm({
   }
 
   const labelClass = isDark
-    ? 'block text-xs font-semibold text-[#CDCBCA]'
-    : 'block text-xs font-semibold text-slate-800';
+    ? 'block text-xs font-semibold text-[#FFFFFF]'
+    : 'block text-xs font-semibold text-[#013230]';
 
   const inputClass = isDark
-    ? 'w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none'
-    : 'w-full rounded-lg border border-slate-300 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:outline-none';
+    ? 'w-full rounded-lg border border-[#1D5E5A] bg-[#013230] px-3.5 py-2.5 text-sm text-[#FFFFFF] placeholder:text-[#FFFFFF]/80/60 focus:border-[#FF6A1F] focus:outline-none'
+    : 'w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/65 focus:border-[#FF6A1F] focus:outline-none';
 
   return (
     <form
@@ -230,26 +230,26 @@ export function ErpConsultationForm({
       noValidate
       className={
         isDark
-          ? 'rounded-2xl border border-[#303030] bg-[#111111] p-6 sm:p-8 shadow-[0_18px_50px_rgba(0,0,0,0.45)] space-y-6'
-          : 'rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-[0_16px_44px_-18px_rgba(15,23,42,0.12)] space-y-6'
+          ? 'rounded-2xl border border-[#134E4B] bg-[#012523] p-6 sm:p-8 shadow-lg space-y-6'
+          : 'rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-8 shadow-sm space-y-6'
       }
     >
-      <div className={`space-y-2 border-b pb-4 ${isDark ? 'border-[#303030]' : 'border-slate-200'}`}>
+      <div className={`space-y-2 border-b pb-4 ${isDark ? 'border-[#134E4B]' : 'border-[#013230]/15'}`}>
         <p
           className={`text-xs font-bold uppercase tracking-wider ${
-            isDark ? 'text-[#D41514]' : 'text-blue-700'
+            isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'
           }`}
         >
           Direct Engineering Consultation
         </p>
         <h3
           className={`font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold ${
-            isDark ? 'text-[#CDCBCA]' : 'text-slate-900'
+            isDark ? 'text-[#FFFFFF]' : 'text-[#013230]'
           }`}
         >
           {heading}
         </h3>
-        <p className={`text-sm leading-relaxed ${isDark ? 'text-[#969696]' : 'text-slate-600'}`}>
+        <p className={`text-sm leading-relaxed ${isDark ? 'text-[#FFFFFF]/80' : 'text-[#2D5452]'}`}>
           {subheading}
         </p>
       </div>
@@ -259,12 +259,12 @@ export function ErpConsultationForm({
           role="alert"
           className={
             isDark
-              ? 'flex items-start gap-2.5 rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-4 py-3 text-sm text-white'
-              : 'flex items-start gap-2.5 rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-900'
+              ? 'flex items-start gap-2.5 rounded-lg border border-[#FF6A1F]/60 bg-[#FF6A1F]/15 px-4 py-3 text-sm text-[#FFFFFF]'
+              : 'flex items-start gap-2.5 rounded-lg border border-[#C9480A]/50 bg-[#FF6A1F]/12 px-4 py-3 text-sm text-[#013230]'
           }
         >
           <AlertCircle
-            className={`w-4 h-4 shrink-0 mt-0.5 ${isDark ? 'text-[#D41514]' : 'text-red-700'}`}
+            className={`w-4 h-4 shrink-0 mt-0.5 ${isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}`}
             aria-hidden="true"
           />
           <span>{errorMsg}</span>
@@ -288,7 +288,7 @@ export function ErpConsultationForm({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-name`} className={labelClass}>
-            Full Name <span className="text-[#D41514]">*</span>
+            Full Name <span className={isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}>*</span>
           </label>
           <input
             id={`${formId}-name`}
@@ -303,7 +303,7 @@ export function ErpConsultationForm({
 
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-company`} className={labelClass}>
-            Company Name <span className="text-[#D41514]">*</span>
+            Company Name <span className={isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}>*</span>
           </label>
           <input
             id={`${formId}-company`}
@@ -318,7 +318,7 @@ export function ErpConsultationForm({
 
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-phone`} className={labelClass}>
-            Phone Number <span className="text-[#D41514]">*</span>
+            Phone Number <span className={isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}>*</span>
           </label>
           <input
             id={`${formId}-phone`}
@@ -333,7 +333,7 @@ export function ErpConsultationForm({
 
         <div className="space-y-1.5">
           <label htmlFor={`${formId}-email`} className={labelClass}>
-            Business Email <span className="text-[#D41514]">*</span>
+            Business Email <span className={isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}>*</span>
           </label>
           <input
             id={`${formId}-email`}
@@ -360,7 +360,7 @@ export function ErpConsultationForm({
             className={inputClass}
           >
             {ERP_CONSULTATION_INDUSTRY_OPTIONS.map((opt) => (
-              <option key={opt} value={opt} className={isDark ? 'bg-[#111111] text-[#CDCBCA]' : undefined}>
+              <option key={opt} value={opt} className={isDark ? 'bg-[#013230] text-[#FFFFFF]' : 'bg-[#FFFFFF] text-[#013230]'}>
                 {opt}
               </option>
             ))}
@@ -378,7 +378,7 @@ export function ErpConsultationForm({
             className={inputClass}
           >
             {ERP_CONSULTATION_SOLUTION_OPTIONS.map((opt) => (
-              <option key={opt} value={opt} className={isDark ? 'bg-[#111111] text-[#CDCBCA]' : undefined}>
+              <option key={opt} value={opt} className={isDark ? 'bg-[#013230] text-[#FFFFFF]' : 'bg-[#FFFFFF] text-[#013230]'}>
                 {opt}
               </option>
             ))}
@@ -396,7 +396,7 @@ export function ErpConsultationForm({
             className={inputClass}
           >
             {USER_RANGE_OPTIONS.map((opt) => (
-              <option key={opt} value={opt} className={isDark ? 'bg-[#111111] text-[#CDCBCA]' : undefined}>
+              <option key={opt} value={opt} className={isDark ? 'bg-[#013230] text-[#FFFFFF]' : 'bg-[#FFFFFF] text-[#013230]'}>
                 {opt}
               </option>
             ))}
@@ -419,11 +419,11 @@ export function ErpConsultationForm({
                 className={`rounded-lg border px-3 py-2 text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors cursor-pointer ${
                   isDark
                     ? active
-                      ? 'border-[#D41514] bg-[#D41514] text-white'
-                      : 'border-[#303030] bg-[#141414] text-[#CDCBCA] hover:border-[#D41514]/70 hover:text-white'
+                      ? 'border-[#FF6A1F] bg-[#FF6A1F] text-[#013230] font-bold'
+                      : 'border-[#1D5E5A] bg-[#013230] text-[#FFFFFF] hover:border-[#FF6A1F]/70'
                     : active
-                      ? 'border-blue-700 bg-blue-700 text-white'
-                      : 'border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100'
+                      ? 'border-[#013230] bg-[#013230] text-[#FFFFFF]'
+                      : 'border-[#013230]/15 bg-[#FFFFFF] text-[#013230] hover:bg-[#013230]/5'
                 }`}
               >
                 {option}
@@ -445,20 +445,18 @@ export function ErpConsultationForm({
                 className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-medium cursor-pointer transition-colors ${
                   isDark
                     ? checked
-                      ? 'border-[#D41514] bg-[#2A1010] text-white'
-                      : 'border-[#303030] bg-[#141414] text-[#CDCBCA] hover:border-[#D41514]/50'
+                      ? 'border-[#FF6A1F] bg-[#034C48] text-[#FFFFFF]'
+                      : 'border-[#1D5E5A] bg-[#013230] text-[#FFFFFF]/80 hover:border-[#FF6A1F]/60'
                     : checked
-                      ? 'border-blue-600 bg-blue-50 text-blue-950'
-                      : 'border-slate-200 bg-slate-50/70 text-slate-700 hover:border-slate-300'
+                      ? 'border-[#FF6A1F] bg-[#FF6A1F]/10 text-[#013230] font-semibold'
+                      : 'border-[#013230]/15 bg-[#FFFFFF] text-[#2D5452] hover:border-[#013230]/40'
                 }`}
               >
                 <input
                   type="checkbox"
                   checked={checked}
                   onChange={() => toggleModule(mod.name)}
-                  className={`h-3.5 w-3.5 rounded shrink-0 ${
-                    isDark ? 'accent-[#D41514]' : 'accent-blue-700'
-                  }`}
+                  className="h-3.5 w-3.5 rounded shrink-0 accent-[#FF6A1F]"
                 />
                 <span className="leading-snug">{mod.name}</span>
               </label>
@@ -470,7 +468,7 @@ export function ErpConsultationForm({
       {/* Project Description */}
       <div className="space-y-1.5">
         <label htmlFor={`${formId}-description`} className={labelClass}>
-          Project &amp; Workflow Description <span className="text-[#D41514]">*</span>
+          Project &amp; Workflow Description <span className={isDark ? 'text-[#FF6A1F]' : 'text-[#C9480A]'}>*</span>
         </label>
         <textarea
           id={`${formId}-description`}
@@ -486,16 +484,14 @@ export function ErpConsultationForm({
       {/* Privacy Consent */}
       <label
         className={`flex items-start gap-2.5 text-xs cursor-pointer ${
-          isDark ? 'text-[#CDCBCA]' : 'text-slate-600'
+          isDark ? 'text-[#FFFFFF]/80' : 'text-[#2D5452]'
         }`}
       >
         <input
           type="checkbox"
           checked={consent}
           onChange={(e) => setConsent(e.target.checked)}
-          className={`mt-0.5 h-4 w-4 rounded shrink-0 ${
-            isDark ? 'accent-[#D41514]' : 'accent-blue-700'
-          }`}
+          className="mt-0.5 h-4 w-4 rounded shrink-0 accent-[#FF6A1F]"
         />
         <span className="leading-relaxed">
           I agree that Klyia Technology may store and review these details solely to prepare a relevant ERP consultation and reply by phone, WhatsApp, or email.
@@ -506,12 +502,12 @@ export function ErpConsultationForm({
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#D41514] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#E31E1D] disabled:opacity-60 transition-colors cursor-pointer"
+          className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#FF6A1F] px-6 py-3 text-sm font-bold text-[#013230] shadow-sm hover:bg-[#E8590C] hover:text-white disabled:opacity-60 transition-colors cursor-pointer"
         >
           <Send className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span>{submitting ? 'Submitting ERP Request...' : 'Request Free ERP Consultation'}</span>
         </button>
-        <span className={`text-xs ${isDark ? 'text-[#969696]' : 'text-slate-500'}`}>
+        <span className={`text-xs ${isDark ? 'text-[#FFFFFF]/80' : 'text-[#446B68]'}`}>
           Saved in system ledger &amp; dispatched directly to klyiatechnology@gmail.com
         </span>
       </div>

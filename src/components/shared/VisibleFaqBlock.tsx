@@ -14,7 +14,7 @@ export function VisibleFaqBlock({
   heading = 'Frequently Asked Questions',
   subtitle = 'Clear, straightforward answers covering scope, engineering workflow, and business suitability.',
   faqs,
-  variant = 'dark',
+  variant = 'light',
   headingClassName,
 }: VisibleFaqBlockProps) {
   if (!faqs || faqs.length === 0) {
@@ -28,11 +28,11 @@ export function VisibleFaqBlock({
       <div className="max-w-3xl space-y-2">
         <p
           className={`inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase ${
-            isLight ? 'text-blue-700' : 'text-[#D41514]'
+            isLight ? 'text-[#C9480A]' : 'text-[#FF6A1F]'
           }`}
         >
           <span
-            className={`h-px w-5 ${isLight ? 'bg-blue-700' : 'bg-[#D41514]'}`}
+            className="h-px w-5 bg-[#FF6A1F]"
             aria-hidden="true"
           />
           <span>Questions &amp; Clarity</span>
@@ -40,14 +40,14 @@ export function VisibleFaqBlock({
         <h2
           id="faq-section-heading"
           className={`font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold ${
-            headingClassName ?? (isLight ? 'text-slate-900' : 'text-white')
+            headingClassName ?? (isLight ? 'text-[#013230]' : 'text-[#FFFFFF]')
           }`}
         >
           {heading}
         </h2>
         <p
           className={`text-sm sm:text-base leading-relaxed ${
-            isLight ? 'text-slate-600' : 'text-[#969696]'
+            isLight ? 'text-[#2D5452]' : 'text-[#FFFFFF]/80'
           }`}
         >
           {subtitle}
@@ -60,18 +60,18 @@ export function VisibleFaqBlock({
             key={item.question}
             className={
               isLight
-                ? 'rounded-xl border border-slate-200 bg-slate-50/80 p-5 space-y-2.5'
-                : 'rounded-xl border border-[#303030] bg-[#111111] p-5 space-y-2.5'
+                ? 'rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-5 space-y-2.5'
+                : 'rounded-xl border border-[#134E4B] bg-[#012523] p-5 space-y-2.5'
             }
           >
             <dt
               className={`flex items-start gap-2.5 text-base font-semibold leading-snug ${
-                isLight ? 'text-slate-900' : 'text-white'
+                isLight ? 'text-[#013230]' : 'text-[#FFFFFF]'
               }`}
             >
               <HelpCircle
                 className={`w-4 h-4 shrink-0 mt-1 ${
-                  isLight ? 'text-blue-700' : 'text-[#D41514]'
+                  isLight ? 'text-[#C9480A]' : 'text-[#FF6A1F]'
                 }`}
                 aria-hidden="true"
               />
@@ -79,7 +79,7 @@ export function VisibleFaqBlock({
             </dt>
             <dd
               className={`pl-6 text-sm leading-[1.65] ${
-                isLight ? 'text-slate-600' : 'text-[#969696]'
+                isLight ? 'text-[#2D5452]' : 'text-[#FFFFFF]/80'
               }`}
             >
               {item.answer}

@@ -16,10 +16,13 @@ import {
   getLeadByReferenceId,
   getLeadEmailStatusCounts,
   getTotalVisitors,
+  getVisitorStatsSnapshot,
   hashVisitorIdentifier,
   listFailedLeadsForRetry,
   recordUniqueVisitor,
+  resetVisitorsAdmin,
   saveLeadRecord,
+  setTotalVisitorsAdmin,
   updateChatEmailStatus,
   updateLeadEmailStatus,
   type LeadSourceType,
@@ -435,11 +438,73 @@ async function createAppServer() {
   app.get('/api/visitors', (_req: Request, res: Response) => {
     try {
       const totalVisitors = getTotalVisitors();
-      res.setHeader('Cache-Control', 'public, max-age=15, stale-while-revalidate=30');
+      res.setHeader('Cache-Control', 'no-store');
       res.status(200).json({ok: true, totalVisitors});
     } catch (error) {
       console.error('[Visitors Read Error]', error);
       res.status(500).json({ok: false, error: 'Unable to retrieve visitor count.'});
+    }
+  });
+
+  app.get('/api/admin/visitors', (req: Request, res: Response) => {
+    if (!isAdminAuthorized(req)) {
+      res.status(403).json({ok: false, error: 'Unauthorized.'});
+      return;
+    }
+    try {
+      res.setHeader('Cache-Control', 'no-store');
+      res.status(200).json({ok: true, ...getVisitorStatsSnapshot()});
+    } catch (error) {
+      console.error('[Admin Visitors Read Error]', error);
+      res.status(500).json({ok: false, error: 'Unable to read visitor statistics.'});
+    }
+  });
+
+  app.post('/api/admin/visitors/set', (req: Request, res: Response) => {
+    if (!isAdminAuthorized(req)) {
+      res.status(403).json({ok: false, error: 'Unauthorized.'});
+      return;
+    }
+    const rawCount = (req.body as {totalVisitors?: unknown})?.totalVisitors;
+    if (
+      typeof rawCount !== 'number' ||
+      !Number.isFinite(rawCount) ||
+      !Number.isSafeInteger(rawCount) ||
+      rawCount < 0
+    ) {
+      res.status(400).json({ok: false, error: 'totalVisitors must be a non-negative integer.'});
+      return;
+    }
+    try {
+      const totalVisitors = setTotalVisitorsAdmin(rawCount);
+      res.setHeader('Cache-Control', 'no-store');
+      res.status(200).json({ok: true, totalVisitors});
+    } catch (error) {
+      console.error('[Admin Visitors Set Error]', error);
+      res.status(500).json({ok: false, error: 'Unable to update visitor count.'});
+    }
+  });
+
+  app.post('/api/admin/visitors/reset', (req: Request, res: Response) => {
+    if (!isAdminAuthorized(req)) {
+      res.status(403).json({ok: false, error: 'Unauthorized.'});
+      return;
+    }
+    const confirmToken = (req.body as {confirm?: unknown})?.confirm;
+    if (confirmToken !== 'RESET_VISITOR_COUNTER') {
+      res.status(400).json({
+        ok: false,
+        error: 'Explicit confirmation token required to reset the visitor counter.',
+      });
+      return;
+    }
+    try {
+      const totalVisitors = resetVisitorsAdmin();
+      res.setHeader('Cache-Control', 'no-store');
+      res.status(200).json({ok: true, totalVisitors, reset: true});
+    } catch (error) {
+      console.error('[Admin Visitors Reset Error]', error);
+      res.status(500).json({ok: false, error: 'Unable to reset visitor count.'});
     }
   });
 
@@ -1154,7 +1219,7 @@ async function createAppServer() {
       .status(500)
       .setHeader('Content-Type', 'text/html; charset=utf-8')
       .send(
-        '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Server Error | Klyia Technology</title></head><body style="font-family:sans-serif;padding:48px;background:#080808;color:#CDCBCA;"><h1 style="color:#FFFFFF;">Something went wrong</h1><p style="color:#969696;">Please refresh the page or contact Klyia Technology at klyiatechnology@gmail.com.</p></body></html>',
+        '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Server Error | Klyia Technology</title></head><body style="font-family:sans-serif;padding:48px;background:#FFFFFF;color:#013230;"><h1 style="color:#013230;">Something went wrong</h1><p style="color:#2D5452;">Please refresh the page or contact Klyia Technology at <a href="mailto:klyiatechnology@gmail.com" style="color:#FF6A1F;">klyiatechnology@gmail.com</a>.</p></body></html>',
       );
   });
 

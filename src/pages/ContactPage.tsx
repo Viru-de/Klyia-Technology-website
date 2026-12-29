@@ -152,52 +152,52 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
         backgroundAlt={STATIC_PAGE_BANNERS.contact.alt}
       />
 
-      <section className="bg-[#080808] py-16 sm:py-20">
+      <section className="bg-[#FFFFFF] py-16 sm:py-20">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* Direct Contact Details */}
             <div className="lg:col-span-5 space-y-6">
               <div className="space-y-2">
-                <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#D41514]">
-                  <span className="h-px w-5 bg-[#D41514]" aria-hidden="true" />
+                <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#C9480A]">
+                  <span className="h-px w-5 bg-[#FF6A1F]" aria-hidden="true" />
                   <span>Direct Channels</span>
                 </p>
-                <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#CDCBCA]">
+                <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
                   Speak Directly With Our Bhilai Team
                 </h2>
-                <p className="text-sm leading-relaxed text-[#969696]">
+                <p className="text-sm leading-relaxed text-[#2D5452]">
                   Reach Klyia Technology by phone, WhatsApp, or email for on-site consultations in Bhilai, Durg, and Raipur or remote delivery across India. Need detailed module scoping?{' '}
-                  <Link href={ROUTES.GET_A_QUOTE} className="text-white underline underline-offset-4 hover:text-[#D41514]">
+                  <Link href={ROUTES.GET_A_QUOTE} className="font-semibold text-[#013230] underline underline-offset-4 hover:text-[#C9480A]">
                     Request a Project Quote
                   </Link>{' '}
                   or browse{' '}
-                  <Link href={ROUTES.SERVICES} className="text-white underline underline-offset-4 hover:text-[#D41514]">
+                  <Link href={ROUTES.SERVICES} className="font-semibold text-[#013230] underline underline-offset-4 hover:text-[#C9480A]">
                     Our Services
                   </Link>
                   .
                 </p>
               </div>
 
-              <div className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-5">
+              <div className="rounded-xl border border-[#134E4B] bg-[#013230] p-6 space-y-5">
                 <div className="flex items-start gap-3.5">
-                  <Building2 className="w-5 h-5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Building2 className="w-5 h-5 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#969696]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]/80">
                       Business Name
                     </p>
-                    <p className="text-base font-bold text-[#CDCBCA]">{BRAND.name}</p>
+                    <p className="text-base font-bold text-[#FFFFFF]">{BRAND.name}</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <Phone className="w-5 h-5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Phone className="w-5 h-5 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#969696]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]/80">
                       Phone / WhatsApp
                     </p>
                     <a
                       href={BRAND.phoneHref}
-                      className="text-base font-bold text-[#CDCBCA] hover:text-[#D41514] transition-colors tabular-nums"
+                      className="text-base font-bold text-[#FFFFFF] hover:text-[#FF6A1F] transition-colors tabular-nums"
                     >
                       {BRAND.phoneDisplay}
                     </a>
@@ -205,14 +205,14 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <Mail className="w-5 h-5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Mail className="w-5 h-5 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#969696]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]/80">
                       Email
                     </p>
                     <a
                       href={`mailto:${BRAND.email}`}
-                      className="text-base font-bold text-[#CDCBCA] hover:text-[#D41514] transition-colors break-all"
+                      className="text-base font-bold text-[#FFFFFF] hover:text-[#FF6A1F] transition-colors break-all"
                     >
                       {BRAND.email}
                     </a>
@@ -220,12 +220,12 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <MapPin className="w-5 h-5 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                  <MapPin className="w-5 h-5 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
                   <div className="space-y-2">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#969696]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]/80">
                       Office Address
                     </p>
-                    <address className="not-italic text-sm leading-relaxed text-[#CDCBCA] mt-0.5">
+                    <address className="not-italic text-sm leading-relaxed text-[#FFFFFF] mt-0.5">
                       {BRAND.address.full}
                     </address>
                     <a
@@ -233,7 +233,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="Get directions to Klyia Technology Bhilai office on OpenStreetMap"
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#D41514] hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#FF6A1F] hover:text-white transition-colors"
                     >
                       <span>Get Directions</span>
                       <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -246,16 +246,16 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                     href={BRAND.whatsappPrefilledHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group inline-flex items-center justify-center gap-2 rounded-lg border border-[#25D366]/50 bg-[#1B1B1B] px-4 py-2.5 text-sm font-semibold text-white hover:border-[#25D366] hover:bg-[#141414] transition-colors"
+                    className="group inline-flex items-center justify-center gap-2 rounded-lg border border-[#25D366]/60 bg-[#012523] px-4 py-2.5 text-sm font-semibold text-white hover:border-[#25D366] hover:bg-[#024542] transition-colors"
                   >
                     <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />
                     <span>Message on WhatsApp</span>
                   </a>
                   <a
                     href={BRAND.phoneHref}
-                    className="group inline-flex items-center justify-center gap-2 rounded-lg border border-[#303030] bg-[#1B1B1B] px-4 py-2.5 text-sm font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:bg-[#D41514] hover:text-white transition-colors"
+                    className="group inline-flex items-center justify-center gap-2 rounded-lg border border-[#1D5E5A] bg-[#012523] px-4 py-2.5 text-sm font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:bg-[#FF6A1F] hover:text-[#013230] transition-colors"
                   >
-                    <Phone className="w-4 h-4 text-[#D41514] group-hover:text-white" aria-hidden="true" />
+                    <Phone className="w-4 h-4 text-[#FF6A1F] group-hover:text-[#013230]" aria-hidden="true" />
                     <span>Call Now</span>
                   </a>
                 </div>
@@ -263,14 +263,14 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                 <button
                   type="button"
                   onClick={() => window.dispatchEvent(new Event(OPEN_CHATBOX_EVENT))}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#303030] bg-[#141414] px-4 py-2.5 text-xs font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors cursor-pointer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#1D5E5A] bg-[#012523] px-4 py-2.5 text-xs font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-white transition-colors cursor-pointer"
                 >
-                  <MessageSquare className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+                  <MessageSquare className="w-4 h-4 text-[#FF6A1F]" aria-hidden="true" />
                   <span>Open Website Enquiry Chatbox</span>
                 </button>
 
-                <div className="pt-4 border-t border-[#303030] space-y-2.5">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#969696]">
+                <div className="pt-4 border-t border-[#134E4B] space-y-2.5">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#FFFFFF]/80">
                     Official Social Profiles
                   </p>
                   <SocialLinks variant="card" />
@@ -279,28 +279,28 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
             </div>
 
             {/* Interactive Inquiry Form */}
-            <div className="lg:col-span-7 rounded-2xl border border-[#303030] bg-[#111111] p-6 sm:p-8">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#CDCBCA]">
+            <div className="lg:col-span-7 rounded-2xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-8 shadow-[0_12px_36px_rgba(1,50,48,0.06)]">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#013230]">
                 Send Us a Message
               </h2>
-              <p className="mt-1.5 text-sm text-[#969696]">
+              <p className="mt-1.5 text-sm text-[#446B68]">
                 Share your requirements and our team will respond with next steps.
               </p>
 
               {submissionResult ? (
                 <div
                   role="status"
-                  className="mt-6 rounded-xl border border-[#D41514]/45 bg-[#1B1B1B] p-6 space-y-3"
+                  className="mt-6 rounded-xl border border-[#FF6A1F]/60 bg-[#013230] p-6 space-y-3"
                 >
-                  <div className="flex items-center gap-2.5 text-white font-bold">
-                    <CheckCircle2 className="w-5 h-5 text-[#D41514]" aria-hidden="true" />
+                  <div className="flex items-center gap-2.5 text-[#FFFFFF] font-bold">
+                    <CheckCircle2 className="w-5 h-5 text-[#FF6A1F]" aria-hidden="true" />
                     <span>
                       {submissionResult.emailDelivered
                         ? 'Enquiry Received Successfully'
                         : 'Enquiry Saved — Notification Delayed'}
                     </span>
                   </div>
-                  <p className="text-sm text-[#CDCBCA]">
+                  <p className="text-sm text-[#FFFFFF]/80">
                     {submissionResult.statusMessage} Reference ID:{' '}
                     <span className="font-[family-name:var(--font-mono)] font-semibold text-white">
                       {submissionResult.referenceId}
@@ -309,7 +309,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                   </p>
                   <Button
                     type="button"
-                    variant="outline"
+                    variant="outline-white"
                     size="sm"
                     onClick={() => setSubmissionResult(null)}
                   >
@@ -321,7 +321,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                   {errorMsg ? (
                     <div
                       role="alert"
-                      className="rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-4 py-3 text-sm font-medium text-white"
+                      className="rounded-lg border border-[#FF6A1F] bg-[#FF6A1F]/15 px-4 py-3 text-sm font-medium text-[#013230]"
                     >
                       {errorMsg}
                     </div>
@@ -341,7 +341,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="contact-name" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                      <label htmlFor="contact-name" className="block text-sm font-semibold text-[#013230] mb-1.5">
                         Full Name *
                       </label>
                       <input
@@ -351,11 +351,11 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Your full name"
-                        className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                        className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                       />
                     </div>
                     <div>
-                      <label htmlFor="contact-company" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                      <label htmlFor="contact-company" className="block text-sm font-semibold text-[#013230] mb-1.5">
                         Company / Business Name *
                       </label>
                       <input
@@ -365,14 +365,14 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                         value={company}
                         onChange={(e) => setCompany(e.target.value)}
                         placeholder="Business or organization name"
-                        className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                        className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="contact-phone" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                      <label htmlFor="contact-phone" className="block text-sm font-semibold text-[#013230] mb-1.5">
                         Mobile / WhatsApp Number *
                       </label>
                       <input
@@ -382,11 +382,11 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+91 98XXXXXXXX"
-                        className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                        className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                       />
                     </div>
                     <div>
-                      <label htmlFor="contact-email" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                      <label htmlFor="contact-email" className="block text-sm font-semibold text-[#013230] mb-1.5">
                         Email Address *
                       </label>
                       <input
@@ -396,37 +396,37 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="name@company.com"
-                        className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                        className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="contact-service" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                      <label htmlFor="contact-service" className="block text-sm font-semibold text-[#013230] mb-1.5">
                         Interested Service
                       </label>
                       <select
                         id="contact-service"
                         value={service}
                         onChange={(e) => setService(e.target.value)}
-                        className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] focus:border-[#D41514] focus:outline-none"
+                        className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] focus:border-[#FF6A1F] focus:outline-none"
                       >
                         {CORE_SERVICES.map((item) => (
-                          <option key={item.id} value={item.title} className="bg-[#111111] text-[#CDCBCA]">
+                          <option key={item.id} value={item.title} className="bg-[#FFFFFF] text-[#013230]">
                             {item.title}
                           </option>
                         ))}
-                        <option value="Solar ERP / Solar EPC Solutions" className="bg-[#111111] text-[#CDCBCA]">
+                        <option value="Solar ERP / Solar EPC Solutions" className="bg-[#FFFFFF] text-[#013230]">
                           Solar ERP / Solar EPC Solutions
                         </option>
-                        <option value="Other" className="bg-[#111111] text-[#CDCBCA]">
+                        <option value="Other" className="bg-[#FFFFFF] text-[#013230]">
                           Other
                         </option>
                       </select>
                     </div>
                     <div>
-                      <label htmlFor="contact-subject" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                      <label htmlFor="contact-subject" className="block text-sm font-semibold text-[#013230] mb-1.5">
                         Subject
                       </label>
                       <input
@@ -435,13 +435,13 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                         value={subject}
                         onChange={(e) => setSubject(e.target.value)}
                         placeholder="ERP, Website, Solar EPC, or SEO"
-                        className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                        className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label htmlFor="contact-message" className="block text-sm font-semibold text-[#CDCBCA] mb-1.5">
+                    <label htmlFor="contact-message" className="block text-sm font-semibold text-[#013230] mb-1.5">
                       Project or Inquiry Details *
                     </label>
                     <textarea
@@ -451,23 +451,23 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Briefly describe your business workflow, website goals, or software requirements."
-                      className="w-full rounded-lg border border-[#303030] bg-[#080808] px-3.5 py-2.5 text-sm text-[#CDCBCA] placeholder:text-[#969696]/60 focus:border-[#D41514] focus:outline-none"
+                      className="w-full rounded-lg border border-[#013230]/15 bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#013230] placeholder:text-[#446B68]/70 focus:border-[#FF6A1F] focus:outline-none"
                     />
                   </div>
 
-                  <div className="rounded-lg border border-[#303030] bg-[#080808] p-3.5">
-                    <label className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-[#CDCBCA]">
+                  <div className="rounded-lg border border-[#013230]/15 bg-[#FFFFFF] p-3.5">
+                    <label className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-[#2D5452]">
                       <input
                         type="checkbox"
                         checked={consent}
                         onChange={(e) => setConsent(e.target.checked)}
-                        className="mt-0.5 h-4 w-4 rounded border-[#303030] bg-[#141414] accent-[#D41514] shrink-0"
+                        className="mt-0.5 h-4 w-4 rounded border-[#013230]/15 bg-[#FFFFFF] accent-[#FF6A1F] shrink-0"
                       />
                       <span>
                         I consent to Klyia Technology storing and emailing my details strictly to respond to my enquiry.{' '}
                         <Link
                           href={ROUTES.PRIVACY_POLICY}
-                          className="underline underline-offset-2 text-white hover:text-[#D41514]"
+                          className="underline underline-offset-2 font-semibold text-[#013230] hover:text-[#C9480A]"
                         >
                           Privacy Policy
                         </Link>
@@ -475,7 +475,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                     </label>
                   </div>
 
-                <Button type="submit" variant="primary" size="md" disabled={submitting}>
+                  <Button type="submit" variant="primary" size="md" disabled={submitting}>
                     {submitting ? 'Sending Message...' : 'Send Inquiry'}
                   </Button>
                 </form>
@@ -484,19 +484,19 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
           </div>
 
           {/* Interactive OpenStreetMap Section */}
-          <div className="mt-12 sm:mt-16 rounded-2xl border border-[#303030] bg-[#111111] p-6 sm:p-8 shadow-[0_18px_50px_rgba(0,0,0,0.45)] space-y-6">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 pb-5 border-b border-[#303030]">
+          <div className="mt-12 sm:mt-16 rounded-2xl border border-[#134E4B] bg-[#013230] p-6 sm:p-8 shadow-[0_18px_50px_rgba(1,29,27,0.28)] space-y-6">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 pb-5 border-b border-[#134E4B]">
               <div className="space-y-2">
-                <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-[#D41514]">
-                  <span className="h-px w-5 bg-[#D41514]" aria-hidden="true" />
+                <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-[#FF6A1F]">
+                  <span className="h-px w-5 bg-[#FF6A1F]" aria-hidden="true" />
                   <span>Office Location</span>
                 </p>
-                <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+                <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#FFFFFF]">
                   Visit Our Office
                 </h2>
-                <div className="text-sm leading-relaxed text-[#CDCBCA]">
-                  <p className="font-semibold text-white">{BRAND.name}</p>
-                  <address className="not-italic text-[#969696]">
+                <div className="text-sm leading-relaxed text-[#FFFFFF]">
+                  <p className="font-semibold text-[#FFFFFF]">{BRAND.name}</p>
+                  <address className="not-italic text-[#FFFFFF]/80">
                     {BRAND.address.full}
                   </address>
                 </div>
@@ -508,7 +508,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Get Directions to Klyia Technology office in Risali, Bhilai on OpenStreetMap"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#D41514] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#b51110] transition-colors"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#FF6A1F] px-4 py-2.5 text-sm font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white transition-colors"
                 >
                   <MapPin className="w-4 h-4 shrink-0" aria-hidden="true" />
                   <span>Get Directions</span>
@@ -517,7 +517,7 @@ export function ContactPage({breadcrumbs}: ContactPageProps) {
               </div>
             </div>
 
-            <div className="w-full overflow-hidden rounded-xl border border-[#303030] bg-[#080808]">
+            <div className="w-full overflow-hidden rounded-xl border border-[#134E4B] bg-[#012523]">
               <OfficeLeafletMap />
             </div>
           </div>

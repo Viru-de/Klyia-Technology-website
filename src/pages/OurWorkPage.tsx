@@ -28,17 +28,17 @@ export function OurWorkPage({breadcrumbs}: OurWorkPageProps) {
         ctaHref={STATIC_PAGE_BANNERS.ourWork.ctaHref}
       />
 
-      <section className="bg-[#080808] py-16 sm:py-20 border-b border-[#303030]">
+      <section className="bg-[#FFFFFF] py-16 sm:py-20 border-b border-[#013230]/15">
         <Container>
           <div className="max-w-3xl mb-12 space-y-3">
-            <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#D41514]">
-              <span className="h-px w-5 bg-[#D41514]" aria-hidden="true" />
+            <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#C9480A]">
+              <span className="h-px w-5 bg-[#FF6A1F]" aria-hidden="true" />
               <span>Solution Architecture Focus</span>
             </p>
-            <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#CDCBCA]">
+            <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#013230]">
               Core Systems We Engineer for Enterprise Operations
             </h2>
-            <p className="text-base leading-relaxed text-[#969696]">
+            <p className="text-base leading-relaxed text-[#2D5452]">
               Detailed client case studies are added as engagements are cleared for public publication. Below are the core technical architectures our team builds and customizes for client organizations.
             </p>
           </div>
@@ -47,30 +47,30 @@ export function OurWorkPage({breadcrumbs}: OurWorkPageProps) {
             {TECHNOLOGY_SOLUTIONS.map((solution) => (
               <div
                 key={solution.id}
-                className="flex flex-col justify-between rounded-xl border border-[#303030] bg-[#111111] p-6 sm:p-7 transition-all duration-200 hover:border-[#D41514]/55 hover:shadow-[0_14px_34px_-16px_rgba(212,21,20,0.24)]"
+                className="flex flex-col justify-between rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 sm:p-7 transition-all duration-200 hover:border-[#FF6A1F] hover:shadow-[0_14px_34px_-16px_rgba(1,50,48,0.18)]"
               >
                 <div>
-                  <p className="text-xl font-bold text-[#CDCBCA]">{solution.title}</p>
-                  <p className="mt-2.5 text-sm leading-[1.65] text-[#969696]">
+                  <p className="text-xl font-bold text-[#013230]">{solution.title}</p>
+                  <p className="mt-2.5 text-sm leading-[1.65] text-[#2D5452]">
                     {solution.summary}
                   </p>
                   <ul className="mt-5 space-y-2">
                     {solution.capabilities.map((cap) => (
-                      <li key={cap} className="flex items-start gap-2.5 text-sm text-[#CDCBCA]">
-                        <Check className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                      <li key={cap} className="flex items-start gap-2.5 text-sm text-[#013230]">
+                        <Check className="w-4 h-4 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
                         <span>{cap}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-[#303030] flex flex-wrap items-center justify-between gap-3">
+                <div className="mt-6 pt-4 border-t border-[#013230]/15 flex flex-wrap items-center justify-between gap-3">
                   <Link
                     href={solution.href}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#CDCBCA] hover:text-[#D41514] transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#013230] hover:text-[#C9480A] transition-colors"
                   >
                     <span>Explore {solution.title} Architecture</span>
-                    <ArrowRight className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+                    <ArrowRight className="w-4 h-4 text-[#C9480A]" aria-hidden="true" />
                   </Link>
                   <Button
                     href={ROUTES.GET_A_QUOTE}
@@ -81,7 +81,7 @@ export function OurWorkPage({breadcrumbs}: OurWorkPageProps) {
                     size="sm"
                   >
                     <span>Scope {solution.title}</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#D41514]" aria-hidden="true" />
+                    <ArrowRight className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
                   </Button>
                 </div>
               </div>

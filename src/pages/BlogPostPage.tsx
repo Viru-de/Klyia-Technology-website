@@ -39,23 +39,23 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
         backgroundAlt={article.heroImageAlt}
       />
 
-      <section className="bg-[#080808] py-14 sm:py-16 border-b border-[#303030]">
+      <section className="bg-[#FFFFFF] py-14 sm:py-16 border-b border-[#013230]/15">
         <Container className="space-y-12">
           {/* Article Metadata Strip */}
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[#303030] pb-5 text-xs sm:text-sm text-[#969696]">
-            <span className="font-semibold text-[#D41514]">{article.category}</span>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[#013230]/15 pb-5 text-xs sm:text-sm text-[#446B68]">
+            <span className="font-semibold text-[#C9480A]">{article.category}</span>
             <span className="inline-flex items-center gap-1.5">
-              <User className="w-4 h-4 text-[#CDCBCA]" aria-hidden="true" />
+              <User className="w-4 h-4 text-[#013230]" aria-hidden="true" />
               <span>
                 {article.authorName} ({article.authorRole})
               </span>
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Calendar className="w-4 h-4 text-[#CDCBCA]" aria-hidden="true" />
+              <Calendar className="w-4 h-4 text-[#013230]" aria-hidden="true" />
               <time dateTime={article.updatedAt}>Updated {article.updatedAt}</time>
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Clock className="w-4 h-4 text-[#CDCBCA]" aria-hidden="true" />
+              <Clock className="w-4 h-4 text-[#013230]" aria-hidden="true" />
               <span>{article.readTime}</span>
             </span>
           </div>
@@ -64,21 +64,21 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
             <article className="lg:col-span-8 space-y-10">
               {article.sections.map((section) => (
                 <section key={section.heading} className="space-y-4">
-                  <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+                  <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#013230]">
                     {section.heading}
                   </h2>
 
                   {section.paragraphs.map((p) => (
-                    <p key={p} className="text-base leading-[1.75] text-[#CDCBCA]">
+                    <p key={p} className="text-base leading-[1.75] text-[#2D5452]">
                       {p}
                     </p>
                   ))}
 
                   {section.bullets && section.bullets.length > 0 ? (
-                    <ul className="space-y-3 rounded-xl border border-[#303030] bg-[#111111] p-5 text-sm sm:text-base text-[#CDCBCA]">
+                    <ul className="space-y-3 rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-5 text-sm sm:text-base text-[#2D5452]">
                       {section.bullets.map((b) => (
                         <li key={b} className="flex items-start gap-2.5">
-                          <CheckCircle2 className="w-4 h-4 text-[#D41514] shrink-0 mt-1" aria-hidden="true" />
+                          <CheckCircle2 className="w-4 h-4 text-[#C9480A] shrink-0 mt-1" aria-hidden="true" />
                           <span>{b}</span>
                         </li>
                       ))}
@@ -86,14 +86,14 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
                   ) : null}
 
                   {section.table ? (
-                    <div className="overflow-x-auto rounded-xl border border-[#303030] bg-[#111111]">
+                    <div className="overflow-x-auto rounded-xl border border-[#013230]/15 bg-[#FFFFFF]">
                       <table className="w-full text-left text-sm border-collapse">
                         <thead>
-                          <tr className="border-b border-[#303030] bg-[#141414]">
+                          <tr className="border-b border-[#134E4B] bg-[#013230]">
                             {section.table.headers.map((header) => (
                               <th
                                 key={header}
-                                className="px-4 py-3 font-semibold text-white whitespace-nowrap"
+                                className="px-4 py-3 font-semibold text-[#FFFFFF] whitespace-nowrap"
                               >
                                 {header}
                               </th>
@@ -102,12 +102,12 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
                         </thead>
                         <tbody>
                           {section.table.rows.map((row) => (
-                            <tr key={row.join('|')} className="border-b border-[#303030] last:border-b-0">
+                            <tr key={row.join('|')} className="border-b border-[#013230]/15 last:border-b-0 even:bg-[#013230]/[0.03]">
                               {row.map((cell, idx) => (
                                 <td
                                   key={`${idx}-${cell}`}
                                   className={`px-4 py-3 align-top leading-relaxed ${
-                                    idx === 0 ? 'font-semibold text-white' : 'text-[#CDCBCA]'
+                                    idx === 0 ? 'font-semibold text-[#013230]' : 'text-[#2D5452]'
                                   }`}
                                 >
                                   {cell}
@@ -123,12 +123,12 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
               ))}
 
               {article.practicalChecklist && article.practicalChecklist.length > 0 ? (
-                <div className="rounded-xl border border-[#D41514]/45 bg-[#141414] p-6 space-y-3">
-                  <h2 className="text-lg font-bold text-white">Actionable Checklist</h2>
-                  <ul className="space-y-2.5 text-sm text-[#CDCBCA]">
+                <div className="rounded-xl border border-[#FF6A1F]/50 bg-[#FFFFFF] p-6 space-y-3">
+                  <h2 className="text-lg font-bold text-[#013230]">Actionable Checklist</h2>
+                  <ul className="space-y-2.5 text-sm text-[#2D5452]">
                     {article.practicalChecklist.map((step) => (
                       <li key={step} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                        <CheckCircle2 className="w-4 h-4 text-[#C9480A] shrink-0 mt-0.5" aria-hidden="true" />
                         <span>{step}</span>
                       </li>
                     ))}
@@ -138,9 +138,9 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
             </article>
 
             <aside className="lg:col-span-4 space-y-6">
-              <div className="rounded-xl border border-[#303030] bg-[#141414] p-6 space-y-4">
-                <h2 className="text-lg font-bold text-white">Need Practical Implementation?</h2>
-                <p className="text-sm leading-relaxed text-[#969696]">
+              <div className="rounded-xl border border-[#134E4B] bg-[#013230] p-6 space-y-4">
+                <h2 className="text-lg font-bold text-[#FFFFFF]">Need Practical Implementation?</h2>
+                <p className="text-sm leading-relaxed text-[#FFFFFF]/80">
                   Speak directly with Klyia Technology in Risali, Bhilai (+91 8296887643) to plan custom software, ERP, website architecture, or SEO/GEO/AEO execution.
                 </p>
                 <Button href={ROUTES.GET_A_QUOTE} variant="primary" size="md" className="w-full">
@@ -150,17 +150,17 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
               </div>
 
               {relatedServices.length > 0 ? (
-                <div className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-3">
-                  <h2 className="text-base font-bold text-white">Related Services</h2>
+                <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-3">
+                  <h2 className="text-base font-bold text-[#013230]">Related Services</h2>
                   <ul className="space-y-2">
                     {relatedServices.map((srv) => (
                       <li key={srv.slug}>
                         <Link
                           href={srv.canonicalPath}
-                          className="flex items-center justify-between text-sm text-[#CDCBCA] hover:text-[#D41514] transition-colors py-1"
+                          className="flex items-center justify-between text-sm text-[#2D5452] hover:text-[#C9480A] transition-colors py-1"
                         >
                           <span>{srv.name}</span>
-                          <ArrowRight className="w-3.5 h-3.5 text-[#D41514]" aria-hidden="true" />
+                          <ArrowRight className="w-3.5 h-3.5 text-[#C9480A]" aria-hidden="true" />
                         </Link>
                       </li>
                     ))}
@@ -169,8 +169,8 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
               ) : null}
 
               {relatedArticles.length > 0 ? (
-                <div className="rounded-xl border border-[#303030] bg-[#111111] p-6 space-y-3">
-                  <h2 className="text-base font-bold text-white">Keep Reading</h2>
+                <div className="rounded-xl border border-[#013230]/15 bg-[#FFFFFF] p-6 space-y-3">
+                  <h2 className="text-base font-bold text-[#013230]">Keep Reading</h2>
                   <ul className="space-y-3">
                     {relatedArticles.map((rel) => (
                       <li key={rel.slug}>
@@ -178,8 +178,8 @@ export function BlogPostPage({article, breadcrumbs}: BlogPostPageProps) {
                           href={rel.canonicalPath}
                           className="block space-y-1 group"
                         >
-                          <span className="text-[11px] font-semibold text-[#D41514]">{rel.category}</span>
-                          <p className="text-sm font-semibold text-[#CDCBCA] group-hover:text-white transition-colors">
+                          <span className="text-[11px] font-semibold text-[#C9480A]">{rel.category}</span>
+                          <p className="text-sm font-semibold text-[#013230] group-hover:text-[#C9480A] transition-colors">
                             {rel.title}
                           </p>
                         </Link>

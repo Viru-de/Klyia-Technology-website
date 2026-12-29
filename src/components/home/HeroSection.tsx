@@ -123,7 +123,7 @@ export function HeroSection() {
   return (
     <section
       aria-label="Klyia Technology — Custom ERP, Software Development and Business Automation"
-      className="relative w-full overflow-hidden bg-[#080808] border-b border-[#303030]"
+      className="relative w-full overflow-hidden bg-[#013230] border-b border-[#134E4B]"
     >
       {/* Full-Width Edge-to-Edge Background Image */}
       <img
@@ -138,57 +138,57 @@ export function HeroSection() {
         className="absolute inset-0 h-full w-full object-cover object-center select-none pointer-events-none"
       />
 
-      {/* Dark Scrim Overlays for High Text & Form Contrast Across Desktop, Tablet & Mobile */}
+      {/* Deep Teal Scrim Overlays for High Text & Form Contrast Across Desktop, Tablet & Mobile */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[#080808]/42 sm:bg-[#080808]/38"
+        className="pointer-events-none absolute inset-0 bg-[#013230]/55 sm:bg-[#013230]/48"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#080808]/90 via-[#080808]/62 to-[#080808]/42"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#013230]/94 via-[#013230]/76 to-[#013230]/50"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#080808] via-transparent to-[#080808]/40"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#013230] via-transparent to-[#012523]/48"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_76%_42%,rgba(212,21,20,0.16),transparent_52%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_76%_42%,rgba(255,106,31,0.20),transparent_52%)]"
       />
 
       <Container className="relative z-10 py-14 sm:py-18 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
           {/* Left Column: Brand Value Proposition, Highlights & Primary CTAs */}
           <div className="lg:col-span-7 space-y-6">
-            <p className="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold tracking-wide text-[#CDCBCA]">
-              <span className="h-px w-7 bg-[#D41514] shrink-0" aria-hidden="true" />
+            <p className="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold tracking-wide text-[#FFFFFF]">
+              <span className="h-px w-7 bg-[#FF6A1F] shrink-0" aria-hidden="true" />
               <span>Klyia Technology · Bhilai · Custom ERP, Software &amp; AI Automation</span>
             </p>
 
-            <h1 className="font-[family-name:var(--font-display)] text-[32px] sm:text-[44px] lg:text-[52px] font-extrabold leading-[1.1] tracking-[-0.025em] text-white [text-wrap:balance]">
+            <h1 className="font-[family-name:var(--font-display)] text-[32px] sm:text-[44px] lg:text-[52px] font-extrabold leading-[1.1] tracking-[-0.025em] text-[#FFFFFF] [text-wrap:balance]">
               Custom Software &amp; ERP Solutions Engineered Around Your Business
             </h1>
 
-            <p className="text-base sm:text-[18px] font-medium leading-[1.6] text-[#CDCBCA] max-w-2xl">
+            <p className="text-base sm:text-[18px] font-medium leading-[1.6] text-[#FFFFFF]/90 max-w-2xl">
               We build custom ERP software, Solar EPC platforms, business automation systems, and high-converting websites tailored to how Indian enterprises operate — without forcing your team into rigid templates.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1 max-w-2xl">
-              <div className="rounded-xl border border-[#303030]/90 bg-[#111111]/85 backdrop-blur-sm px-3.5 py-2.5">
-                <p className="text-xs font-bold text-white">Custom ERP &amp; Solar EPC</p>
-                <p className="text-[11px] text-[#969696] mt-0.5">
+              <div className="rounded-xl border border-[#1D5E5A] bg-[#012523]/88 backdrop-blur-sm px-3.5 py-2.5">
+                <p className="text-xs font-bold text-[#FFFFFF]">Custom ERP &amp; Solar EPC</p>
+                <p className="text-[11px] text-[#FFFFFF]/80 mt-0.5">
                   Manufacturing, steel, mandi &amp; GST billing
                 </p>
               </div>
-              <div className="rounded-xl border border-[#303030]/90 bg-[#111111]/85 backdrop-blur-sm px-3.5 py-2.5">
-                <p className="text-xs font-bold text-white">AI &amp; WhatsApp Automation</p>
-                <p className="text-[11px] text-[#969696] mt-0.5">
+              <div className="rounded-xl border border-[#1D5E5A] bg-[#012523]/88 backdrop-blur-sm px-3.5 py-2.5">
+                <p className="text-xs font-bold text-[#FFFFFF]">AI &amp; WhatsApp Automation</p>
+                <p className="text-[11px] text-[#FFFFFF]/80 mt-0.5">
                   Workflow routing &amp; automated dispatch alerts
                 </p>
               </div>
-              <div className="rounded-xl border border-[#303030]/90 bg-[#111111]/85 backdrop-blur-sm px-3.5 py-2.5">
-                <p className="text-xs font-bold text-white">Web, SEO &amp; GEO Growth</p>
-                <p className="text-[11px] text-[#969696] mt-0.5">
+              <div className="rounded-xl border border-[#1D5E5A] bg-[#012523]/88 backdrop-blur-sm px-3.5 py-2.5">
+                <p className="text-xs font-bold text-[#FFFFFF]">Web, SEO &amp; GEO Growth</p>
+                <p className="text-[11px] text-[#FFFFFF]/80 mt-0.5">
                   Server-rendered speed &amp; AI search clarity
                 </p>
               </div>
@@ -206,7 +206,7 @@ export function HeroSection() {
                     service: 'Custom Software Development',
                   })
                 }
-                variant="outline"
+                variant="outline-white"
                 size="lg"
               >
                 Request a Quote
@@ -216,20 +216,20 @@ export function HeroSection() {
 
           {/* Right Column: Clean 2-Field Callback Lead Form Card + Call Us Now */}
           <div className="lg:col-span-5 w-full">
-            <div className="relative rounded-2xl border border-[#303030] bg-[#111111]/95 backdrop-blur-md p-6 sm:p-7 shadow-[0_24px_64px_-18px_rgba(0,0,0,0.92),0_0_45px_-22px_rgba(212,21,20,0.28)]">
+            <div className="relative rounded-2xl border border-[#1D5E5A] bg-[#012523]/95 backdrop-blur-md p-6 sm:p-7 shadow-[0_24px_64px_-18px_rgba(1,29,27,0.85),0_0_45px_-22px_rgba(255,106,31,0.3)]">
               <div
                 aria-hidden="true"
-                className="absolute inset-x-6 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#D41514] to-transparent"
+                className="absolute inset-x-6 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#FF6A1F] to-transparent"
               />
 
               <div className="space-y-1.5 mb-5">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#D41514]">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#FF6A1F]">
                   Quick Consultation
                 </p>
-                <h2 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-white">
+                <h2 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold text-[#FFFFFF]">
                   Request a Call Back
                 </h2>
-                <p className="text-xs sm:text-[13px] leading-relaxed text-[#969696]">
+                <p className="text-xs sm:text-[13px] leading-relaxed text-[#FFFFFF]/80">
                   Leave your name and phone number. Our team will reach out directly to discuss your requirements.
                 </p>
               </div>
@@ -237,9 +237,9 @@ export function HeroSection() {
               {validationError ? (
                 <div
                   role="alert"
-                  className="mb-4 flex items-start gap-2 rounded-lg border border-[#D41514]/60 bg-[#D41514]/15 px-3 py-2.5 text-xs font-medium text-white"
+                  className="mb-4 flex items-start gap-2 rounded-lg border border-[#FF6A1F]/60 bg-[#FF6A1F]/15 px-3 py-2.5 text-xs font-medium text-[#FFFFFF]"
                 >
-                  <AlertCircle className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                  <AlertCircle className="w-4 h-4 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>{validationError}</span>
                 </div>
               ) : null}
@@ -249,22 +249,22 @@ export function HeroSection() {
                   role={submitState.kind === 'error' ? 'alert' : 'status'}
                   className={`mb-4 rounded-xl border px-3.5 py-3 text-xs leading-relaxed ${
                     submitState.kind === 'success'
-                      ? 'border-[#25D366]/50 bg-[#25D366]/10 text-white'
-                      : 'border-[#D41514]/60 bg-[#D41514]/15 text-white'
+                      ? 'border-[#25D366]/55 bg-[#25D366]/12 text-[#FFFFFF]'
+                      : 'border-[#FF6A1F]/60 bg-[#FF6A1F]/15 text-[#FFFFFF]'
                   }`}
                 >
                   <div className="flex items-start gap-2.5">
                     {submitState.kind === 'success' ? (
                       <CheckCircle2 className="w-4 h-4 text-[#25D366] shrink-0 mt-0.5" aria-hidden="true" />
                     ) : (
-                      <AlertCircle className="w-4 h-4 text-[#D41514] shrink-0 mt-0.5" aria-hidden="true" />
+                      <AlertCircle className="w-4 h-4 text-[#FF6A1F] shrink-0 mt-0.5" aria-hidden="true" />
                     )}
                     <div className="space-y-1">
-                      <p className="font-semibold text-white">{submitState.message}</p>
+                      <p className="font-semibold text-[#FFFFFF]">{submitState.message}</p>
                       {submitState.referenceId ? (
-                        <p className="text-[11px] text-[#CDCBCA]">
+                        <p className="text-[11px] text-[#FFFFFF]/80">
                           Reference ID:{' '}
-                          <span className="font-[family-name:var(--font-mono)] text-white">
+                          <span className="font-[family-name:var(--font-mono)] text-[#FFFFFF]">
                             {submitState.referenceId}
                           </span>
                         </p>
@@ -291,7 +291,7 @@ export function HeroSection() {
                 <div>
                   <label
                     htmlFor="hero-callback-name"
-                    className="block text-xs font-semibold text-[#CDCBCA] mb-1.5"
+                    className="block text-xs font-semibold text-[#FFFFFF] mb-1.5"
                   >
                     Full Name *
                   </label>
@@ -307,14 +307,14 @@ export function HeroSection() {
                       if (validationError) setValidationError(null);
                     }}
                     placeholder="Enter your full name"
-                    className="w-full h-11 rounded-lg border border-[#303030] bg-[#080808] px-3.5 text-sm text-white placeholder:text-[#969696]/75 focus:border-[#D41514] focus:outline-none transition-colors"
+                    className="w-full h-11 rounded-lg border border-[#1D5E5A] bg-[#013230] px-3.5 text-sm text-[#FFFFFF] placeholder:text-[#FFFFFF]/80/65 focus:border-[#FF6A1F] focus:outline-none transition-colors"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="hero-callback-phone"
-                    className="block text-xs font-semibold text-[#CDCBCA] mb-1.5"
+                    className="block text-xs font-semibold text-[#FFFFFF] mb-1.5"
                   >
                     Phone Number *
                   </label>
@@ -331,33 +331,33 @@ export function HeroSection() {
                       if (validationError) setValidationError(null);
                     }}
                     placeholder="Enter your mobile number"
-                    className="w-full h-11 rounded-lg border border-[#303030] bg-[#080808] px-3.5 text-sm text-white placeholder:text-[#969696]/75 focus:border-[#D41514] focus:outline-none transition-colors"
+                    className="w-full h-11 rounded-lg border border-[#1D5E5A] bg-[#013230] px-3.5 text-sm text-[#FFFFFF] placeholder:text-[#FFFFFF]/80/65 focus:border-[#FF6A1F] focus:outline-none transition-colors"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="flex w-full h-11 items-center justify-center gap-2 rounded-lg bg-[#D41514] px-5 text-sm font-semibold text-white hover:bg-[#E31E1D] active:bg-[#B8100F] disabled:opacity-60 transition-colors cursor-pointer"
+                  className="flex w-full h-11 items-center justify-center gap-2 rounded-lg bg-[#FF6A1F] px-5 text-sm font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white active:bg-[#C9480A] disabled:opacity-60 transition-colors cursor-pointer"
                 >
                   <span>{submitting ? 'Sending Request...' : 'Request a Call Back'}</span>
                   <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                 </button>
               </form>
 
-              <div className="mt-4 pt-4 border-t border-[#303030] space-y-2.5">
+              <div className="mt-4 pt-4 border-t border-[#134E4B] space-y-2.5">
                 <a
                   href={BRAND.phoneHref}
-                  className="flex w-full h-11 items-center justify-center gap-2.5 rounded-lg border border-[#303030] bg-[#1B1B1B] px-4 text-sm font-semibold text-white hover:border-[#D41514] hover:bg-[#D41514] transition-colors"
+                  className="group flex w-full h-11 items-center justify-center gap-2.5 rounded-lg border border-[#1D5E5A] bg-[#013230] px-4 text-sm font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:bg-[#024542] transition-colors"
                 >
-                  <Phone className="w-4 h-4 text-[#D41514] group-hover:text-white shrink-0" aria-hidden="true" />
+                  <Phone className="w-4 h-4 text-[#FF6A1F] shrink-0" aria-hidden="true" />
                   <span>Call Us Now</span>
-                  <span className="text-xs font-normal text-[#CDCBCA] font-[family-name:var(--font-mono)]">
+                  <span className="text-xs font-normal text-[#FFFFFF]/80 font-[family-name:var(--font-mono)]">
                     {BRAND.phoneDisplay}
                   </span>
                 </a>
-                <p className="flex items-center justify-center gap-1.5 text-[11px] text-[#969696]">
-                  <ShieldCheck className="w-3.5 h-3.5 text-[#D41514] shrink-0" aria-hidden="true" />
+                <p className="flex items-center justify-center gap-1.5 text-[11px] text-[#FFFFFF]/80">
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#FF6A1F] shrink-0" aria-hidden="true" />
                   <span>Direct response from our Bhilai engineering desk · No spam</span>
                 </p>
               </div>

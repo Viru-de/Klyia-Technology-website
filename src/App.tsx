@@ -159,10 +159,10 @@ function AppShell() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#080808] text-[#CDCBCA]">
+    <div className="flex min-h-screen flex-col bg-[#FFFFFF] text-[#013230]">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-[#D41514] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-[#FF6A1F] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-[#013230]"
       >
         Skip to main content
       </a>

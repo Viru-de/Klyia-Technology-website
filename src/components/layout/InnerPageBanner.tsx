@@ -44,11 +44,11 @@ export function InnerPageBanner({
   const resolvedWebp = backgroundWebpImage ?? toWebpAssetPath(backgroundImage);
 
   return (
-    <section className="relative flex min-h-[240px] sm:min-h-[290px] lg:min-h-[340px] w-full items-center overflow-hidden bg-[#080808] text-[#CDCBCA] border-b border-[#303030]">
-      {/* Architectural Resilience Backdrop (prevents layout shift & acts as fallback if image fails) */}
+    <section className="relative flex min-h-[240px] sm:min-h-[290px] lg:min-h-[340px] w-full items-center overflow-hidden bg-[#013230] text-[#FFFFFF] border-b border-[#134E4B]">
+      {/* Deep Teal Resilience Backdrop */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,rgba(212,21,20,0.16),rgba(20,20,20,0.92)_48%,#080808_100%)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,rgba(255,106,31,0.18),rgba(1,50,48,0.92)_48%,#012523_100%)]"
       />
 
       {/* Full-Width 16:9 Domain-Specific Background Banner Image */}
@@ -65,23 +65,23 @@ export function InnerPageBanner({
             decoding="async"
             referrerPolicy="no-referrer"
             onError={() => setImageError(true)}
-            className="absolute inset-0 h-full w-full object-cover object-center opacity-55"
+            className="absolute inset-0 h-full w-full object-cover object-center opacity-35 mix-blend-luminosity"
           />
         </picture>
       ) : null}
 
-      {/* Obsidian Readability Scrim (Left-Weighted for ≥4.5:1 Contrast) + Crimson Edge Highlight */}
+      {/* Deep Teal Readability Scrim + Orange Edge Highlight */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-r from-[#080808]/95 via-[#080808]/80 to-[#080808]/35"
+        className="absolute inset-0 bg-gradient-to-r from-[#013230]/96 via-[#013230]/84 to-[#013230]/45"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-[#080808]/55 via-transparent to-[#080808]/85"
+        className="absolute inset-0 bg-gradient-to-b from-[#012523]/55 via-transparent to-[#013230]/85"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(212,21,20,0.18),transparent_52%)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(255,106,31,0.22),transparent_52%)]"
       />
 
       <Container className="relative z-10 w-full py-10 sm:py-12 lg:py-14">
@@ -93,22 +93,22 @@ export function InnerPageBanner({
         >
           {/* Breadcrumbs */}
           <nav aria-label="Breadcrumb" className="mb-3 sm:mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-[#969696]">
+            <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-[#FFFFFF]/80">
               {breadcrumbs.map((crumb, index) => {
                 const isLast = index === breadcrumbs.length - 1;
                 return (
                   <li key={`${crumb.path}-${crumb.name}`} className="inline-flex items-center gap-1.5">
                     {index > 0 ? (
-                      <ChevronRight className="w-3.5 h-3.5 text-[#D41514] shrink-0" aria-hidden="true" />
+                      <ChevronRight className="w-3.5 h-3.5 text-[#FF6A1F] shrink-0" aria-hidden="true" />
                     ) : null}
                     {isLast ? (
-                      <span aria-current="page" className="font-semibold text-white">
+                      <span aria-current="page" className="font-semibold text-[#FFFFFF]">
                         {crumb.name}
                       </span>
                     ) : (
                       <Link
                         href={crumb.path}
-                        className="text-[#CDCBCA] hover:text-white transition-colors"
+                        className="text-[#FFFFFF]/80 hover:text-[#FF6A1F] transition-colors"
                       >
                         {crumb.name}
                       </Link>
@@ -120,13 +120,13 @@ export function InnerPageBanner({
           </nav>
 
           <h1
-            className={`font-[family-name:var(--font-display)] text-[26px] sm:text-4xl lg:text-[42px] font-bold leading-[1.15] tracking-[-0.02em] [text-wrap:balance] ${headingClassName}`}
+            className={`font-[family-name:var(--font-display)] text-[26px] sm:text-4xl lg:text-[42px] font-bold leading-[1.15] tracking-[-0.02em] [text-wrap:balance] ${headingClassName === 'text-white' ? 'text-[#FFFFFF]' : headingClassName}`}
           >
             {title}
           </h1>
 
           {subtitle ? (
-            <p className="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#CDCBCA] max-w-2xl">
+            <p className="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#FFFFFF]/90 max-w-2xl">
               {subtitle}
             </p>
           ) : null}
@@ -142,10 +142,10 @@ export function InnerPageBanner({
         </motion.div>
       </Container>
 
-      {/* Fine crimson bottom architectural accent border */}
+      {/* Orange bottom architectural accent border */}
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-[#D41514]/80 via-[#303030] to-transparent"
+        className="absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-[#FF6A1F] via-[#FF6A1F]/40 to-transparent"
       />
     </section>
   );

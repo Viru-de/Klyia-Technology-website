@@ -112,28 +112,28 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
     >
       {/* Backdrop — covers page content and z-40 floating support dock cleanly */}
       <div
-        className={`absolute inset-0 bg-black/75 backdrop-blur-xs transition-opacity duration-200 ${
+        className={`absolute inset-0 bg-[#012523]/75 backdrop-blur-xs transition-opacity duration-200 ${
           animateIn ? 'opacity-100' : 'opacity-0'
         }`}
         onClick={onClose}
         aria-hidden="true"
       />
 
-      {/* Obsidian Slide-Over Drawer */}
+      {/* Deep Teal Slide-Over Drawer */}
       <div
-        className={`relative ml-auto flex h-full w-[88vw] max-w-sm flex-col bg-[#080808] border-l border-[#303030] shadow-2xl overflow-y-auto overscroll-contain transition-transform duration-200 ease-out ${
+        className={`relative ml-auto flex h-full w-[88vw] max-w-sm flex-col bg-[#013230] border-l border-[#134E4B] shadow-2xl overflow-y-auto overscroll-contain transition-transform duration-200 ease-out ${
           animateIn ? 'translate-x-0' : 'translate-x-full'
         }`}
       >
-        <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#303030] bg-[#111111]">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#969696]">
+        <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#134E4B] bg-[#012523]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#FFFFFF]/80">
             Navigation Menu
           </span>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close navigation menu"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#303030] bg-[#080808] text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#1D5E5A] bg-[#013230] text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-[#FF6A1F] transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" aria-hidden="true" />
           </button>
@@ -146,35 +146,35 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
             if (item.hasMegaMenu === 'erp') {
               const isErpActive = currentPath === normalizePathname(item.href) || currentPath.startsWith('/erp/');
               return (
-                <div key={item.label} className="border-b border-[#303030] pb-1">
+                <div key={item.label} className="border-b border-[#134E4B] pb-1">
                   <button
                     type="button"
                     aria-expanded={erpExpanded}
                     onClick={() => setErpExpanded((prev) => !prev)}
                     className={`flex w-full min-h-[44px] items-center justify-between px-2 py-2.5 rounded-md text-left text-[15px] font-semibold transition-colors cursor-pointer ${
                       isErpActive
-                        ? 'bg-[#1B1B1B] text-white'
-                        : 'text-[#CDCBCA] hover:bg-[#141414] hover:text-white'
+                        ? 'bg-[#034C48] text-[#FF6A1F]'
+                        : 'text-[#FFFFFF] hover:bg-[#024542] hover:text-[#FF6A1F]'
                     }`}
                   >
                     <span>ERP &amp; Software</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform duration-150 ${
-                        erpExpanded ? 'rotate-180 text-[#D41514]' : 'text-[#969696]'
+                        erpExpanded ? 'rotate-180 text-[#FF6A1F]' : 'text-[#FFFFFF]/80'
                       }`}
                       aria-hidden="true"
                     />
                   </button>
                   {erpExpanded ? (
-                    <div className="mt-1 mb-3 rounded-xl border border-[#303030] bg-[#111111] p-3 space-y-3">
+                    <div className="mt-1 mb-3 rounded-xl border border-[#134E4B] bg-[#012523] p-3 space-y-3">
                       <Link
                         href={ERP_MEGA_MENU_CTA.href}
                         onNavigate={onClose}
                         aria-current={currentPath === normalizePathname(ERP_MEGA_MENU_CTA.href) ? 'page' : undefined}
                         className={`block rounded-md px-2.5 py-2 text-sm font-semibold transition-colors ${
                           currentPath === normalizePathname(ERP_MEGA_MENU_CTA.href)
-                            ? 'bg-[#2A1010] border-l-2 border-[#D41514] text-white'
-                            : 'bg-[#141414] text-[#D41514] hover:bg-[#1B1B1B] hover:text-white'
+                            ? 'bg-[#034C48] border-l-2 border-[#FF6A1F] text-[#FFFFFF]'
+                            : 'bg-[#013230] text-[#FF6A1F] hover:bg-[#024542] hover:text-[#FFFFFF]'
                         }`}
                       >
                         {ERP_MEGA_MENU_CTA.label}
@@ -182,12 +182,12 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
                       {ERP_MEGA_MENU_GROUPS.map((group) => (
                         <div
                           key={group.heading}
-                          className="rounded-lg border border-[#303030] bg-[#141414] p-2.5 space-y-1.5"
+                          className="rounded-lg border border-[#134E4B] bg-[#013230] p-2.5 space-y-1.5"
                         >
-                          <p className="px-1.5 pb-1 border-b border-[#303030] text-xs font-bold uppercase tracking-wider text-[#CDCBCA]">
+                          <p className="px-1.5 pb-1 border-b border-[#134E4B] text-xs font-bold uppercase tracking-wider text-[#FFFFFF]">
                             {group.heading}
                           </p>
-                          <ul className="space-y-1 bg-[#141414]">
+                          <ul className="space-y-1 bg-[#013230]">
                             {group.items.map((subItem) => {
                               const isSubActive = currentPath === normalizePathname(subItem.href);
                               return (
@@ -198,8 +198,8 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
                                     aria-current={isSubActive ? 'page' : undefined}
                                     className={`block rounded-md px-2.5 py-2 text-sm transition-colors ${
                                       isSubActive
-                                        ? 'bg-[#2A1010] border-l-2 border-[#D41514] text-white font-semibold'
-                                        : 'bg-[#141414] text-[#CDCBCA] hover:bg-[#222222] hover:text-white'
+                                        ? 'bg-[#034C48] border-l-2 border-[#FF6A1F] text-[#FFFFFF] font-semibold'
+                                        : 'bg-[#013230] text-[#FFFFFF]/80 hover:bg-[#024542] hover:text-[#FFFFFF]'
                                     }`}
                                   >
                                     {subItem.label}
@@ -220,35 +220,35 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
               const isServicesActive =
                 currentPath === normalizePathname(item.href) || currentPath.startsWith('/services/');
               return (
-                <div key={item.label} className="border-b border-[#303030] pb-1">
+                <div key={item.label} className="border-b border-[#134E4B] pb-1">
                   <button
                     type="button"
                     aria-expanded={servicesExpanded}
                     onClick={() => setServicesExpanded((prev) => !prev)}
                     className={`flex w-full min-h-[44px] items-center justify-between px-2 py-2.5 rounded-md text-left text-[15px] font-semibold transition-colors cursor-pointer ${
                       isServicesActive
-                        ? 'bg-[#1B1B1B] text-white'
-                        : 'text-[#CDCBCA] hover:bg-[#141414] hover:text-white'
+                        ? 'bg-[#034C48] text-[#FF6A1F]'
+                        : 'text-[#FFFFFF] hover:bg-[#024542] hover:text-[#FF6A1F]'
                     }`}
                   >
                     <span>Services</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform duration-150 ${
-                        servicesExpanded ? 'rotate-180 text-[#D41514]' : 'text-[#969696]'
+                        servicesExpanded ? 'rotate-180 text-[#FF6A1F]' : 'text-[#FFFFFF]/80'
                       }`}
                       aria-hidden="true"
                     />
                   </button>
                   {servicesExpanded ? (
-                    <div className="mt-1 mb-3 rounded-xl border border-[#303030] bg-[#111111] p-3 space-y-3">
+                    <div className="mt-1 mb-3 rounded-xl border border-[#134E4B] bg-[#012523] p-3 space-y-3">
                       <Link
                         href={ROUTES.SERVICES}
                         onNavigate={onClose}
                         aria-current={currentPath === normalizePathname(ROUTES.SERVICES) ? 'page' : undefined}
                         className={`block rounded-md px-2.5 py-2 text-sm font-semibold transition-colors ${
                           currentPath === normalizePathname(ROUTES.SERVICES)
-                            ? 'bg-[#2A1010] border-l-2 border-[#D41514] text-white'
-                            : 'bg-[#141414] text-[#D41514] hover:bg-[#1B1B1B] hover:text-white'
+                            ? 'bg-[#034C48] border-l-2 border-[#FF6A1F] text-[#FFFFFF]'
+                            : 'bg-[#013230] text-[#FF6A1F] hover:bg-[#024542] hover:text-[#FFFFFF]'
                         }`}
                       >
                         All Services Overview
@@ -256,12 +256,12 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
                       {SERVICES_MEGA_MENU.map((group) => (
                         <div
                           key={group.heading}
-                          className="rounded-lg border border-[#303030] bg-[#141414] p-2.5 space-y-1.5"
+                          className="rounded-lg border border-[#134E4B] bg-[#013230] p-2.5 space-y-1.5"
                         >
-                          <p className="px-1.5 pb-1 border-b border-[#303030] text-xs font-bold uppercase tracking-wider text-[#CDCBCA]">
+                          <p className="px-1.5 pb-1 border-b border-[#134E4B] text-xs font-bold uppercase tracking-wider text-[#FFFFFF]">
                             {group.heading}
                           </p>
-                          <ul className="space-y-1 bg-[#141414]">
+                          <ul className="space-y-1 bg-[#013230]">
                             {group.items.map((subItem) => {
                               const isSubActive = currentPath === normalizePathname(subItem.href);
                               return (
@@ -272,8 +272,8 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
                                     aria-current={isSubActive ? 'page' : undefined}
                                     className={`block rounded-md px-2.5 py-2 text-sm transition-colors ${
                                       isSubActive
-                                        ? 'bg-[#2A1010] border-l-2 border-[#D41514] text-white font-semibold'
-                                        : 'bg-[#141414] text-[#CDCBCA] hover:bg-[#222222] hover:text-white'
+                                        ? 'bg-[#034C48] border-l-2 border-[#FF6A1F] text-[#FFFFFF] font-semibold'
+                                        : 'bg-[#013230] text-[#FFFFFF]/80 hover:bg-[#024542] hover:text-[#FFFFFF]'
                                     }`}
                                   >
                                     {subItem.label}
@@ -294,35 +294,35 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
               const isIndustriesActive =
                 currentPath === normalizePathname(item.href) || currentPath.startsWith('/industries/');
               return (
-                <div key={item.label} className="border-b border-[#303030] pb-1">
+                <div key={item.label} className="border-b border-[#134E4B] pb-1">
                   <button
                     type="button"
                     aria-expanded={industriesExpanded}
                     onClick={() => setIndustriesExpanded((prev) => !prev)}
                     className={`flex w-full min-h-[44px] items-center justify-between px-2 py-2.5 rounded-md text-left text-[15px] font-semibold transition-colors cursor-pointer ${
                       isIndustriesActive
-                        ? 'bg-[#1B1B1B] text-white'
-                        : 'text-[#CDCBCA] hover:bg-[#141414] hover:text-white'
+                        ? 'bg-[#034C48] text-[#FF6A1F]'
+                        : 'text-[#FFFFFF] hover:bg-[#024542] hover:text-[#FF6A1F]'
                     }`}
                   >
                     <span>Industries</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform duration-150 ${
-                        industriesExpanded ? 'rotate-180 text-[#D41514]' : 'text-[#969696]'
+                        industriesExpanded ? 'rotate-180 text-[#FF6A1F]' : 'text-[#FFFFFF]/80'
                       }`}
                       aria-hidden="true"
                     />
                   </button>
                   {industriesExpanded ? (
-                    <div className="mt-1 mb-3 rounded-xl border border-[#303030] bg-[#111111] p-3 space-y-1.5">
+                    <div className="mt-1 mb-3 rounded-xl border border-[#134E4B] bg-[#012523] p-3 space-y-1.5">
                       <Link
                         href={ROUTES.INDUSTRIES}
                         onNavigate={onClose}
                         aria-current={currentPath === normalizePathname(ROUTES.INDUSTRIES) ? 'page' : undefined}
                         className={`block rounded-md px-2.5 py-2 text-sm font-semibold transition-colors ${
                           currentPath === normalizePathname(ROUTES.INDUSTRIES)
-                            ? 'bg-[#2A1010] border-l-2 border-[#D41514] text-white'
-                            : 'bg-[#141414] text-[#D41514] hover:bg-[#1B1B1B] hover:text-white'
+                            ? 'bg-[#034C48] border-l-2 border-[#FF6A1F] text-[#FFFFFF]'
+                            : 'bg-[#013230] text-[#FF6A1F] hover:bg-[#024542] hover:text-[#FFFFFF]'
                         }`}
                       >
                         All Industries Overview
@@ -337,8 +337,8 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
                             aria-current={isSubActive ? 'page' : undefined}
                             className={`block rounded-md px-2.5 py-2 text-sm transition-colors ${
                               isSubActive
-                                ? 'bg-[#2A1010] border-l-2 border-[#D41514] text-white font-semibold'
-                                : 'bg-[#141414] text-[#CDCBCA] hover:bg-[#222222] hover:text-white'
+                                ? 'bg-[#034C48] border-l-2 border-[#FF6A1F] text-[#FFFFFF] font-semibold'
+                                : 'bg-[#013230] text-[#FFFFFF]/80 hover:bg-[#024542] hover:text-[#FFFFFF]'
                             }`}
                           >
                             {industry.title}
@@ -357,8 +357,8 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
                 href={item.href}
                 onNavigate={onClose}
                 aria-current={isActive ? 'page' : undefined}
-                className={`flex min-h-[44px] items-center py-2.5 border-b border-[#303030] text-[15px] ${
-                  isActive ? 'font-semibold text-[#D41514]' : 'font-medium text-[#CDCBCA] hover:text-white'
+                className={`flex min-h-[44px] items-center py-2.5 border-b border-[#134E4B] text-[15px] ${
+                  isActive ? 'font-semibold text-[#FF6A1F]' : 'font-medium text-[#FFFFFF] hover:text-[#FF6A1F]'
                 }`}
               >
                 {item.label}
@@ -369,8 +369,8 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
             href={ROUTES.LOCATIONS}
             onNavigate={onClose}
             aria-current={currentPath === ROUTES.LOCATIONS ? 'page' : undefined}
-            className={`flex min-h-[44px] items-center py-2.5 border-b border-[#303030] text-[15px] ${
-              currentPath === ROUTES.LOCATIONS ? 'font-semibold text-[#D41514]' : 'font-medium text-[#CDCBCA] hover:text-white'
+            className={`flex min-h-[44px] items-center py-2.5 border-b border-[#134E4B] text-[15px] ${
+              currentPath === ROUTES.LOCATIONS ? 'font-semibold text-[#FF6A1F]' : 'font-medium text-[#FFFFFF] hover:text-[#FF6A1F]'
             }`}
           >
             Locations Served
@@ -379,19 +379,19 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
             href={ROUTES.SITEMAP}
             onNavigate={onClose}
             aria-current={currentPath === ROUTES.SITEMAP ? 'page' : undefined}
-            className={`flex min-h-[44px] items-center py-2.5 border-b border-[#303030] text-[15px] ${
-              currentPath === ROUTES.SITEMAP ? 'font-semibold text-[#D41514]' : 'font-medium text-[#CDCBCA] hover:text-white'
+            className={`flex min-h-[44px] items-center py-2.5 border-b border-[#134E4B] text-[15px] ${
+              currentPath === ROUTES.SITEMAP ? 'font-semibold text-[#FF6A1F]' : 'font-medium text-[#FFFFFF] hover:text-[#FF6A1F]'
             }`}
           >
             HTML Sitemap
           </Link>
         </nav>
 
-        <div className="border-t border-[#303030] bg-[#141414] p-5 space-y-3">
+        <div className="border-t border-[#134E4B] bg-[#012523] p-5 space-y-3">
           <Link
             href={HEADER_CTA.href}
             onNavigate={onClose}
-            className="flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#D41514] px-4 py-3 text-sm font-semibold text-white hover:bg-[#E31E1D] transition-colors"
+            className="flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#FF6A1F] px-4 py-3 text-sm font-bold text-[#013230] hover:bg-[#E8590C] hover:text-white transition-colors"
           >
             {HEADER_CTA.label}
           </Link>
@@ -401,16 +401,16 @@ export function MobileNavigation({isOpen, onClose}: MobileNavigationProps) {
               href={BRAND.whatsappPrefilledHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#303030] bg-[#111111] px-3 py-2.5 text-xs font-semibold text-[#CDCBCA] hover:border-[#25D366] hover:text-white transition-colors"
+              className="flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#1D5E5A] bg-[#013230] px-3 py-2.5 text-xs font-semibold text-[#FFFFFF] hover:border-[#25D366] hover:bg-[#024542] transition-colors"
             >
               <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />
               <span>WhatsApp</span>
             </a>
             <a
               href={BRAND.phoneHref}
-              className="flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#303030] bg-[#111111] px-3 py-2.5 text-xs font-semibold text-[#CDCBCA] hover:border-[#D41514] hover:text-white transition-colors"
+              className="flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#1D5E5A] bg-[#013230] px-3 py-2.5 text-xs font-semibold text-[#FFFFFF] hover:border-[#FF6A1F] hover:bg-[#024542] transition-colors"
             >
-              <Phone className="w-4 h-4 text-[#D41514]" aria-hidden="true" />
+              <Phone className="w-4 h-4 text-[#FF6A1F]" aria-hidden="true" />
               <span>Call Now</span>
             </a>
           </div>

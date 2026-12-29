@@ -65,7 +65,7 @@ export function Header() {
     <header
       ref={headerRef}
       onMouseLeave={scheduleClose}
-      className="sticky top-0 z-[70] w-full bg-[#080808] border-b border-[#303030] shadow-[0_6px_28px_rgba(0,0,0,0.65)]"
+      className="sticky top-0 z-[70] w-full bg-[#013230] border-b border-[#134E4B] shadow-[0_6px_28px_rgba(1,37,35,0.45)]"
     >
       <Container>
         <div className="flex h-16 lg:h-[72px] items-center justify-between gap-6">
@@ -74,7 +74,7 @@ export function Header() {
             href={ROUTES.HOME}
             onNavigate={closeImmediate}
             aria-label="Klyia Technology Home"
-            className="shrink-0 focus-visible:outline-2 focus-visible:outline-[#D41514] rounded-md"
+            className="shrink-0 focus-visible:outline-2 focus-visible:outline-[#FF6A1F] rounded-md"
           >
             <Logo size="md" theme="dark" />
           </Link>
@@ -91,7 +91,7 @@ export function Header() {
             onCloseImmediate={closeImmediate}
           />
 
-          {/* Zone 3: Primary Crimson CTA + Mobile Trigger */}
+          {/* Zone 3: Primary Orange CTA + Mobile Trigger */}
           <div className="flex items-center gap-3 shrink-0">
             <div className="hidden sm:inline-flex shrink-0">
               <Button
@@ -114,7 +114,7 @@ export function Header() {
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-navigation-drawer"
-              className="inline-flex lg:hidden h-11 w-11 items-center justify-center rounded-lg border border-[#303030] bg-[#111111] text-[#CDCBCA] hover:border-[#D41514]/70 hover:text-white transition-colors cursor-pointer"
+              className="inline-flex lg:hidden h-11 w-11 items-center justify-center rounded-lg border border-[#134E4B] bg-[#012523] text-[#FFFFFF] hover:border-[#FF6A1F] hover:text-[#FF6A1F] transition-colors cursor-pointer"
             >
               {mobileMenuOpen ? (
                 <X className="w-5 h-5" aria-hidden="true" />
@@ -126,14 +126,14 @@ export function Header() {
         </div>
       </Container>
 
-      {/* Dark Mega Menus */}
+      {/* Deep Teal Mega Menus */}
       <div onMouseEnter={cancelClose}>
         <ErpMegaMenu isOpen={activeMenu === 'erp'} onClose={closeImmediate} />
         <ServicesMegaMenu isOpen={activeMenu === 'services'} onClose={closeImmediate} />
         <IndustriesMegaMenu isOpen={activeMenu === 'industries'} onClose={closeImmediate} />
       </div>
 
-      {/* Dark Mobile Navigation Drawer */}
+      {/* Deep Teal Mobile Navigation Drawer */}
       <MobileNavigation isOpen={mobileMenuOpen} onClose={() => setMobileMenuOpen(false)} />
     </header>
   );
